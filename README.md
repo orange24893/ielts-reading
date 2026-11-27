@@ -24,7 +24,7 @@ ielts-reading/
 3. 写 `issues/<YYYY-MM-DD>-<slug>.json`，字段照抄 `issues/2026-11-27-environment.json`。
 4. 跑 `py -3.11 build.py`，控制台会打印词数；词数须在 800–1000 之间，不够就补段、超了就压段。
 5. 校验：`py -3.11 -c "import json;json.load(open('state.json',encoding='utf-8'))"`，然后在浏览器打开新页面看一遍。
-6. 发布：`git add -A && git commit -m "issue: <日期> <主题>" && git push`，Pages 约 1 分钟后生效。
+6. 发布：`bash publish.sh "issue: <日期> <主题>"`（= build.py + publish.py，走 api.github.com 推 commit），Pages 约 1 分钟后生效。**不要用 `git push`**：这台机器到 github.com 的 git 连接经常被 reset，API 才稳。
 
 ## 内容硬性要求
 
