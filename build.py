@@ -71,6 +71,7 @@ h3{font-size:17px;margin:24px 0 8px}
 .q:first-of-type{border-top:0;padding-top:6px}
 .qn{font:700 13px/1 -apple-system,"Segoe UI",Roboto,sans-serif;color:var(--accent);margin-right:8px}
 .qtext{display:inline;font-size:16px}
+.ctx{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace;font-size:14px;color:var(--muted)}
 .opts{margin:10px 0 4px;padding:0;list-style:none}
 .opts li{margin:5px 0;padding-left:26px;position:relative;font-size:15.5px}
 .opts .k{position:absolute;left:0;top:0;font:700 13px/1.9 -apple-system,"Segoe UI",sans-serif;color:var(--muted)}
@@ -204,7 +205,7 @@ def render_summary(summary: dict) -> str:
     body = "".join(parts)
     answers = "".join(f"""
       <div class="q" id="q{it['n']}">
-        <div class="qtext"><span class="qn">Q{it['n']}</span>{esc(it['ans'])}</div>
+        <div class="qtext"><span class="qn">Q{it['n']}</span><span class="ctx">{esc(it.get('ctx','摘要中的一个空格'))}</span></div>
         <details class="ans"><summary>答案与解析</summary><div class="body">
           <div class="ansline"><span class="pill ok">{esc(it['ans'])}</span><span class="lbl">定位</span> 段落 {esc(it['para'])}</div>
           <p><span class="lbl">原文依据：</span>“{esc(it['ev'])}”</p>

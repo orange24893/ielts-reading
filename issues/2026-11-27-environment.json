@@ -173,7 +173,8 @@
           "para": "H",
           "ev": "the existing power infrastructure and the institutions running it are struggling to keep pace",
           "syn": "lags behind ↔ struggling to keep pace; the existing power ___ ↔ power infrastructure",
-          "note": "词数限制 ONE WORD ONLY，因此不能写 power infrastructure 两个词；infrastructure 拼写较长，注意 -struc-ture。"
+          "note": "词数限制 ONE WORD ONLY，因此不能写 power infrastructure 两个词；infrastructure 拼写较长，注意 -struc-ture。",
+          "ctx": "the existing power ______"
         },
         {
           "n": 11,
@@ -181,7 +182,8 @@
           "para": "H",
           "ev": "Distributed solar must first be counted … in official energy statistics",
           "syn": "appear in official ___ ↔ be counted in official energy statistics",
-          "note": "原文有 energy statistics，但空格前已有 official，故只填 statistics。填空前务必数一遍词数。"
+          "note": "原文有 energy statistics，但空格前已有 official，故只填 statistics。填空前务必数一遍词数。",
+          "ctx": "official ______"
         },
         {
           "n": 12,
@@ -189,7 +191,8 @@
           "para": "H",
           "ev": "Batteries can then store cheap midday power for the evening",
           "syn": "used in the evening ↔ store … for the evening",
-          "note": "不要填 night：原文对应的是 evening（傍晚高峰），而 G 段「after dark」是另一处描述，不是本句依据。"
+          "note": "不要填 night：原文对应的是 evening（傍晚高峰），而 G 段「after dark」是另一处描述，不是本句依据。",
+          "ctx": "used in the ______"
         },
         {
           "n": 13,
@@ -197,26 +200,125 @@
           "para": "H",
           "ev": "paid fairly for what they export；transmission networks … move rooftop surplus",
           "syn": "any surplus power ↔ rooftop surplus / what they export",
-          "note": "H 段先用 surplus 描述屋顶余电，再用 what they export 指同一物，这里取名词 surplus。填 exported 语法上也通，但原文的对应名词是 surplus。"
+          "note": "H 段先用 surplus 描述屋顶余电，再用 what they export 指同一物，这里取名词 surplus。填 exported 语法上也通，但原文的对应名词是 surplus。",
+          "ctx": "any ______ power they export"
         }
       ]
     }
   },
   "vocab": [
-    {"w": "subsidy", "ipa": "/ˈsʌbsədi/", "pos": "n.", "cn": "补贴；补助金", "ex": "No subsidy programme produced the boom; households simply bought the panels themselves.", "ex_cn": "这场热潮并非由补贴计划催生，家庭是自己掏钱买的面板。"},
-    {"w": "grid", "ipa": "/ɡrɪd/", "pos": "n.", "cn": "电网；输配电网络", "ex": "The national grid loses revenue every time a household installs panels.", "ex_cn": "每有一户家庭装上太阳能板，国家电网就损失一笔收入。"},
-    {"w": "speckled", "ipa": "/ˈspekld/", "pos": "adj.", "cn": "布满斑点的", "ex": "Seen from space, the city looked speckled with tiny bright rectangles.", "ex_cn": "从太空看去，这座城市像撒满了细小的亮色矩形斑点。"},
-    {"w": "fragile", "ipa": "/ˈfrædʒaɪl/", "pos": "adj.", "cn": "脆弱的；易损的", "ex": "Solar spreads fastest where grids are fragile and electricity is dear.", "ex_cn": "太阳能扩散最快的地方，正是电网脆弱、电价昂贵之处。"},
-    {"w": "behind the meter", "ipa": "/bɪˈhaɪnd ðə ˈmiːtə/", "pos": "phrase", "cn": "（装在）电表之后，即未接入公共计量系统", "ex": "Because the systems sit behind the meter, most of them never enter official records.", "ex_cn": "由于这些系统位于电表之后，多数从未进入官方记录。"},
-    {"w": "leapfrog", "ipa": "/ˈliːpfrɒɡ/", "pos": "v.", "cn": "跨越（阶段）发展", "ex": "Some economies leapfrog entire technological stages that others passed through slowly.", "ex_cn": "有些经济体跨越了别国曾缓慢经历过的整个技术阶段。"},
-    {"w": "incumbent", "ipa": "/ɪnˈkʌmbənt/", "pos": "adj.", "cn": "现有在职的；占主导地位的（技术/企业）", "ex": "A new option must match or beat the incumbent one to displace it.", "ex_cn": "新方案必须与现有方案相当或更优，才能取代它。"},
-    {"w": "tariff", "ipa": "/ˈtærɪf/", "pos": "n.", "cn": "（电、气等的）费率；关税", "ex": "Electricity tariffs have almost tripled in a decade.", "ex_cn": "电价在十年间几乎涨了两倍。"},
-    {"w": "outage", "ipa": "/ˈaʊtɪdʒ/", "pos": "n.", "cn": "停电；断供", "ex": "In some districts, outages last sixteen to twenty hours a day.", "ex_cn": "在一些地区，每天停电长达十六到二十小时。"},
-    {"w": "surplus", "ipa": "/ˈsɜːpləs/", "pos": "n./adj.", "cn": "过剩（的）；剩余（的）", "ex": "Trade barriers kept much of the surplus out of two large markets.", "ex_cn": "贸易壁垒把大部分过剩产能挡在了两个大市场之外。"},
-    {"w": "spiral", "ipa": "/ˈspaɪrəl/", "pos": "n./v.", "cn": "螺旋；不断恶化的循环", "ex": "Rising prices and departing customers form a spiral that is hard to break.", "ex_cn": "涨价与用户流失构成了一个难以打破的螺旋。"},
-    {"w": "standby", "ipa": "/ˈstændbaɪ/", "pos": "n.", "cn": "待命状态；备用", "ex": "Plants must stay on standby overnight even if they sell almost nothing.", "ex_cn": "即便几乎卖不出电，电厂在夜里也必须保持待命。"},
-    {"w": "levelling off", "ipa": "/ˈlevlɪŋ ɒf/", "pos": "phrase", "cn": "趋于平稳；停止增长", "ex": "Lebanon's extraordinary boom may now be levelling off.", "ex_cn": "黎巴嫩那场惊人的热潮如今或许正在趋于平缓。"},
-    {"w": "indebted", "ipa": "/ɪnˈdetɪd/", "pos": "adj.", "cn": "负债的", "ex": "Many utilities are too indebted to finance batteries or network upgrades.", "ex_cn": "许多电力公司负债过重，无力为电池或电网升级出资。"}
+    {
+      "w": "subsidy",
+      "ipa": "/ˈsʌbsədi/",
+      "pos": "n.",
+      "cn": "补贴；补助金",
+      "ex": "No subsidy programme produced the boom; households simply bought the panels themselves.",
+      "ex_cn": "这场热潮并非由补贴计划催生，家庭是自己掏钱买的面板。"
+    },
+    {
+      "w": "grid",
+      "ipa": "/ɡrɪd/",
+      "pos": "n.",
+      "cn": "电网；输配电网络",
+      "ex": "The national grid loses revenue every time a household installs panels.",
+      "ex_cn": "每有一户家庭装上太阳能板，国家电网就损失一笔收入。"
+    },
+    {
+      "w": "speckled",
+      "ipa": "/ˈspekld/",
+      "pos": "adj.",
+      "cn": "布满斑点的",
+      "ex": "Seen from space, the city looked speckled with tiny bright rectangles.",
+      "ex_cn": "从太空看去，这座城市像撒满了细小的亮色矩形斑点。"
+    },
+    {
+      "w": "fragile",
+      "ipa": "/ˈfrædʒaɪl/",
+      "pos": "adj.",
+      "cn": "脆弱的；易损的",
+      "ex": "Solar spreads fastest where grids are fragile and electricity is dear.",
+      "ex_cn": "太阳能扩散最快的地方，正是电网脆弱、电价昂贵之处。"
+    },
+    {
+      "w": "behind the meter",
+      "ipa": "/bɪˈhaɪnd ðə ˈmiːtə/",
+      "pos": "phrase",
+      "cn": "（装在）电表之后，即未接入公共计量系统",
+      "ex": "Because the systems sit behind the meter, most of them never enter official records.",
+      "ex_cn": "由于这些系统位于电表之后，多数从未进入官方记录。"
+    },
+    {
+      "w": "leapfrog",
+      "ipa": "/ˈliːpfrɒɡ/",
+      "pos": "v.",
+      "cn": "跨越（阶段）发展",
+      "ex": "Some economies leapfrog entire technological stages that others passed through slowly.",
+      "ex_cn": "有些经济体跨越了别国曾缓慢经历过的整个技术阶段。"
+    },
+    {
+      "w": "incumbent",
+      "ipa": "/ɪnˈkʌmbənt/",
+      "pos": "adj.",
+      "cn": "现有在职的；占主导地位的（技术/企业）",
+      "ex": "A new option must match or beat the incumbent one to displace it.",
+      "ex_cn": "新方案必须与现有方案相当或更优，才能取代它。"
+    },
+    {
+      "w": "tariff",
+      "ipa": "/ˈtærɪf/",
+      "pos": "n.",
+      "cn": "（电、气等的）费率；关税",
+      "ex": "Electricity tariffs have almost tripled in a decade.",
+      "ex_cn": "电价在十年间几乎涨了两倍。"
+    },
+    {
+      "w": "outage",
+      "ipa": "/ˈaʊtɪdʒ/",
+      "pos": "n.",
+      "cn": "停电；断供",
+      "ex": "In some districts, outages last sixteen to twenty hours a day.",
+      "ex_cn": "在一些地区，每天停电长达十六到二十小时。"
+    },
+    {
+      "w": "surplus",
+      "ipa": "/ˈsɜːpləs/",
+      "pos": "n./adj.",
+      "cn": "过剩（的）；剩余（的）",
+      "ex": "Trade barriers kept much of the surplus out of two large markets.",
+      "ex_cn": "贸易壁垒把大部分过剩产能挡在了两个大市场之外。"
+    },
+    {
+      "w": "spiral",
+      "ipa": "/ˈspaɪrəl/",
+      "pos": "n./v.",
+      "cn": "螺旋；不断恶化的循环",
+      "ex": "Rising prices and departing customers form a spiral that is hard to break.",
+      "ex_cn": "涨价与用户流失构成了一个难以打破的螺旋。"
+    },
+    {
+      "w": "standby",
+      "ipa": "/ˈstændbaɪ/",
+      "pos": "n.",
+      "cn": "待命状态；备用",
+      "ex": "Plants must stay on standby overnight even if they sell almost nothing.",
+      "ex_cn": "即便几乎卖不出电，电厂在夜里也必须保持待命。"
+    },
+    {
+      "w": "levelling off",
+      "ipa": "/ˈlevlɪŋ ɒf/",
+      "pos": "phrase",
+      "cn": "趋于平稳；停止增长",
+      "ex": "Lebanon's extraordinary boom may now be levelling off.",
+      "ex_cn": "黎巴嫩那场惊人的热潮如今或许正在趋于平缓。"
+    },
+    {
+      "w": "indebted",
+      "ipa": "/ɪnˈdetɪd/",
+      "pos": "adj.",
+      "cn": "负债的",
+      "ex": "Many utilities are too indebted to finance batteries or network upgrades.",
+      "ex_cn": "许多电力公司负债过重，无力为电池或电网升级出资。"
+    }
   ],
   "sentences": [
     {
@@ -251,18 +353,66 @@
     }
   ],
   "synonyms": [
-    {"src": "meeting roughly a quarter of national demand", "q": "supply about 25% of the country's needs", "cn": "满足约四分之一的全国需求"},
-    {"src": "no subsidy programme produced it", "q": "the state offered no financial support", "cn": "并非靠政府补贴推动"},
-    {"src": "unreliable / unstable grids", "q": "fragile electricity networks", "cn": "不稳定的电网"},
-    {"src": "risen more than sixfold", "q": "grown by a factor of at least six", "cn": "增长六倍以上"},
-    {"src": "sit behind the meter / never registered", "q": "not recorded in official statistics", "cn": "未纳入官方统计"},
-    {"src": "has to match or beat the incumbent option", "q": "must be as good as, or better than, existing technology", "cn": "须与现有技术相当或更优"},
-    {"src": "trade barriers keep surplus out of some markets", "q": "restrictions redirect cheap goods elsewhere", "cn": "贸易壁垒改变商品流向"},
-    {"src": "utilities raise prices to cover the shortfall", "q": "companies charge more because revenue has fallen", "cn": "为弥补收入缺口而涨价"},
-    {"src": "depend on the grid after dark", "q": "need electricity in the evening", "cn": "夜间依赖电网"},
-    {"src": "may now be levelling off", "q": "growth may be slowing down", "cn": "增长可能趋于平缓"},
-    {"src": "struggling to keep pace", "q": "unable to keep up with the change", "cn": "跟不上变化"},
-    {"src": "whether its spread is planned", "q": "whether the expansion is managed", "cn": "扩张是否有规划"}
+    {
+      "src": "meeting roughly a quarter of national demand",
+      "q": "supply about 25% of the country's needs",
+      "cn": "满足约四分之一的全国需求"
+    },
+    {
+      "src": "no subsidy programme produced it",
+      "q": "the state offered no financial support",
+      "cn": "并非靠政府补贴推动"
+    },
+    {
+      "src": "unreliable / unstable grids",
+      "q": "fragile electricity networks",
+      "cn": "不稳定的电网"
+    },
+    {
+      "src": "risen more than sixfold",
+      "q": "grown by a factor of at least six",
+      "cn": "增长六倍以上"
+    },
+    {
+      "src": "sit behind the meter / never registered",
+      "q": "not recorded in official statistics",
+      "cn": "未纳入官方统计"
+    },
+    {
+      "src": "has to match or beat the incumbent option",
+      "q": "must be as good as, or better than, existing technology",
+      "cn": "须与现有技术相当或更优"
+    },
+    {
+      "src": "trade barriers keep surplus out of some markets",
+      "q": "restrictions redirect cheap goods elsewhere",
+      "cn": "贸易壁垒改变商品流向"
+    },
+    {
+      "src": "utilities raise prices to cover the shortfall",
+      "q": "companies charge more because revenue has fallen",
+      "cn": "为弥补收入缺口而涨价"
+    },
+    {
+      "src": "depend on the grid after dark",
+      "q": "need electricity in the evening",
+      "cn": "夜间依赖电网"
+    },
+    {
+      "src": "may now be levelling off",
+      "q": "growth may be slowing down",
+      "cn": "增长可能趋于平缓"
+    },
+    {
+      "src": "struggling to keep pace",
+      "q": "unable to keep up with the change",
+      "cn": "跟不上变化"
+    },
+    {
+      "src": "whether its spread is planned",
+      "q": "whether the expansion is managed",
+      "cn": "扩张是否有规划"
+    }
   ],
   "checklist": [
     "先用 20 分钟做完 13 题，不要查词，也不要看译文。",
