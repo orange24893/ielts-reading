@@ -1,0 +1,445 @@
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+"""Build single-file IELTS reading pages from issue JSON files.
+
+Usage:
+    python build.py                 # rebuild all issues + index + state
+    python build.py issues/x.json   # rebuild one issue, refresh index/state
+
+Each issue JSON -> exercises/<date>-<topic-slug>.html (fully self-contained).
+Index page: index.html
+State file: state.json  (topic rotation, used sources, last issue date)
+"""
+from __future__ import annotations
+
+import html
+import json
+import re
+import sys
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+ISSUES = ROOT / "issues"
+EXERCISES = ROOT / "exercises"
+STATE = ROOT / "state.json"
+
+TOPICS = ["环境", "科技", "社会", "教育", "心理", "商业", "历史"]
+SLUG = {"环境": "environment", "科技": "technology", "社会": "society", "教育": "education",
+        "心理": "psychology", "商业": "business", "历史": "history"}
+
+CSS = """
+:root{
+  --bg:#f6f7f9; --card:#ffffff; --ink:#17202b; --muted:#5d6b7c; --line:#e3e8ee;
+  --accent:#2f6f8f; --accent-soft:#eaf3f8; --warn:#b4562f; --ok:#2e7d5b; --bad:#b3453b;
+  --radius:14px; --maxw:820px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font:16px/1.72 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Songti SC","Noto Serif CJK SC",serif;}
+a{color:var(--accent);text-underline-offset:3px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px 80px}
+header.top{padding:38px 0 10px}
+.kicker{font:600 12px/1.4 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:31px;line-height:1.25;margin:.28em 0 .3em;letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:16px;margin:0 0 16px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;font-size:13px}
+.tag{background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:3px 11px;font-weight:600;white-space:nowrap}
+.tag.plain{background:#eef1f5;color:var(--muted);font-weight:500}
+.tag.adapted{background:#fdf1e7;color:var(--warn);font-weight:600}
+.srcbox{border:1px solid var(--line);background:var(--card);border-radius:var(--radius);padding:14px 16px;margin:0 0 26px;
+ font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;font-size:13.5px;line-height:1.6}
+.srcbox b{color:var(--ink)}
+.srcbox .note{color:var(--muted);margin-top:6px}
+nav.toc{position:sticky;top:0;z-index:20;background:rgba(246,247,249,.94);backdrop-filter:blur(6px);
+ border-bottom:1px solid var(--line);margin:0 0 24px;
+ font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;font-size:13px}
+nav.toc .inner{max-width:var(--maxw);margin:0 auto;padding:9px 20px;display:flex;gap:6px;overflow-x:auto}
+nav.toc a{white-space:nowrap;color:var(--muted);text-decoration:none;padding:4px 10px;border-radius:999px}
+nav.toc a:hover{background:#e9eef4;color:var(--ink)}
+section{margin:0 0 34px;scroll-margin-top:56px}
+h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;
+ font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif}
+h3{font-size:17px;margin:24px 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
+.qhead{font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif}
+.instruction{font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;font-size:14px;
+ color:var(--muted);background:#eef2f6;border-radius:10px;padding:11px 14px;margin:0 0 16px}
+.q{border-top:1px solid var(--line);padding:15px 0 6px}
+.q:first-of-type{border-top:0;padding-top:6px}
+.qn{font:700 13px/1 -apple-system,"Segoe UI",Roboto,sans-serif;color:var(--accent);margin-right:8px}
+.qtext{display:inline;font-size:16px}
+.opts{margin:10px 0 4px;padding:0;list-style:none}
+.opts li{margin:5px 0;padding-left:26px;position:relative;font-size:15.5px}
+.opts .k{position:absolute;left:0;top:0;font:700 13px/1.9 -apple-system,"Segoe UI",sans-serif;color:var(--muted)}
+.tfng{display:flex;gap:8px;margin:10px 0 2px}
+.tfng button{font:600 13px/1 -apple-system,"Segoe UI",Roboto,sans-serif;padding:7px 13px;border-radius:8px;
+ border:1px solid var(--line);background:#fbfcfd;color:var(--muted);cursor:pointer}
+.tfng button:hover{border-color:var(--accent);color:var(--accent)}
+.tfng button.sel{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+details.ans{margin:10px 0 2px;border:1px dashed var(--line);border-radius:10px;background:#fbfcfd}
+details.ans>summary{list-style:none;cursor:pointer;padding:9px 13px;
+ font:600 13px/1.4 -apple-system,"Segoe UI",Roboto,sans-serif;color:var(--muted)}
+details.ans>summary::-webkit-details-marker{display:none}
+details.ans>summary::before{content:"▸ ";color:var(--accent)}
+details.ans[open]>summary::before{content:"▾ "}
+details.ans .body{padding:2px 15px 14px;font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ font-size:14px;line-height:1.72;color:#243040}
+details.ans .body p{margin:7px 0}
+.ansline{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin:8px 0 4px}
+.pill{font:700 12px/1 -apple-system,sans-serif;padding:5px 10px;border-radius:6px;background:#e7f0f6;color:var(--accent)}
+.pill.ok{background:#e6f3ec;color:var(--ok)}
+.pill.bad{background:#fbeae8;color:var(--bad)}
+.lbl{font-weight:700;color:var(--ink)}
+.passage p{margin:0 0 17px}
+.passage p[data-id]::before{content:attr(data-id);float:left;width:24px;margin-left:-32px;
+ font:700 14px/1.6 -apple-system,sans-serif;color:var(--accent)}
+.passage{padding-left:32px}
+details.zh{margin:-8px 0 18px}
+details.zh>summary{list-style:none;cursor:pointer;display:inline-block;
+ font:500 12.5px/1 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;color:var(--muted);
+ border:1px solid var(--line);border-radius:999px;padding:5px 11px;background:#fbfcfd}
+details.zh>summary::-webkit-details-marker{display:none}
+details.zh[open]>summary{color:var(--accent);border-color:var(--accent)}
+details.zh .body{margin:11px 0 0;padding:12px 15px;border-left:2px solid var(--accent-soft);background:#fbfcfd;
+ font-size:15px;line-height:1.8;color:#33404f;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.summarytext p{margin:0 0 14px}
+input.blank{width:130px;border:0;border-bottom:1.5px solid var(--accent);background:#fbfcfd;
+ font:600 14px/1.6 -apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);padding:2px 6px;margin:0 3px;border-radius:4px 4px 0 0}
+input.blank:focus{outline:none;background:var(--accent-soft);border-bottom-color:var(--ink)}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.v{border:1px solid var(--line);border-radius:12px;padding:13px 15px;background:#fff}
+.v .w{font:700 16px/1.3 Georgia,serif}
+.v .ipa{font:400 13px/1.4 -apple-system,"Segoe UI",sans-serif;color:var(--muted);margin-left:6px}
+.v .cn{font-size:13.5px;color:#33404f;margin:5px 0 8px;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.v .ex{font-size:13.5px;color:#3c4a5a;line-height:1.6}
+.v .excn{font-size:13px;color:var(--muted);line-height:1.6;margin-top:3px;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.sent{border-top:1px solid var(--line);padding:14px 0}
+.sent:first-of-type{border-top:0}
+.sent .en{font-size:15.5px}
+.sent .row{font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:13.5px;color:#3c4a5a;margin-top:7px}
+.sent .row b{color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:14px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+td.en{width:38%}
+ol.check{padding-left:22px;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:14.5px;line-height:1.85}
+footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:16px;
+ font-family:-apple-system,"Segoe UI",sans-serif}
+@media (max-width:600px){
+  h1{font-size:25px} .wrap{padding:0 16px 60px} .passage{padding-left:26px}
+  .passage p[data-id]::before{width:20px;margin-left:-26px;font-size:13px}
+  .card{padding:16px 15px}
+}
+@media print{
+  nav.toc{display:none} body{background:#fff} details.ans,details.zh{display:block}
+  details.ans .body,details.zh .body{display:block!important}
+}
+"""
+
+JS = """
+document.querySelectorAll('.tfng').forEach(function(box){
+  box.addEventListener('click', function(e){
+    if(e.target.tagName!=='BUTTON') return;
+    box.querySelectorAll('button').forEach(function(b){b.classList.remove('sel');});
+    e.target.classList.add('sel');
+  });
+});
+"""
+
+
+def esc(s: str) -> str:
+    return html.escape(str(s), quote=False)
+
+
+def word_count(issue: dict) -> int:
+    return sum(len(p["en"].split()) for p in issue["passage"])
+
+
+def render_question_block(q: dict) -> str:
+    return f"""
+    <div class="q" id="q{q['n']}">
+      <div class="qtext"><span class="qn">Q{q['n']}</span>{esc(q['stmt'])}</div>
+      <div class="tfng" data-q="{q['n']}">
+        <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
+      </div>
+      <details class="ans"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">{esc(q['ans'])}</span><span class="lbl">定位</span> 段落 {esc(q['para'])}</div>
+        <p><span class="lbl">原文依据：</span>“{esc(q['ev'])}”</p>
+        <p><span class="lbl">同义替换：</span>{esc(q['syn'])}</p>
+        <p><span class="lbl">干扰项分析：</span>{esc(q['why'])}</p>
+      </div></details>
+    </div>"""
+
+
+def render_mcq(q: dict) -> str:
+    opts = "".join(
+        f'<li><span class="k">{"ABCD"[i]}</span>{esc(o)}</li>' for i, o in enumerate(q["opts"])
+    )
+    letters = "ABCD"
+    return f"""
+    <div class="q" id="q{q['n']}">
+      <div class="qtext"><span class="qn">Q{q['n']}</span>{esc(q['q'])}</div>
+      <ul class="opts">{opts}</ul>
+      <details class="ans"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">{letters[q['ans']]}</span><span class="lbl">定位</span> 段落 {esc(q['para'])}</div>
+        <p><span class="lbl">原文依据：</span>“{esc(q['ev'])}”</p>
+        <p><span class="lbl">同义替换：</span>{esc(q['syn'])}</p>
+        <p><span class="lbl">干扰项分析：</span>{esc(q['why'])}</p>
+      </div></details>
+    </div>"""
+
+
+def render_summary(summary: dict) -> str:
+    items = {it["n"]: it for it in summary["items"]}
+    parts = []
+    for raw in summary["parts"]:
+        def repl(m):
+            n = int(m.group(1))
+            return f'<input class="blank" id="b{n}" inputmode="text" autocomplete="off" aria-label="Q{n}">'
+        seg = re.sub(r"\[\[(\d+)\]\]", repl, esc(raw))
+        parts.append(f"<p>{seg}</p>")
+    body = "".join(parts)
+    answers = "".join(f"""
+      <div class="q" id="q{it['n']}">
+        <div class="qtext"><span class="qn">Q{it['n']}</span>{esc(it['ans'])}</div>
+        <details class="ans"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">{esc(it['ans'])}</span><span class="lbl">定位</span> 段落 {esc(it['para'])}</div>
+          <p><span class="lbl">原文依据：</span>“{esc(it['ev'])}”</p>
+          <p><span class="lbl">同义替换：</span>{esc(it['syn'])}</p>
+          <p><span class="lbl">失分提醒：</span>{esc(it['note'])}</p>
+        </div></details>
+      </div>""" for it in summary["items"])
+    return f"""
+    <h3>Q{summary['items'][0]['n']}–Q{summary['items'][-1]['n']} 摘要填空</h3>
+    <div class="instruction">{esc(summary['intro'])}</div>
+    <div class="summarytext">{body}</div>
+    {answers}"""
+
+
+def render(issue: dict) -> str:
+    src = issue["source"]
+    wc = word_count(issue)
+    tfng = "".join(render_question_block(q) for q in issue["questions"]["tfng"])
+    mcq = "".join(render_mcq(q) for q in issue["questions"]["mcq"])
+    summary = render_summary(issue["questions"]["summary"])
+
+    passage = "".join(
+        f'<p data-id="{p["id"]}">{esc(p["en"])}</p>'
+        f'<details class="zh"><summary>译文 · 段落 {p["id"]}</summary>'
+        f'<div class="body">{esc(p["zh"])}</div></details>'
+        for p in issue["passage"]
+    )
+
+    vocab = "".join(f"""
+      <div class="v">
+        <div><span class="w">{esc(v['w'])}</span><span class="ipa">{esc(v['ipa'])}</span></div>
+        <div class="cn">{esc(v['pos'])} {esc(v['cn'])}</div>
+        <div class="ex">{esc(v['ex'])}</div>
+        <div class="excn">{esc(v['ex_cn'])}</div>
+      </div>""" for v in issue["vocab"])
+
+    sents = "".join(f"""
+      <div class="sent">
+        <div class="en">{esc(s['en'])}</div>
+        <div class="row"><b>结构：</b>{esc(s['struct'])}</div>
+        <div class="row"><b>怎么抓主干：</b>{esc(s['main'])}</div>
+        <div class="row"><b>参考译文：</b>{esc(s['zh'])}</div>
+      </div>""" for s in issue["sentences"])
+
+    synrows = "".join(
+        f"<tr><td>{esc(s['src'])}</td><td>{esc(s['q'])}</td><td>{esc(s['cn'])}</td></tr>"
+        for s in issue["synonyms"])
+
+    checklist = "".join(f"<li>{esc(c)}</li>" for c in issue["checklist"])
+
+    adapted = ('<span class="tag adapted">教学改写</span>' if src.get("adapted") else "")
+
+    return f"""<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(issue['title'])} · 雅思阅读 · {esc(issue['date'])}</title>
+<meta name="description" content="{esc(issue['topic'])}类雅思阅读练习：13 题 + 逐题解析 + 逐段翻译 + 词汇与长难句。">
+<style>{CSS}</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="kicker">IELTS Reading · 第 {issue.get('slot', 1)} 期 · {esc(issue['date'])}</div>
+  <h1>{esc(issue['title'])}</h1>
+  <p class="sub">{esc(issue['subtitle'])}</p>
+  <div class="meta">
+    <span class="tag">{esc(issue['topic'])}</span>
+    <span class="tag plain">{esc(issue['difficulty'])}</span>
+    <span class="tag plain">{wc} 词</span>
+    <span class="tag plain">13 题 · 建议 {issue.get('minutes', 20)} 分钟</span>
+    <span class="tag plain">TRUE/FALSE/NOT GIVEN · 单选 · 摘要填空</span>
+  </div>
+  <div class="srcbox">
+    <b>来源：</b><a href="{esc(src['url'])}" target="_blank" rel="noopener">{esc(src['outlet'])} — “{esc(src['headline'])}”</a>
+    {adapted}
+    <div class="note">作者 {esc(src['author'])}，{esc(src['published'])}。{esc(src.get('note',''))}</div>
+  </div>
+</header>
+
+<nav class="toc"><div class="inner">
+  <a href="#questions">题目</a><a href="#passage">原文与译文</a><a href="#vocab">重点词汇</a>
+  <a href="#sentences">长难句</a><a href="#synonyms">同义替换表</a><a href="#plan">今日流程</a>
+</div></nav>
+
+<section id="questions">
+  <h2>一 · 题目 13 道</h2>
+  <div class="card">
+    <h3>Q1–Q6 判断题</h3>
+    <div class="instruction">Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.</div>
+    {tfng}
+    <h3>Q7–Q9 单项选择</h3>
+    <div class="instruction">Choose the best answer, A, B, C or D.</div>
+    {mcq}
+    {summary}
+  </div>
+</section>
+
+<section id="passage">
+  <h2>二 · 英文原文与逐段翻译</h2>
+  <div class="card passage">{passage}</div>
+</section>
+
+<section id="vocab">
+  <h2>三 · 重点词汇 {len(issue['vocab'])} 个</h2>
+  <div class="vgrid">{vocab}</div>
+</section>
+
+<section id="sentences">
+  <h2>四 · 长难句解析</h2>
+  <div class="card">{sents}</div>
+</section>
+
+<section id="synonyms">
+  <h2>五 · 同义替换表</h2>
+  <div class="card" style="overflow-x:auto">
+    <table><thead><tr><th>原文表达</th><th>题目常见替换</th><th>中文释义</th></tr></thead>
+    <tbody>{synrows}</tbody></table>
+  </div>
+</section>
+
+<section id="plan">
+  <h2>六 · 今日学习流程</h2>
+  <div class="card"><ol class="check">{checklist}</ol></div>
+</section>
+
+<footer>教学材料，仅供个人练习使用。原文版权归 {esc(src['outlet'])} 所有；本页为依据原文所做的教学改写，事实与观点均来自原文。</footer>
+</div>
+<script>{JS}</script>
+</body>
+</html>
+"""
+
+
+def build_one(path: Path) -> dict:
+    issue = json.loads(path.read_text(encoding="utf-8"))
+    slug = SLUG.get(issue["topic"], "misc")
+    out = EXERCISES / f"{issue['date']}-{slug}.html"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(render(issue), encoding="utf-8")
+    issue["_file"] = out.name
+    return issue
+
+
+def build_index(issues: list[dict]) -> None:
+    issues = sorted(issues, key=lambda i: i["date"], reverse=True)
+    rows = "".join(f"""
+      <a class="item" href="exercises/{esc(i['_file'])}">
+        <div class="d">{esc(i['date'])}</div>
+        <div class="t">{esc(i['title'])}</div>
+        <div class="m"><span class="tag">{esc(i['topic'])}</span>
+          <span class="tag plain">{word_count(i)} 词</span>
+          <span class="tag plain">{esc(i['difficulty'])}</span></div>
+      </a>""" for i in issues)
+    latest_topic = issues[0]["topic"] if issues else ""
+    cycle_html = "".join(
+        '<span class="{}">{}</span>'.format("now" if t == latest_topic else "", esc(t))
+        for t in TOPICS)
+    doc = f"""<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雅思阅读 · 每 3 天一篇</title>
+<style>
+:root{{--bg:#f6f7f9;--card:#fff;--ink:#17202b;--muted:#5d6b7c;--line:#e3e8ee;--accent:#2f6f8f;--soft:#eaf3f8}}
+*{{box-sizing:border-box}}
+body{{margin:0;background:var(--bg);color:var(--ink);
+ font:16px/1.7 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif}}
+.wrap{{max-width:760px;margin:0 auto;padding:48px 20px 80px}}
+h1{{font-family:Georgia,"Songti SC",serif;font-size:30px;margin:0 0 8px;letter-spacing:-.01em}}
+.lead{{color:var(--muted);margin:0 0 26px}}
+.cycle{{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 30px;font-size:12.5px}}
+.cycle span{{border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted);background:#fff}}
+.cycle span.now{{background:var(--soft);border-color:var(--accent);color:var(--accent);font-weight:600}}
+.item{{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);
+ border-radius:14px;padding:18px 20px;margin:0 0 12px;transition:.15s}}
+.item:hover{{border-color:var(--accent);transform:translateY(-1px)}}
+.item .d{{font-size:12.5px;color:var(--muted);letter-spacing:.08em}}
+.item .t{{font-family:Georgia,"Songti SC",serif;font-size:20px;margin:4px 0 10px}}
+.item .m{{display:flex;gap:8px;flex-wrap:wrap;font-size:12.5px}}
+.tag{{background:#eef1f5;color:var(--muted);border-radius:999px;padding:3px 10px}}
+.tag:first-child{{background:var(--soft);color:var(--accent);font-weight:600}}
+.empty{{color:var(--muted);border:1px dashed var(--line);border-radius:14px;padding:24px;text-align:center}}
+footer{{color:var(--muted);font-size:13px;margin-top:30px;border-top:1px solid var(--line);padding-top:16px}}
+</style></head>
+<body><div class="wrap">
+<h1>雅思阅读 · 每 3 天一篇</h1>
+<p class="lead">真实英文来源 → 教学改写 950 词左右 → 13 题 → 逐题解析、逐段翻译、词汇与长难句。题材按 环境 / 科技 / 社会 / 教育 / 心理 / 商业 / 历史 循环。</p>
+<div class="cycle">{cycle_html}</div>
+{rows or '<div class="empty">还没有生成练习。运行 <code>python build.py</code> 或等下一次定时任务。</div>'}
+<footer>共 {len(issues)} 期 · 最新 {esc(issues[0]['date']) if issues else '—'}</footer>
+</div></body></html>
+"""
+    (ROOT / "index.html").write_text(doc, encoding="utf-8")
+
+
+def build_state(issues: list[dict]) -> None:
+    issues = sorted(issues, key=lambda i: i["date"])
+    state = {
+        "last_date": issues[-1]["date"] if issues else None,
+        "last_topic": issues[-1]["topic"] if issues else None,
+        "next_topic": TOPICS[(TOPICS.index(issues[-1]["topic"]) + 1) % len(TOPICS)] if issues and issues[-1]["topic"] in TOPICS else TOPICS[0],
+        "issues": [{"date": i["date"], "topic": i["topic"], "title": i["title"], "file": i["_file"],
+                    "source": i["source"]["url"]} for i in issues],
+        "sources_used": [i["source"]["url"] for i in issues],
+        "count": len(issues),
+    }
+    STATE.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def publish(issues: list[dict]) -> None:
+    """Mirror the site into docs/ so GitHub Pages can serve it."""
+    docs = ROOT / "docs"
+    (docs / "exercises").mkdir(parents=True, exist_ok=True)
+    (docs / "index.html").write_text((ROOT / "index.html").read_text(encoding="utf-8"), encoding="utf-8")
+    (docs / ".nojekyll").write_text("", encoding="utf-8")
+    for i in issues:
+        src = EXERCISES / i["_file"]
+        (docs / "exercises" / i["_file"]).write_bytes(src.read_bytes())
+
+
+def main(argv: list[str]) -> int:
+    if len(argv) > 1:
+        build_one(Path(argv[1]))
+    issues = []
+    for p in sorted(ISSUES.glob("*.json")):
+        issues.append(build_one(p))
+    build_index(issues)
+    build_state(issues)
+    publish(issues)
+    for i in issues:
+        print(f"{i['date']}  {i['topic']:<3} {word_count(i):>4} 词  {i['_file']}")
+    print(f"index.html + state.json + docs/ 已更新，共 {len(issues)} 期")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main(sys.argv))

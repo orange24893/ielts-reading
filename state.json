@@ -1,0 +1,18 @@
+{
+  "last_date": "2026-11-27",
+  "last_topic": "环境",
+  "next_topic": "科技",
+  "issues": [
+    {
+      "date": "2026-11-27",
+      "topic": "环境",
+      "title": "When Rooftop Solar Outpaces the Grid",
+      "file": "2026-11-27-environment.html",
+      "source": "https://e360.yale.edu/features/developing-countries-solar-boom"
+    }
+  ],
+  "sources_used": [
+    "https://e360.yale.edu/features/developing-countries-solar-boom"
+  ],
+  "count": 1
+}

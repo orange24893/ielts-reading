@@ -1,0 +1,275 @@
+{
+  "date": "2026-11-27",
+  "slot": 1,
+  "topic": "环境",
+  "title": "When Rooftop Solar Outpaces the Grid",
+  "subtitle": "A bottom-up energy revolution is spreading through the developing world — and it is beginning to break the systems it bypasses",
+  "difficulty": "IELTS Academic 6.5–7.5",
+  "minutes": 20,
+  "source": {
+    "outlet": "Yale Environment 360",
+    "headline": "The Solar Boom in Developing Nations: Fast, Chaotic, and Unequal",
+    "author": "Jan Rosenow",
+    "published": "2026-09-22",
+    "url": "https://e360.yale.edu/features/developing-countries-solar-boom",
+    "adapted": true,
+    "note": "教学改写：为阅读教学压缩、改写并分级至约 950 词，事实、数据与作者观点均来自上述原文，未虚构任何来源或数据。"
+  },
+  "passage": [
+    {
+      "id": "A",
+      "en": "Satellite images of Pakistan's major cities have begun to look speckled. Small rectangles cover the rooftops and balconies, and nearly all of them are solar panels. Over the past decade solar has become the country's single largest source of electricity, meeting roughly a quarter of national demand in the sunniest months, whereas ten years ago it supplied under one per cent. What makes the shift remarkable is that no subsidy programme produced it. Households and businesses bought the panels themselves, driven less by concern for the climate than by the cost and the unreliability of the power they were already buying.",
+      "zh": "巴基斯坦各大城市的卫星图像如今看上去布满斑点。小小的矩形铺满了屋顶和阳台，其中几乎全都是太阳能板。过去十年里，太阳能已成为该国单一最大的电力来源，在最晴朗的月份满足全国约四分之一的用电需求，而十年前它的占比还不到百分之一。这一转变之所以引人注目，在于它并非由任何补贴计划催生。这些太阳能板是家庭和企业自己买的，驱动力更多来自他们原本就在购买的电力既贵又不稳定，而非对气候的担忧。"
+    },
+    {
+      "id": "B",
+      "en": "The pattern is now spreading. Countries that combine hot climates, fast-growing economies, expensive energy and fragile grids are turning to solar without waiting for policy. In Pakistan, Nigeria, Lebanon, Sri Lanka, Zambia and Yemen, recorded solar generation has risen more than sixfold since 2019, and solar's share of the electricity supply has climbed steeply in each of them — in some cases by a factor of ten.",
+      "zh": "这一模式正在扩散。那些同时具备炎热气候、快速增长的经济、昂贵能源和脆弱电网的国家，不等政策出台就转向了太阳能。在巴基斯坦、尼日利亚、黎巴嫩、斯里兰卡、赞比亚和也门，有记录的太阳能发电量自 2019 年以来增长超过六倍，太阳能在这六国电力供应中的占比也都大幅攀升——有些国家甚至涨到原来的十倍。"
+    },
+    {
+      "id": "C",
+      "en": "That bottom-up revolution is at once encouraging and dangerous. As Pakistani households abandon the national grid, the network loses revenue, and the poorest customers, who cannot afford panels, are left with larger bills. Nigeria and Zambia are beginning to show the same pattern; these countries are living through a boom and a crisis simultaneously. The true scale of the change is also hard to see. Most installations sit behind the meter, on roofs and inside homes, and are never registered, so researchers reconstruct the picture from customs records and satellite photographs. In Nigeria an estimated ninety-six per cent of solar capacity is off-grid; in Pakistan perhaps three-quarters of all deployment goes unrecorded.",
+      "zh": "这场自下而上的革命既令人鼓舞，又暗藏危险。随着巴基斯坦的家庭放弃国家电网，电网收入减少，而买不起太阳能板的最贫困用户，账单反而更大了。尼日利亚和赞比亚也开始出现同样的模式；这些国家正在同时经历繁荣与危机。这场变化的真实规模也很难看清。多数装置位于电表之后，装在屋顶上和住宅内，从不登记，因此研究者只能靠海关记录和卫星照片还原实情。在尼日利亚，估计有百分之九十六的太阳能装机容量不在电网上；在巴基斯坦，可能四分之三的装机从未被记录。"
+    },
+    {
+      "id": "D",
+      "en": "Economists have a word for what is happening: leapfrogging. Societies adopt a new technology without passing through the stages that richer countries went through first. Three conditions must hold. The technology has to be proven in mature markets; it has to match or beat the incumbent option in usefulness; and it has to offer an escape from infrastructure that is costly or failing. Solar now satisfies all three.",
+      "zh": "经济学家对这种正在发生的事情有一个说法：跨越式发展。社会采用一项新技术，却不必经历富裕国家先前走过的那些阶段。这需要满足三个条件：该技术须在成熟市场中得到验证；它在实用性上须与现有方案相当甚至更优；它还须为人们提供一条绕开昂贵或失灵的基础设施的出路。太阳能如今三者兼备。"
+    },
+    {
+      "id": "E",
+      "en": "Manufacturing at enormous scale, mainly in China, has pushed panel prices down to a fraction of their former level. Chinese factories can produce far more than the world currently buys, and because trade barriers keep much of that surplus out of the United States and India, a large share has ended up in Pakistan and Nigeria instead. Reliability explains the rest. Pakistani grids are so unstable that some districts lose power for sixteen to twenty hours a day. In Nigeria about forty per cent of the population has no connection at all, and in Yemen nearly ninety per cent lost access after civil war damaged the network. Price reinforces the trend: Pakistani tariffs have almost tripled in a decade, Nigerian bills rose by more than 240 per cent after a reform in 2024, and Yemen's government approved an increase of thirty-six times in July.",
+      "zh": "主要发生在中国的大规模制造，把太阳能板价格压到了从前的一个零头。中国工厂的产能远超当前全球的购买量，而贸易壁垒把这部分过剩产能挡在美国和印度之外，于是很大一部分转而流入了巴基斯坦和尼日利亚。其余的原因在于可靠性。巴基斯坦的电网极不稳定，一些地区每天停电十六到二十小时。尼日利亚约四成人口根本没有接入电网，也门则在内战损毁电网后，近九成人失去了供电。价格进一步强化了这一趋势：巴基斯坦电价十年间几乎涨了两倍，尼日利亚的账单在 2024 年改革后上涨超过 240%，也门政府则在七月批准了三十六倍的涨价。"
+    },
+    {
+      "id": "F",
+      "en": "Yet an electricity system is not a collection of private arrangements. Transmission lines must be maintained and power stations kept ready even when demand falls, and those fixed costs have to be recovered from somebody. When the customers who can afford panels stop buying, utilities raise prices to cover the shortfall, which makes panels more attractive still, which pushes more customers away. Engineers call this the utility death spiral, and it is no longer hypothetical in Pakistan, where grid sales fell by ten per cent in 2023 and the energy minister warned that shrinking demand could make grid power unaffordable.",
+      "zh": "然而，电力系统并不是一堆私人安排的集合。输电线路需要维护，发电站即使需求下降也必须保持待命，而这些固定成本总得由某个人来承担。当买得起太阳能板的用户不再买电，电力公司便提高电价以弥补缺口，这又让太阳能板更具吸引力，进而把更多用户推离电网。工程师称之为「电力公司死亡螺旋」，而在巴基斯坦它已不再是假设：2023 年电网售电量下降了一成，能源部长警告说，需求萎缩可能让电网供电变得难以负担。"
+    },
+    {
+      "id": "G",
+      "en": "The consequences are distributed unequally. Wealthy households and firms can protect themselves from rising prices by investing in panels and batteries; poorer ones cannot, and end up paying for a system they increasingly share with nobody. Partial escape can make the arithmetic worse rather than better. Many Pakistani solar owners cut their daytime consumption but still depend on the grid after dark, so power stations must remain on standby overnight while selling much less during the day — and the customers who stay connected around the clock pay for that readiness.",
+      "zh": "后果的分配并不平等。富裕家庭和企业可以通过投资太阳能板和电池来规避涨价；较贫困的家庭做不到，最终要为一个越来越少人共同分担的系统付钱。部分逃离会让账目更难看，而不是更好看。许多巴基斯坦的太阳能用户在白天削减了用电，入夜后却仍依赖电网，于是发电站必须在夜里保持待命，而白天的售电量却大幅减少——为此买单的，是那些全天候接入电网的用户。"
+    },
+    {
+      "id": "H",
+      "en": "None of this is an argument against solar. In hot, fast-growing countries with weak grids it delivers benefits that go well beyond carbon: solar pumps irrigate fields without diesel, schools without connections can run lights, fans and computers, and replacing generators with panels and batteries cleans the air in places such as Nigeria, where millions of homes burn diesel. The task for governments is to manage the transition rather than resist it. Distributed solar must first be counted, using import records, registration and, where necessary, satellite monitoring. Batteries can then store cheap midday power for the evening; transmission networks can be made flexible enough to move rooftop surplus to where it is needed; and low-income households can be helped to buy in. Regulators, however, are struggling to keep pace: the rules were written for a handful of large plants, not millions of roofs, and many utilities are too indebted to invest — Pakistan's power sector alone owes billions. Lebanon, whose boom may now be levelling off, hints at what progress looks like: a $250 million World Bank loan is financing solar farms, billing reform and a national control centre, on condition that rooftop systems are registered and their owners paid fairly for what they export. The real choice is not whether solar spreads, but whether its spread is planned.",
+      "zh": "以上这些都不是反对太阳能的理由。在电网薄弱、气候炎热、经济快速增长的国家，它带来的好处远超减碳：太阳能水泵让农田无需柴油即可灌溉，没有接入电网的学校也能开灯、开风扇、用电脑，而在尼日利亚这样数百万家庭烧柴油的地方，用太阳能板和电池取代发电机还能净化空气。政府要做的是管理这场转型，而不是抵制它。首先要「数清楚」分布式太阳能，用进口记录、登记注册，必要时辅以卫星监测。然后，电池可以把白天廉价的电力存到傍晚使用；输电网可以变得足够灵活，把屋顶的余电送往需要的地方；低收入家庭也可以得到帮助以参与其中。然而监管者正疲于追赶：现行规则是为少数大型电站写的，而不是为千千万万个屋顶写的，许多电力公司负债过重无力投资——仅巴基斯坦电力部门的债务就达数十亿。黎巴嫩的繁荣或许正在见顶，却也提示了进步该是什么样子：一笔 2.5 亿美元的世界银行贷款正在为太阳能电站、计费改革和国家调度中心提供资金，条件是屋顶系统必须登记，并向其所有者公平支付所输出电力的报酬。真正的选择不在于太阳能是否扩散，而在于这种扩散是否有规划。"
+    }
+  ],
+  "questions": {
+    "tfng": [
+      {
+        "n": 1,
+        "stmt": "Solar power expanded in Pakistan chiefly because the state offered generous financial support to households.",
+        "ans": "FALSE",
+        "para": "A",
+        "ev": "no subsidy programme produced it … Households and businesses bought the panels themselves",
+        "syn": "expanded chiefly because the state offered financial support ↔ no subsidy programme produced it",
+        "why": "原文明确否定了补贴的作用，说明是家庭与企业自行购买、出于电价高且不可靠。选 TRUE 是把命题当成了事实；本题不存在「原文没提」的空间，因此不是 NOT GIVEN。"
+      },
+      {
+        "n": 2,
+        "stmt": "In the six countries named, recorded solar output has grown by a factor of at least six since 2019.",
+        "ans": "TRUE",
+        "para": "B",
+        "ev": "recorded solar generation has risen more than sixfold since 2019",
+        "syn": "grown by a factor of at least six ↔ risen more than sixfold; output ↔ generation",
+        "why": "「more than sixfold」与「at least six」是同义改写，六国名单也完全对应。选 NOT GIVEN 通常是没注意到 more than = at least，而不是原文缺信息。"
+      },
+      {
+        "n": 3,
+        "stmt": "Official statistics give an accurate picture of how much solar capacity these countries now have.",
+        "ans": "FALSE",
+        "para": "C",
+        "ev": "Most installations … are never registered, so researchers reconstruct the picture from customs records and satellite photographs",
+        "syn": "official statistics give an accurate picture ↔ are never registered / goes unrecorded",
+        "why": "原文说九成六、四分之三等数据都在官方记录之外，与「准确」直接相反。误选 NOT GIVEN 多因只看到「statistics」一词便以为原文没评价其准确性。"
+      },
+      {
+        "n": 4,
+        "stmt": "For leapfrogging to occur, the new technology must be superior to existing options in every respect.",
+        "ans": "FALSE",
+        "para": "D",
+        "ev": "it has to match or beat the incumbent option in usefulness",
+        "syn": "superior in every respect ↔ match or beat … in usefulness",
+        "why": "原文只要求「在实用性上相当或更优」，并列出另外两个条件，并不要求全面超越。绝对化表述（every respect）是 FALSE 的典型信号。"
+      },
+      {
+        "n": 5,
+        "stmt": "Restrictions in some markets helped direct cheap panels towards countries such as Pakistan and Nigeria.",
+        "ans": "TRUE",
+        "para": "E",
+        "ev": "because trade barriers keep much of that surplus out of the United States and India, a large share has ended up in Pakistan and Nigeria instead",
+        "syn": "restrictions in some markets ↔ trade barriers; helped direct … towards ↔ ended up in … instead",
+        "why": "因果链在原文里完整：产能过剩 + 贸易壁垒 → 面板流向巴基斯坦、尼日利亚。注意 barriers 是「壁垒」，与「帮助」并不矛盾，它只是改变了流向。"
+      },
+      {
+        "n": 6,
+        "stmt": "Yemen's government has secured international funding to rebuild its electricity network.",
+        "ans": "NOT GIVEN",
+        "para": "E / H",
+        "ev": "Yemen 段只提到近九成人失去供电与三十六倍涨价；获得贷款的只有 Lebanon",
+        "syn": "secured international funding ↔ 原文仅写 World Bank loan 给了 Lebanon",
+        "why": "原文提到重建/贷款时不涉及也门，因此无法判断真伪。最常见的错误是把黎巴嫩的世界银行贷款记到了也门头上——这叫「张冠李戴」，属于 NOT GIVEN 而非 FALSE。"
+      }
+    ],
+    "mcq": [
+      {
+        "n": 7,
+        "q": "Why does the writer describe Pakistan's experience as both encouraging and dangerous?",
+        "opts": [
+          "It shows that clean energy can spread quickly, but also that doing so can leave the grid weaker and bills less fair.",
+          "It proves that governments are unable to influence how quickly solar is adopted.",
+          "It demonstrates that solar technology is still too costly for most families in developing countries.",
+          "It suggests that fossil fuels will remain the main source of power in hot climates."
+        ],
+        "ans": 0,
+        "para": "C",
+        "ev": "at once encouraging and dangerous … the network loses revenue, and the poorest customers … are left with larger bills",
+        "syn": "encouraging ↔ clean energy can spread quickly; dangerous ↔ grid weaker and bills less fair",
+        "why": "A 两项好处与代价一一对应。B 把「政府没主导」夸大成「政府无能为力」，原文后半段大量在讲政府该怎么做；C 与「价格暴跌」相反；D 原文的整个前提就是太阳能正在取代化石燃料。"
+      },
+      {
+        "n": 8,
+        "q": "What is meant by the 'utility death spiral'?",
+        "opts": [
+          "Power stations gradually wear out because demand keeps rising.",
+          "Higher prices caused by customers leaving drive still more customers to leave.",
+          "Companies stop maintaining transmission lines in order to save money.",
+          "Governments withdraw subsidies, so utilities are forced to close."
+        ],
+        "ans": 1,
+        "para": "F",
+        "ev": "utilities raise prices to cover the shortfall, which makes panels more attractive still, which pushes more customers away",
+        "syn": "drive still more customers to leave ↔ pushes more customers away",
+        "why": "B 复现了「涨价 → 更多人离开」的自我强化循环。A 方向相反（原文是需求下降）；C 是把「维护成本」误当成「停止维护」；D 把补贴撤出当成主因，原文说的是固定成本分摊。"
+      },
+      {
+        "n": 9,
+        "q": "According to paragraph G, why do many Pakistani solar owners remain connected to the grid?",
+        "opts": [
+          "They are legally required to keep a grid connection.",
+          "They sell a large share of their output back to the utility.",
+          "They need electricity in the evening, when their panels produce nothing.",
+          "They find batteries too unreliable to store power."
+        ],
+        "ans": 2,
+        "para": "G",
+        "ev": "cut their daytime consumption but still depend on the grid after dark",
+        "syn": "in the evening ↔ after dark; panels produce nothing ↔ (implicit) 夜间无光照",
+        "why": "C 是「白天少用、夜里靠电网」的直接改写。A 原文未提法律强制；B 原文说的是白天售电量大减，而非回售；D 未提电池可靠性，属于引入原文没有的细节。"
+      }
+    ],
+    "summary": {
+      "intro": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "parts": [
+        "The author insists that the difficulties described are not caused by solar technology itself. What lags behind is the existing power [[10]] and the institutions that run it. To plan effectively, governments first need distributed solar to appear in official [[11]], using import records, registration and satellite data. Storage allows cheap midday electricity to be used in the [[12]]. Lebanon shows what managed change looks like: outside finance is tied to registering rooftop systems and paying owners properly for any [[13]] power they export."
+      ],
+      "items": [
+        {
+          "n": 10,
+          "ans": "infrastructure",
+          "para": "H",
+          "ev": "the existing power infrastructure and the institutions running it are struggling to keep pace",
+          "syn": "lags behind ↔ struggling to keep pace; the existing power ___ ↔ power infrastructure",
+          "note": "词数限制 ONE WORD ONLY，因此不能写 power infrastructure 两个词；infrastructure 拼写较长，注意 -struc-ture。"
+        },
+        {
+          "n": 11,
+          "ans": "statistics",
+          "para": "H",
+          "ev": "Distributed solar must first be counted … in official energy statistics",
+          "syn": "appear in official ___ ↔ be counted in official energy statistics",
+          "note": "原文有 energy statistics，但空格前已有 official，故只填 statistics。填空前务必数一遍词数。"
+        },
+        {
+          "n": 12,
+          "ans": "evening",
+          "para": "H",
+          "ev": "Batteries can then store cheap midday power for the evening",
+          "syn": "used in the evening ↔ store … for the evening",
+          "note": "不要填 night：原文对应的是 evening（傍晚高峰），而 G 段「after dark」是另一处描述，不是本句依据。"
+        },
+        {
+          "n": 13,
+          "ans": "surplus",
+          "para": "H",
+          "ev": "paid fairly for what they export；transmission networks … move rooftop surplus",
+          "syn": "any surplus power ↔ rooftop surplus / what they export",
+          "note": "H 段先用 surplus 描述屋顶余电，再用 what they export 指同一物，这里取名词 surplus。填 exported 语法上也通，但原文的对应名词是 surplus。"
+        }
+      ]
+    }
+  },
+  "vocab": [
+    {"w": "subsidy", "ipa": "/ˈsʌbsədi/", "pos": "n.", "cn": "补贴；补助金", "ex": "No subsidy programme produced the boom; households simply bought the panels themselves.", "ex_cn": "这场热潮并非由补贴计划催生，家庭是自己掏钱买的面板。"},
+    {"w": "grid", "ipa": "/ɡrɪd/", "pos": "n.", "cn": "电网；输配电网络", "ex": "The national grid loses revenue every time a household installs panels.", "ex_cn": "每有一户家庭装上太阳能板，国家电网就损失一笔收入。"},
+    {"w": "speckled", "ipa": "/ˈspekld/", "pos": "adj.", "cn": "布满斑点的", "ex": "Seen from space, the city looked speckled with tiny bright rectangles.", "ex_cn": "从太空看去，这座城市像撒满了细小的亮色矩形斑点。"},
+    {"w": "fragile", "ipa": "/ˈfrædʒaɪl/", "pos": "adj.", "cn": "脆弱的；易损的", "ex": "Solar spreads fastest where grids are fragile and electricity is dear.", "ex_cn": "太阳能扩散最快的地方，正是电网脆弱、电价昂贵之处。"},
+    {"w": "behind the meter", "ipa": "/bɪˈhaɪnd ðə ˈmiːtə/", "pos": "phrase", "cn": "（装在）电表之后，即未接入公共计量系统", "ex": "Because the systems sit behind the meter, most of them never enter official records.", "ex_cn": "由于这些系统位于电表之后，多数从未进入官方记录。"},
+    {"w": "leapfrog", "ipa": "/ˈliːpfrɒɡ/", "pos": "v.", "cn": "跨越（阶段）发展", "ex": "Some economies leapfrog entire technological stages that others passed through slowly.", "ex_cn": "有些经济体跨越了别国曾缓慢经历过的整个技术阶段。"},
+    {"w": "incumbent", "ipa": "/ɪnˈkʌmbənt/", "pos": "adj.", "cn": "现有在职的；占主导地位的（技术/企业）", "ex": "A new option must match or beat the incumbent one to displace it.", "ex_cn": "新方案必须与现有方案相当或更优，才能取代它。"},
+    {"w": "tariff", "ipa": "/ˈtærɪf/", "pos": "n.", "cn": "（电、气等的）费率；关税", "ex": "Electricity tariffs have almost tripled in a decade.", "ex_cn": "电价在十年间几乎涨了两倍。"},
+    {"w": "outage", "ipa": "/ˈaʊtɪdʒ/", "pos": "n.", "cn": "停电；断供", "ex": "In some districts, outages last sixteen to twenty hours a day.", "ex_cn": "在一些地区，每天停电长达十六到二十小时。"},
+    {"w": "surplus", "ipa": "/ˈsɜːpləs/", "pos": "n./adj.", "cn": "过剩（的）；剩余（的）", "ex": "Trade barriers kept much of the surplus out of two large markets.", "ex_cn": "贸易壁垒把大部分过剩产能挡在了两个大市场之外。"},
+    {"w": "spiral", "ipa": "/ˈspaɪrəl/", "pos": "n./v.", "cn": "螺旋；不断恶化的循环", "ex": "Rising prices and departing customers form a spiral that is hard to break.", "ex_cn": "涨价与用户流失构成了一个难以打破的螺旋。"},
+    {"w": "standby", "ipa": "/ˈstændbaɪ/", "pos": "n.", "cn": "待命状态；备用", "ex": "Plants must stay on standby overnight even if they sell almost nothing.", "ex_cn": "即便几乎卖不出电，电厂在夜里也必须保持待命。"},
+    {"w": "levelling off", "ipa": "/ˈlevlɪŋ ɒf/", "pos": "phrase", "cn": "趋于平稳；停止增长", "ex": "Lebanon's extraordinary boom may now be levelling off.", "ex_cn": "黎巴嫩那场惊人的热潮如今或许正在趋于平缓。"},
+    {"w": "indebted", "ipa": "/ɪnˈdetɪd/", "pos": "adj.", "cn": "负债的", "ex": "Many utilities are too indebted to finance batteries or network upgrades.", "ex_cn": "许多电力公司负债过重，无力为电池或电网升级出资。"}
+  ],
+  "sentences": [
+    {
+      "en": "What makes the shift remarkable is that no subsidy programme produced it.",
+      "struct": "主语从句 What makes the shift remarkable + 系动词 is + 表语从句 that no subsidy programme produced it",
+      "main": "主干是 X is that Y：把「主」和「表」两块各压缩成一个名词性从句。读长句时先找 is，两边各是一个完整命题。",
+      "zh": "这一转变之所以引人注目，在于它并非由任何补贴计划催生。"
+    },
+    {
+      "en": "Countries that combine hot climates, fast-growing economies, expensive energy and fragile grids are turning to solar without waiting for policy.",
+      "struct": "主语 Countries + 定语从句 that combine A, B, C and D + 谓语 are turning to + 状语 without waiting for policy",
+      "main": "主干 Countries are turning to solar。定语从句只是把主语描述加长，四个并列名词短语一口气读完不必停顿；介词短语 without waiting 表方式。",
+      "zh": "那些同时具备炎热气候、快速增长的经济、昂贵能源和脆弱电网的国家，不等政策出台就转向了太阳能。"
+    },
+    {
+      "en": "When the customers who can afford panels stop buying, utilities raise prices to cover the shortfall, which makes panels more attractive still, which pushes more customers away.",
+      "struct": "时间状语从句 When … + 主句 utilities raise prices + 两个 which 引导的非限制性定语从句，层层递进",
+      "main": "主干只有 utilities raise prices；两个 which 分别指代前面整件事，形成因果链，是典型的「螺旋」句式。抓主干时把 which 从句当补充因果读。",
+      "zh": "当买得起太阳能板的用户不再买电，电力公司便提高电价以弥补缺口，这又让太阳能板更具吸引力，进而把更多用户推离电网。"
+    },
+    {
+      "en": "Many Pakistani solar owners cut their daytime consumption but still depend on the grid after dark, so power stations must remain on standby overnight while selling much less during the day.",
+      "struct": "并列句：分句一（but 连接两个谓语）+ so 引导的结果分句 + while 分词结构表伴随/对比",
+      "main": "两个主干：owners cut … but depend …；power stations must remain …。while selling 是省略主语的状语，逻辑主语仍是 power stations。",
+      "zh": "许多巴基斯坦的太阳能用户在白天削减用电，入夜后却仍依赖电网，因此发电站必须在夜里保持待命，而白天的售电量却大幅减少。"
+    },
+    {
+      "en": "Lebanon, whose boom may now be levelling off, hints at what progress looks like: a $250 million World Bank loan is financing solar farms, billing reform and a national control centre, on condition that rooftop systems are registered.",
+      "struct": "主语 Lebanon + 非限制性定语从句 whose boom … + 谓语 hints at + 宾语从句 what progress looks like + 冒号解释 + on condition that 引导的条件从句",
+      "main": "主干 Lebanon hints at …；两个从句一个修饰主语（whose），一个作宾语（what）。冒号后是同位解释，on condition that 表示「以…为条件」。",
+      "zh": "黎巴嫩的繁荣或许正在见顶，却也提示了进步该是什么样子：一笔 2.5 亿美元的世界银行贷款正在为太阳能电站、计费改革和国家调度中心提供资金，条件是屋顶系统必须登记。"
+    }
+  ],
+  "synonyms": [
+    {"src": "meeting roughly a quarter of national demand", "q": "supply about 25% of the country's needs", "cn": "满足约四分之一的全国需求"},
+    {"src": "no subsidy programme produced it", "q": "the state offered no financial support", "cn": "并非靠政府补贴推动"},
+    {"src": "unreliable / unstable grids", "q": "fragile electricity networks", "cn": "不稳定的电网"},
+    {"src": "risen more than sixfold", "q": "grown by a factor of at least six", "cn": "增长六倍以上"},
+    {"src": "sit behind the meter / never registered", "q": "not recorded in official statistics", "cn": "未纳入官方统计"},
+    {"src": "has to match or beat the incumbent option", "q": "must be as good as, or better than, existing technology", "cn": "须与现有技术相当或更优"},
+    {"src": "trade barriers keep surplus out of some markets", "q": "restrictions redirect cheap goods elsewhere", "cn": "贸易壁垒改变商品流向"},
+    {"src": "utilities raise prices to cover the shortfall", "q": "companies charge more because revenue has fallen", "cn": "为弥补收入缺口而涨价"},
+    {"src": "depend on the grid after dark", "q": "need electricity in the evening", "cn": "夜间依赖电网"},
+    {"src": "may now be levelling off", "q": "growth may be slowing down", "cn": "增长可能趋于平缓"},
+    {"src": "struggling to keep pace", "q": "unable to keep up with the change", "cn": "跟不上变化"},
+    {"src": "whether its spread is planned", "q": "whether the expansion is managed", "cn": "扩张是否有规划"}
+  ],
+  "checklist": [
+    "先用 20 分钟做完 13 题，不要查词，也不要看译文。",
+    "对答案只看对错，先别读解析；把错题标成 T1/F1/N1，判断错的是「信息」还是「逻辑」。",
+    "逐题读解析，重点看「同义替换」那一行：雅思阅读的失分八成出在替换没认出来，而不是没读懂。",
+    "打开译文对照重读 A–H 八段，只处理那句让你卡住的原句。",
+    "过一遍重点词汇 14 个，跟读例句一遍，把这个词放进自己的句子。",
+    "最后用 5 分钟只看同义替换表，遮住右边，试着回忆题目的说法。"
+  ]
+}

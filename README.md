@@ -1,0 +1,49 @@
+# 雅思阅读 · 每 3 天一篇
+
+单文件网页的雅思阅读练习站，本机跑在 `http://127.0.0.1:8780/`，同时发布到 GitHub Pages：
+`https://orange24893.github.io/ielts-reading/`
+
+## 目录结构
+
+```
+ielts-reading/
+├─ issues/<日期>-<主题>.json     # 每期内容（唯一需要手写/生成的文件）
+├─ build.py                      # 把 JSON 渲染成单文件网页 + 首页 + state.json + docs/
+├─ exercises/*.html              # 生成结果（单文件，可单独拷走）
+├─ docs/                         # GitHub Pages 发布目录（build.py 自动同步）
+├─ index.html                    # 首页（期号列表）
+├─ state.json                    # 主题轮换、已用来源、最新一期日期
+├─ serve.py                      # 本地服务器 127.0.0.1:8780
+└─ 打开雅思阅读.bat               # 双击启动 + 打开浏览器
+```
+
+## 生成新一期的流程
+
+1. 读 `state.json`：`next_topic` 是本期题材，`last_date` 用来判断是否到期（每 3 天一期）。
+2. 挑一篇**真实、可抓取**的英文长报道（见下方「可用来源」）。
+3. 写 `issues/<YYYY-MM-DD>-<slug>.json`，字段照抄 `issues/2026-11-27-environment.json`。
+4. 跑 `py -3.11 build.py`，控制台会打印词数；词数须在 800–1000 之间，不够就补段、超了就压段。
+5. 校验：`py -3.11 -c "import json;json.load(open('state.json',encoding='utf-8'))"`，然后在浏览器打开新页面看一遍。
+6. 发布：`git add -A && git commit -m "issue: <日期> <主题>" && git push`，Pages 约 1 分钟后生效。
+
+## 内容硬性要求
+
+- 13 题固定组合：Q1–Q6 TRUE/FALSE/NOT GIVEN，Q7–Q9 单选，Q10–Q13 摘要填空（ONE WORD ONLY）。
+- 题目与选项必须同义改写，不能照抄原文句子；答案须给段落定位 + 同义替换点 + 干扰项分析。
+- 每段给中文翻译，段落标 A/B/C…；译文默认折叠。
+- 词汇 12–16 个：词、音标、词性/释义、英文例句 + 中文译文（不写用法提示）。
+- 长难句 3–5 句：标注结构 + 怎么抓主干。
+- 同义替换表 10 行以上：原文表达 ↔ 题目替换 ↔ 中文释义。
+- 顶部必须给可点击来源链接；若为改写，标「教学改写」并写明改写范围，不得虚构来源或数据。
+
+## 可用来源（本机网络实测）
+
+- 可访问：`e360.yale.edu`（环境/气候）、`news.mit.edu`（科技）、`aeon.co`（社会/心理）、`hbr.org`（商业）、
+  `sciencenews.org`、`quantamagazine.org`、`ourworldindata.org`、`sciencedaily.com`、`nationalarchives.gov.uk`（历史）、`apa.org`（心理）。
+- 连不上：theguardian.com、bbc.com、wikipedia.org、phys.org、science.org、npr.org、pewresearch.org（curl 超时或被墙）。
+- 抓正文用 `curl -sL -A "Mozilla/5.0 ... Chrome/126"`，bbc 那类站即使换 UA 也不通，别浪费轮次。
+
+## 主题循环
+
+环境 → 科技 → 社会 → 教育 → 心理 → 商业 → 历史 → 环境 …
+主题由 `state.json` 的 `next_topic` 决定，`build.py` 会自动推算下一期；不要跳题材、不要重复已用来源（见 `sources_used`）。
