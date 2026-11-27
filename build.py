@@ -288,12 +288,17 @@ def render(issue: dict) -> str:
 </header>
 
 <nav class="toc"><div class="inner">
-  <a href="#questions">题目</a><a href="#passage">原文与译文</a><a href="#vocab">重点词汇</a>
+  <a href="#passage">原文</a><a href="#questions">题目</a><a href="#vocab">重点词汇</a>
   <a href="#sentences">长难句</a><a href="#synonyms">同义替换表</a><a href="#plan">今日流程</a>
 </div></nav>
 
+<section id="passage">
+  <h2>一 · 英文原文（段落 A–H，译文可展开）</h2>
+  <div class="card passage">{passage}</div>
+</section>
+
 <section id="questions">
-  <h2>一 · 题目 13 道</h2>
+  <h2>二 · 题目 13 道</h2>
   <div class="card">
     <h3>Q1–Q6 判断题</h3>
     <div class="instruction">Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.</div>
@@ -303,11 +308,6 @@ def render(issue: dict) -> str:
     {mcq}
     {summary}
   </div>
-</section>
-
-<section id="passage">
-  <h2>二 · 英文原文与逐段翻译</h2>
-  <div class="card passage">{passage}</div>
 </section>
 
 <section id="vocab">
