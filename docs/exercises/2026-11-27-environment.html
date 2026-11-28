@@ -538,7 +538,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     var hint = right === qBlocks.length ? '全对，下一期可以试试更难的题材'
       : (pct >= 85 ? '很稳，重点看错题是哪个替换没认出来'
       : (pct >= 60 ? '过线边缘，先把错题的同义替换点抄下来' : '先不追速度，把原文重读一遍再重做'));
-    var msg = '答对 ' + right + ' / ' + qBlocks.length + '（' + pct + '%）· ' + hint;
+    var msg = '答对 ' + right + ' / ' + qBlocks.length + '（' + pct + '%）· ' + hint
+      + '　｜　想让我逐题讲错因：点「复制答案记录」，把那行贴到聊天里。';
     Array.prototype.forEach.call(document.querySelectorAll('.score'), function(s){
       s.textContent = msg; s.classList.add('show');
     });
