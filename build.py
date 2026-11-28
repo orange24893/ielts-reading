@@ -74,6 +74,27 @@ h3{font-size:17px;margin:24px 0 8px}
 .ctx{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace;font-size:14px;color:var(--muted)}
 .opts{margin:10px 0 4px;padding:0;list-style:none}
 .opts li{margin:5px 0;padding-left:26px;position:relative;font-size:15.5px}
+.opts li[data-k]{cursor:pointer;border-radius:8px;padding:6px 8px 6px 30px;border:1px solid transparent}
+.opts li[data-k]:hover{background:#f4f8fb;border-color:var(--line)}
+.opts li.sel{background:var(--accent-soft);border-color:var(--accent)}
+.opts li.sel .k{color:var(--accent)}
+.quizbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:12px 0 4px;margin:0 0 6px}
+.quizbar button{font:600 13.5px/1 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ padding:10px 15px;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--muted);cursor:pointer}
+.quizbar button:hover{border-color:var(--accent);color:var(--accent)}
+.quizbar button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.quizbar button.primary:hover{background:#275a75}
+.score{display:none;font:600 14px/1.6 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ background:#eef7f1;color:#20583f;border:1px solid #cfe6da;border-radius:10px;padding:10px 14px;margin:0 0 14px}
+.score.show{display:block}
+.badge{font:700 12.5px/1 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ display:block;width:fit-content;padding:4px 9px;border-radius:6px;margin:0 0 8px}
+.badge.ok{background:#e6f3ec;color:var(--ok)}
+.badge.bad{background:#fbeae8;color:var(--bad)}
+details.ans.locked>summary{color:#9aa7b6;cursor:not-allowed}
+details.ans.locked>summary::before{content:"🔒 "}
+input.blank.ok{border-bottom-color:var(--ok);background:#f1f9f4}
+input.blank.bad{border-bottom-color:var(--bad);background:#fdf4f3}
 .opts .k{position:absolute;left:0;top:0;font:700 13px/1.9 -apple-system,"Segoe UI",sans-serif;color:var(--muted)}
 .tfng{display:flex;gap:8px;margin:10px 0 2px}
 .tfng button{font:600 13px/1 -apple-system,"Segoe UI",Roboto,sans-serif;padding:7px 13px;border-radius:8px;
@@ -141,14 +162,157 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 """
 
 JS = """
-document.querySelectorAll('.tfng').forEach(function(box){
-  box.addEventListener('click', function(e){
-    if(e.target.tagName!=='BUTTON') return;
-    box.querySelectorAll('button').forEach(function(b){b.classList.remove('sel');});
-    e.target.classList.add('sel');
+(function(){
+  var date = document.body.getAttribute('data-date') || 'x';
+  var KEY = 'ielts-answers-' + date;
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e){ state = {}; }
+  var qBlocks = Array.prototype.slice.call(document.querySelectorAll('.q[data-q]'));
+
+  function save(){ try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e){} }
+  function norm(s){ return String(s || '').toLowerCase().replace(/\\s+/g,' ').replace(/[.,;:!?"'\\u2019()]/g,'').trim(); }
+
+  function apply(){
+    qBlocks.forEach(function(q){
+      var v = state[q.dataset.q];
+      var tf = q.querySelector('.tfng');
+      if (tf) { Array.prototype.forEach.call(tf.querySelectorAll('button'), function(b){
+        b.classList.toggle('sel', v != null && b.textContent.trim() === v); }); }
+      var opts = q.querySelector('.opts');
+      if (opts) { Array.prototype.forEach.call(opts.querySelectorAll('li'), function(li){
+        li.classList.toggle('sel', v != null && li.dataset.k === v); }); }
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('input.blank'), function(inp){
+      var v = state['b' + inp.dataset.q];
+      if (v != null && inp.value !== v) inp.value = v;
+    });
+  }
+
+  function mark(q, ok, got, ans){
+    var badge = q.querySelector('.badge');
+    if (!badge){ badge = document.createElement('div'); badge.className = 'badge'; q.insertBefore(badge, q.firstChild); }
+    badge.className = 'badge ' + (ok ? 'ok' : 'bad');
+    badge.textContent = ok ? '✓ 正确' : (got ? '✗ 你的答案：' + got + '　正确：' + ans : '✗ 未作答　正确：' + ans);
+    q.classList.toggle('ok', ok);
+    q.classList.toggle('bad', !ok);
+  }
+
+  function grade(){
+    var right = 0;
+    qBlocks.forEach(function(q){
+      var ans = q.dataset.ans || '';
+      var got = q.dataset.kind === 'blank' ? (state['b' + q.dataset.q] || '') : (state[q.dataset.q] || '');
+      var ok = norm(got) !== '' && norm(got) === norm(ans);
+      if (ok) right++;
+      mark(q, ok, got, ans);
+      var d = q.querySelector('details.ans');
+      if (d){ d.classList.remove('locked'); if (!ok) d.open = true; }
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('input.blank'), function(inp){
+      var v = inp.value, ok = norm(v) !== '' && norm(v) === norm(inp.dataset.ans);
+      inp.classList.toggle('ok', ok);
+      inp.classList.toggle('bad', !ok);
+    });
+    var el = document.querySelector('.score');
+    var pct = Math.round(right / qBlocks.length * 100);
+    var hint = right === qBlocks.length ? '全对，下一期可以试试更难的题材'
+      : (pct >= 85 ? '很稳，重点看错题是哪个替换没认出来'
+      : (pct >= 60 ? '过线边缘，先把错题的同义替换点抄下来' : '先不追速度，把原文重读一遍再重做'));
+    var msg = '答对 ' + right + ' / ' + qBlocks.length + '（' + pct + '%）· ' + hint;
+    Array.prototype.forEach.call(document.querySelectorAll('.score'), function(s){
+      s.textContent = msg; s.classList.add('show');
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.quizbar'), function(bar){
+      bar.classList.add('graded');
+    });
+    window.scrollTo({ top: document.getElementById('questions').offsetTop - 40, behavior: 'smooth' });
+  }
+
+  function reset(){
+    state = {};
+    try { localStorage.removeItem(KEY); } catch(e){}
+    qBlocks.forEach(function(q){
+      q.classList.remove('ok','bad');
+      var b = q.querySelector('.badge'); if (b) b.remove();
+      var d = q.querySelector('details.ans'); if (d){ d.classList.add('locked'); d.open = false; }
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('input.blank'), function(inp){
+      inp.value = ''; inp.classList.remove('ok','bad');
+    });
+    var el = document.querySelector('.score');
+    Array.prototype.forEach.call(document.querySelectorAll('.score'), function(s){
+      s.textContent = ''; s.classList.remove('show');
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.quizbar'), function(bar){ bar.classList.remove('graded'); });
+    apply();
+    window.scrollTo({ top: document.getElementById('questions').offsetTop - 40, behavior: 'smooth' });
+  }
+
+  function unlockAll(){
+    Array.prototype.forEach.call(document.querySelectorAll('details.ans'), function(d){ d.classList.remove('locked'); });
+    Array.prototype.forEach.call(document.querySelectorAll('.quizbar'), function(bar){ bar.classList.add('graded'); });
+  }
+
+  function copyRecord(btn){
+    var lines = [];
+    qBlocks.forEach(function(q){
+      var got = q.dataset.kind === 'blank' ? (state['b' + q.dataset.q] || '') : (state[q.dataset.q] || '');
+      lines.push('Q' + q.dataset.q + ' ' + (got || '—'));
+    });
+    var txt = 'IELTS Reading ' + date + ' 我的答案：' + lines.join(' / ') + '　（做完批改后想让你讲讲错题）';
+    var done = function(){ if (btn){ var old = btn.textContent; btn.textContent = '已复制'; setTimeout(function(){ btn.textContent = old; }, 1600); } };
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(done, function(){ window.prompt('复制下面这段发给小橘子：', txt); });
+    } else { window.prompt('复制下面这段发给小橘子：', txt); }
+  }
+
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('.tfng button');
+    if (b){ var q1 = b.closest('.q'); state[q1.dataset.q] = b.textContent.trim(); apply(); save(); return; }
+    var li = e.target.closest('.opts li');
+    if (li){ var q2 = li.closest('.q'); state[q2.dataset.q] = li.dataset.k; apply(); save(); return; }
+    var act = e.target.closest('[data-action]');
+    if (act){
+      var a = act.getAttribute('data-action');
+      if (a === 'grade') grade();
+      else if (a === 'reset') reset();
+      else if (a === 'unlock') unlockAll();
+      else if (a === 'copy') copyRecord(act);
+    }
   });
-});
+
+  document.addEventListener('input', function(e){
+    if (e.target.matches && e.target.matches('input.blank')){
+      state['b' + e.target.dataset.q] = e.target.value;
+      e.target.classList.remove('ok','bad');
+      save();
+    }
+  });
+
+  // 未批改时，解析默认锁住
+  Array.prototype.forEach.call(document.querySelectorAll('details.ans.locked > summary'), function(s){
+    s.setAttribute('title', '先做完这题，再点「交卷批改」解锁解析');
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('details.ans.locked'), function(d){
+    d.addEventListener('toggle', function(){
+      if (d.open && d.classList.contains('locked')) { d.open = false; }
+    });
+  });
+
+  apply();
+})();
 """
+
+QUIZBAR = """
+    <div class="quizbar">
+      <button type="button" class="primary" data-action="grade">交卷批改</button>
+      <button type="button" class="ghost" data-action="reset">重做</button>
+      <button type="button" class="ghost" data-action="unlock">直接看全部解析</button>
+      <button type="button" class="ghost" data-action="copy">复制答案记录</button>
+    </div>
+    <div class="score"></div>
+"""
+
 
 
 def esc(s: str) -> str:
@@ -161,12 +325,12 @@ def word_count(issue: dict) -> int:
 
 def render_question_block(q: dict) -> str:
     return f"""
-    <div class="q" id="q{q['n']}">
+    <div class="q" id="q{q['n']}" data-q="{q['n']}" data-kind="tfng" data-ans="{esc(q['ans'])}">
       <div class="qtext"><span class="qn">Q{q['n']}</span>{esc(q['stmt'])}</div>
       <div class="tfng" data-q="{q['n']}">
         <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
       </div>
-      <details class="ans"><summary>答案与解析</summary><div class="body">
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
         <div class="ansline"><span class="pill ok">{esc(q['ans'])}</span><span class="lbl">定位</span> 段落 {esc(q['para'])}</div>
         <p><span class="lbl">原文依据：</span>“{esc(q['ev'])}”</p>
         <p><span class="lbl">同义替换：</span>{esc(q['syn'])}</p>
@@ -176,15 +340,15 @@ def render_question_block(q: dict) -> str:
 
 
 def render_mcq(q: dict) -> str:
-    opts = "".join(
-        f'<li><span class="k">{"ABCD"[i]}</span>{esc(o)}</li>' for i, o in enumerate(q["opts"])
-    )
     letters = "ABCD"
+    opts = "".join(
+        f'<li data-k="{letters[i]}"><span class="k">{letters[i]}</span>{esc(o)}</li>' for i, o in enumerate(q["opts"])
+    )
     return f"""
-    <div class="q" id="q{q['n']}">
+    <div class="q" id="q{q['n']}" data-q="{q['n']}" data-kind="mcq" data-ans="{letters[q['ans']]}">
       <div class="qtext"><span class="qn">Q{q['n']}</span>{esc(q['q'])}</div>
       <ul class="opts">{opts}</ul>
-      <details class="ans"><summary>答案与解析</summary><div class="body">
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
         <div class="ansline"><span class="pill ok">{letters[q['ans']]}</span><span class="lbl">定位</span> 段落 {esc(q['para'])}</div>
         <p><span class="lbl">原文依据：</span>“{esc(q['ev'])}”</p>
         <p><span class="lbl">同义替换：</span>{esc(q['syn'])}</p>
@@ -199,14 +363,16 @@ def render_summary(summary: dict) -> str:
     for raw in summary["parts"]:
         def repl(m):
             n = int(m.group(1))
-            return f'<input class="blank" id="b{n}" inputmode="text" autocomplete="off" aria-label="Q{n}">'
+            return (f'<input class="blank" id="b{n}" data-q="{n}" inputmode="text" '
+                    f'autocomplete="off" spellcheck="false" aria-label="Q{n}" '
+                    f'data-ans="{esc(items[n]["ans"])}">')
         seg = re.sub(r"\[\[(\d+)\]\]", repl, esc(raw))
         parts.append(f"<p>{seg}</p>")
     body = "".join(parts)
-    answers = "".join(f"""
-      <div class="q" id="q{it['n']}">
+    blocks = "".join(f"""
+      <div class="q" id="q{it['n']}" data-q="{it['n']}" data-kind="blank" data-ans="{esc(it['ans'])}">
         <div class="qtext"><span class="qn">Q{it['n']}</span><span class="ctx">{esc(it.get('ctx','摘要中的一个空格'))}</span></div>
-        <details class="ans"><summary>答案与解析</summary><div class="body">
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
           <div class="ansline"><span class="pill ok">{esc(it['ans'])}</span><span class="lbl">定位</span> 段落 {esc(it['para'])}</div>
           <p><span class="lbl">原文依据：</span>“{esc(it['ev'])}”</p>
           <p><span class="lbl">同义替换：</span>{esc(it['syn'])}</p>
@@ -217,7 +383,8 @@ def render_summary(summary: dict) -> str:
     <h3>Q{summary['items'][0]['n']}–Q{summary['items'][-1]['n']} 摘要填空</h3>
     <div class="instruction">{esc(summary['intro'])}</div>
     <div class="summarytext">{body}</div>
-    {answers}"""
+    {blocks}"""
+
 
 
 def render(issue: dict) -> str:
@@ -267,7 +434,7 @@ def render(issue: dict) -> str:
 <meta name="description" content="{esc(issue['topic'])}类雅思阅读练习：13 题 + 逐题解析 + 逐段翻译 + 词汇与长难句。">
 <style>{CSS}</style>
 </head>
-<body>
+<body data-date="{esc(issue['date'])}">
 <div class="wrap">
 <header class="top">
   <div class="kicker">IELTS Reading · 第 {issue.get('slot', 1)} 期 · {esc(issue['date'])}</div>
@@ -300,6 +467,8 @@ def render(issue: dict) -> str:
 <section id="questions">
   <h2>二 · 题目 13 道</h2>
   <div class="card">
+    <div class="instruction">选完 13 题后点「交卷批改」：当场判分，错题的解析会自动展开。答案记在本机，刷新不会丢。</div>
+    {QUIZBAR}
     <h3>Q1–Q6 判断题</h3>
     <div class="instruction">Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.</div>
     {tfng}
@@ -307,6 +476,7 @@ def render(issue: dict) -> str:
     <div class="instruction">Choose the best answer, A, B, C or D.</div>
     {mcq}
     {summary}
+    {QUIZBAR}
   </div>
 </section>
 

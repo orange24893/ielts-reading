@@ -51,6 +51,27 @@ h3{font-size:17px;margin:24px 0 8px}
 .ctx{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace;font-size:14px;color:var(--muted)}
 .opts{margin:10px 0 4px;padding:0;list-style:none}
 .opts li{margin:5px 0;padding-left:26px;position:relative;font-size:15.5px}
+.opts li[data-k]{cursor:pointer;border-radius:8px;padding:6px 8px 6px 30px;border:1px solid transparent}
+.opts li[data-k]:hover{background:#f4f8fb;border-color:var(--line)}
+.opts li.sel{background:var(--accent-soft);border-color:var(--accent)}
+.opts li.sel .k{color:var(--accent)}
+.quizbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:12px 0 4px;margin:0 0 6px}
+.quizbar button{font:600 13.5px/1 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ padding:10px 15px;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--muted);cursor:pointer}
+.quizbar button:hover{border-color:var(--accent);color:var(--accent)}
+.quizbar button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.quizbar button.primary:hover{background:#275a75}
+.score{display:none;font:600 14px/1.6 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ background:#eef7f1;color:#20583f;border:1px solid #cfe6da;border-radius:10px;padding:10px 14px;margin:0 0 14px}
+.score.show{display:block}
+.badge{font:700 12.5px/1 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ display:block;width:fit-content;padding:4px 9px;border-radius:6px;margin:0 0 8px}
+.badge.ok{background:#e6f3ec;color:var(--ok)}
+.badge.bad{background:#fbeae8;color:var(--bad)}
+details.ans.locked>summary{color:#9aa7b6;cursor:not-allowed}
+details.ans.locked>summary::before{content:"🔒 "}
+input.blank.ok{border-bottom-color:var(--ok);background:#f1f9f4}
+input.blank.bad{border-bottom-color:var(--bad);background:#fdf4f3}
 .opts .k{position:absolute;left:0;top:0;font:700 13px/1.9 -apple-system,"Segoe UI",sans-serif;color:var(--muted)}
 .tfng{display:flex;gap:8px;margin:10px 0 2px}
 .tfng button{font:600 13px/1 -apple-system,"Segoe UI",Roboto,sans-serif;padding:7px 13px;border-radius:8px;
@@ -117,7 +138,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 }
 </style>
 </head>
-<body>
+<body data-date="2026-11-27">
 <div class="wrap">
 <header class="top">
   <div class="kicker">IELTS Reading · 第 1 期 · 2026-11-27</div>
@@ -150,75 +171,85 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 <section id="questions">
   <h2>二 · 题目 13 道</h2>
   <div class="card">
+    <div class="instruction">选完 13 题后点「交卷批改」：当场判分，错题的解析会自动展开。答案记在本机，刷新不会丢。</div>
+    
+    <div class="quizbar">
+      <button type="button" class="primary" data-action="grade">交卷批改</button>
+      <button type="button" class="ghost" data-action="reset">重做</button>
+      <button type="button" class="ghost" data-action="unlock">直接看全部解析</button>
+      <button type="button" class="ghost" data-action="copy">复制答案记录</button>
+    </div>
+    <div class="score"></div>
+
     <h3>Q1–Q6 判断题</h3>
     <div class="instruction">Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.</div>
     
-    <div class="q" id="q1">
+    <div class="q" id="q1" data-q="1" data-kind="tfng" data-ans="FALSE">
       <div class="qtext"><span class="qn">Q1</span>Solar power expanded in Pakistan chiefly because the state offered generous financial support to households.</div>
       <div class="tfng" data-q="1">
         <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
       </div>
-      <details class="ans"><summary>答案与解析</summary><div class="body">
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
         <div class="ansline"><span class="pill ok">FALSE</span><span class="lbl">定位</span> 段落 A</div>
         <p><span class="lbl">原文依据：</span>“no subsidy programme produced it … Households and businesses bought the panels themselves”</p>
         <p><span class="lbl">同义替换：</span>expanded chiefly because the state offered financial support ↔ no subsidy programme produced it</p>
         <p><span class="lbl">干扰项分析：</span>原文明确否定了补贴的作用，说明是家庭与企业自行购买、出于电价高且不可靠。选 TRUE 是把命题当成了事实；本题不存在「原文没提」的空间，因此不是 NOT GIVEN。</p>
       </div></details>
     </div>
-    <div class="q" id="q2">
+    <div class="q" id="q2" data-q="2" data-kind="tfng" data-ans="TRUE">
       <div class="qtext"><span class="qn">Q2</span>In the six countries named, recorded solar output has grown by a factor of at least six since 2019.</div>
       <div class="tfng" data-q="2">
         <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
       </div>
-      <details class="ans"><summary>答案与解析</summary><div class="body">
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
         <div class="ansline"><span class="pill ok">TRUE</span><span class="lbl">定位</span> 段落 B</div>
         <p><span class="lbl">原文依据：</span>“recorded solar generation has risen more than sixfold since 2019”</p>
         <p><span class="lbl">同义替换：</span>grown by a factor of at least six ↔ risen more than sixfold; output ↔ generation</p>
         <p><span class="lbl">干扰项分析：</span>「more than sixfold」与「at least six」是同义改写，六国名单也完全对应。选 NOT GIVEN 通常是没注意到 more than = at least，而不是原文缺信息。</p>
       </div></details>
     </div>
-    <div class="q" id="q3">
+    <div class="q" id="q3" data-q="3" data-kind="tfng" data-ans="FALSE">
       <div class="qtext"><span class="qn">Q3</span>Official statistics give an accurate picture of how much solar capacity these countries now have.</div>
       <div class="tfng" data-q="3">
         <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
       </div>
-      <details class="ans"><summary>答案与解析</summary><div class="body">
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
         <div class="ansline"><span class="pill ok">FALSE</span><span class="lbl">定位</span> 段落 C</div>
         <p><span class="lbl">原文依据：</span>“Most installations … are never registered, so researchers reconstruct the picture from customs records and satellite photographs”</p>
         <p><span class="lbl">同义替换：</span>official statistics give an accurate picture ↔ are never registered / goes unrecorded</p>
         <p><span class="lbl">干扰项分析：</span>原文说九成六、四分之三等数据都在官方记录之外，与「准确」直接相反。误选 NOT GIVEN 多因只看到「statistics」一词便以为原文没评价其准确性。</p>
       </div></details>
     </div>
-    <div class="q" id="q4">
+    <div class="q" id="q4" data-q="4" data-kind="tfng" data-ans="FALSE">
       <div class="qtext"><span class="qn">Q4</span>For leapfrogging to occur, the new technology must be superior to existing options in every respect.</div>
       <div class="tfng" data-q="4">
         <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
       </div>
-      <details class="ans"><summary>答案与解析</summary><div class="body">
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
         <div class="ansline"><span class="pill ok">FALSE</span><span class="lbl">定位</span> 段落 D</div>
         <p><span class="lbl">原文依据：</span>“it has to match or beat the incumbent option in usefulness”</p>
         <p><span class="lbl">同义替换：</span>superior in every respect ↔ match or beat … in usefulness</p>
         <p><span class="lbl">干扰项分析：</span>原文只要求「在实用性上相当或更优」，并列出另外两个条件，并不要求全面超越。绝对化表述（every respect）是 FALSE 的典型信号。</p>
       </div></details>
     </div>
-    <div class="q" id="q5">
+    <div class="q" id="q5" data-q="5" data-kind="tfng" data-ans="TRUE">
       <div class="qtext"><span class="qn">Q5</span>Restrictions in some markets helped direct cheap panels towards countries such as Pakistan and Nigeria.</div>
       <div class="tfng" data-q="5">
         <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
       </div>
-      <details class="ans"><summary>答案与解析</summary><div class="body">
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
         <div class="ansline"><span class="pill ok">TRUE</span><span class="lbl">定位</span> 段落 E</div>
         <p><span class="lbl">原文依据：</span>“because trade barriers keep much of that surplus out of the United States and India, a large share has ended up in Pakistan and Nigeria instead”</p>
         <p><span class="lbl">同义替换：</span>restrictions in some markets ↔ trade barriers; helped direct … towards ↔ ended up in … instead</p>
         <p><span class="lbl">干扰项分析：</span>因果链在原文里完整：产能过剩 + 贸易壁垒 → 面板流向巴基斯坦、尼日利亚。注意 barriers 是「壁垒」，与「帮助」并不矛盾，它只是改变了流向。</p>
       </div></details>
     </div>
-    <div class="q" id="q6">
+    <div class="q" id="q6" data-q="6" data-kind="tfng" data-ans="NOT GIVEN">
       <div class="qtext"><span class="qn">Q6</span>Yemen's government has secured international funding to rebuild its electricity network.</div>
       <div class="tfng" data-q="6">
         <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
       </div>
-      <details class="ans"><summary>答案与解析</summary><div class="body">
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
         <div class="ansline"><span class="pill ok">NOT GIVEN</span><span class="lbl">定位</span> 段落 E / H</div>
         <p><span class="lbl">原文依据：</span>“Yemen 段只提到近九成人失去供电与三十六倍涨价；获得贷款的只有 Lebanon”</p>
         <p><span class="lbl">同义替换：</span>secured international funding ↔ 原文仅写 World Bank loan 给了 Lebanon</p>
@@ -228,30 +259,30 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     <h3>Q7–Q9 单项选择</h3>
     <div class="instruction">Choose the best answer, A, B, C or D.</div>
     
-    <div class="q" id="q7">
+    <div class="q" id="q7" data-q="7" data-kind="mcq" data-ans="A">
       <div class="qtext"><span class="qn">Q7</span>Why does the writer describe Pakistan's experience as both encouraging and dangerous?</div>
-      <ul class="opts"><li><span class="k">A</span>It shows that clean energy can spread quickly, but also that doing so can leave the grid weaker and bills less fair.</li><li><span class="k">B</span>It proves that governments are unable to influence how quickly solar is adopted.</li><li><span class="k">C</span>It demonstrates that solar technology is still too costly for most families in developing countries.</li><li><span class="k">D</span>It suggests that fossil fuels will remain the main source of power in hot climates.</li></ul>
-      <details class="ans"><summary>答案与解析</summary><div class="body">
+      <ul class="opts"><li data-k="A"><span class="k">A</span>It shows that clean energy can spread quickly, but also that doing so can leave the grid weaker and bills less fair.</li><li data-k="B"><span class="k">B</span>It proves that governments are unable to influence how quickly solar is adopted.</li><li data-k="C"><span class="k">C</span>It demonstrates that solar technology is still too costly for most families in developing countries.</li><li data-k="D"><span class="k">D</span>It suggests that fossil fuels will remain the main source of power in hot climates.</li></ul>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
         <div class="ansline"><span class="pill ok">A</span><span class="lbl">定位</span> 段落 C</div>
         <p><span class="lbl">原文依据：</span>“at once encouraging and dangerous … the network loses revenue, and the poorest customers … are left with larger bills”</p>
         <p><span class="lbl">同义替换：</span>encouraging ↔ clean energy can spread quickly; dangerous ↔ grid weaker and bills less fair</p>
         <p><span class="lbl">干扰项分析：</span>A 两项好处与代价一一对应。B 把「政府没主导」夸大成「政府无能为力」，原文后半段大量在讲政府该怎么做；C 与「价格暴跌」相反；D 原文的整个前提就是太阳能正在取代化石燃料。</p>
       </div></details>
     </div>
-    <div class="q" id="q8">
+    <div class="q" id="q8" data-q="8" data-kind="mcq" data-ans="B">
       <div class="qtext"><span class="qn">Q8</span>What is meant by the 'utility death spiral'?</div>
-      <ul class="opts"><li><span class="k">A</span>Power stations gradually wear out because demand keeps rising.</li><li><span class="k">B</span>Higher prices caused by customers leaving drive still more customers to leave.</li><li><span class="k">C</span>Companies stop maintaining transmission lines in order to save money.</li><li><span class="k">D</span>Governments withdraw subsidies, so utilities are forced to close.</li></ul>
-      <details class="ans"><summary>答案与解析</summary><div class="body">
+      <ul class="opts"><li data-k="A"><span class="k">A</span>Power stations gradually wear out because demand keeps rising.</li><li data-k="B"><span class="k">B</span>Higher prices caused by customers leaving drive still more customers to leave.</li><li data-k="C"><span class="k">C</span>Companies stop maintaining transmission lines in order to save money.</li><li data-k="D"><span class="k">D</span>Governments withdraw subsidies, so utilities are forced to close.</li></ul>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
         <div class="ansline"><span class="pill ok">B</span><span class="lbl">定位</span> 段落 F</div>
         <p><span class="lbl">原文依据：</span>“utilities raise prices to cover the shortfall, which makes panels more attractive still, which pushes more customers away”</p>
         <p><span class="lbl">同义替换：</span>drive still more customers to leave ↔ pushes more customers away</p>
         <p><span class="lbl">干扰项分析：</span>B 复现了「涨价 → 更多人离开」的自我强化循环。A 方向相反（原文是需求下降）；C 是把「维护成本」误当成「停止维护」；D 把补贴撤出当成主因，原文说的是固定成本分摊。</p>
       </div></details>
     </div>
-    <div class="q" id="q9">
+    <div class="q" id="q9" data-q="9" data-kind="mcq" data-ans="C">
       <div class="qtext"><span class="qn">Q9</span>According to paragraph G, why do many Pakistani solar owners remain connected to the grid?</div>
-      <ul class="opts"><li><span class="k">A</span>They are legally required to keep a grid connection.</li><li><span class="k">B</span>They sell a large share of their output back to the utility.</li><li><span class="k">C</span>They need electricity in the evening, when their panels produce nothing.</li><li><span class="k">D</span>They find batteries too unreliable to store power.</li></ul>
-      <details class="ans"><summary>答案与解析</summary><div class="body">
+      <ul class="opts"><li data-k="A"><span class="k">A</span>They are legally required to keep a grid connection.</li><li data-k="B"><span class="k">B</span>They sell a large share of their output back to the utility.</li><li data-k="C"><span class="k">C</span>They need electricity in the evening, when their panels produce nothing.</li><li data-k="D"><span class="k">D</span>They find batteries too unreliable to store power.</li></ul>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
         <div class="ansline"><span class="pill ok">C</span><span class="lbl">定位</span> 段落 G</div>
         <p><span class="lbl">原文依据：</span>“cut their daytime consumption but still depend on the grid after dark”</p>
         <p><span class="lbl">同义替换：</span>in the evening ↔ after dark; panels produce nothing ↔ (implicit) 夜间无光照</p>
@@ -261,44 +292,53 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     
     <h3>Q10–Q13 摘要填空</h3>
     <div class="instruction">Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.</div>
-    <div class="summarytext"><p>The author insists that the difficulties described are not caused by solar technology itself. What lags behind is the existing power <input class="blank" id="b10" inputmode="text" autocomplete="off" aria-label="Q10"> and the institutions that run it. To plan effectively, governments first need distributed solar to appear in official <input class="blank" id="b11" inputmode="text" autocomplete="off" aria-label="Q11">, using import records, registration and satellite data. Storage allows cheap midday electricity to be used in the <input class="blank" id="b12" inputmode="text" autocomplete="off" aria-label="Q12">. Lebanon shows what managed change looks like: outside finance is tied to registering rooftop systems and paying owners properly for any <input class="blank" id="b13" inputmode="text" autocomplete="off" aria-label="Q13"> power they export.</p></div>
+    <div class="summarytext"><p>The author insists that the difficulties described are not caused by solar technology itself. What lags behind is the existing power <input class="blank" id="b10" data-q="10" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q10" data-ans="infrastructure"> and the institutions that run it. To plan effectively, governments first need distributed solar to appear in official <input class="blank" id="b11" data-q="11" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q11" data-ans="statistics">, using import records, registration and satellite data. Storage allows cheap midday electricity to be used in the <input class="blank" id="b12" data-q="12" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q12" data-ans="evening">. Lebanon shows what managed change looks like: outside finance is tied to registering rooftop systems and paying owners properly for any <input class="blank" id="b13" data-q="13" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q13" data-ans="surplus"> power they export.</p></div>
     
-      <div class="q" id="q10">
+      <div class="q" id="q10" data-q="10" data-kind="blank" data-ans="infrastructure">
         <div class="qtext"><span class="qn">Q10</span><span class="ctx">the existing power ______</span></div>
-        <details class="ans"><summary>答案与解析</summary><div class="body">
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
           <div class="ansline"><span class="pill ok">infrastructure</span><span class="lbl">定位</span> 段落 H</div>
           <p><span class="lbl">原文依据：</span>“the existing power infrastructure and the institutions running it are struggling to keep pace”</p>
           <p><span class="lbl">同义替换：</span>lags behind ↔ struggling to keep pace; the existing power ___ ↔ power infrastructure</p>
           <p><span class="lbl">失分提醒：</span>词数限制 ONE WORD ONLY，因此不能写 power infrastructure 两个词；infrastructure 拼写较长，注意 -struc-ture。</p>
         </div></details>
       </div>
-      <div class="q" id="q11">
+      <div class="q" id="q11" data-q="11" data-kind="blank" data-ans="statistics">
         <div class="qtext"><span class="qn">Q11</span><span class="ctx">official ______</span></div>
-        <details class="ans"><summary>答案与解析</summary><div class="body">
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
           <div class="ansline"><span class="pill ok">statistics</span><span class="lbl">定位</span> 段落 H</div>
           <p><span class="lbl">原文依据：</span>“Distributed solar must first be counted … in official energy statistics”</p>
           <p><span class="lbl">同义替换：</span>appear in official ___ ↔ be counted in official energy statistics</p>
           <p><span class="lbl">失分提醒：</span>原文有 energy statistics，但空格前已有 official，故只填 statistics。填空前务必数一遍词数。</p>
         </div></details>
       </div>
-      <div class="q" id="q12">
+      <div class="q" id="q12" data-q="12" data-kind="blank" data-ans="evening">
         <div class="qtext"><span class="qn">Q12</span><span class="ctx">used in the ______</span></div>
-        <details class="ans"><summary>答案与解析</summary><div class="body">
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
           <div class="ansline"><span class="pill ok">evening</span><span class="lbl">定位</span> 段落 H</div>
           <p><span class="lbl">原文依据：</span>“Batteries can then store cheap midday power for the evening”</p>
           <p><span class="lbl">同义替换：</span>used in the evening ↔ store … for the evening</p>
           <p><span class="lbl">失分提醒：</span>不要填 night：原文对应的是 evening（傍晚高峰），而 G 段「after dark」是另一处描述，不是本句依据。</p>
         </div></details>
       </div>
-      <div class="q" id="q13">
+      <div class="q" id="q13" data-q="13" data-kind="blank" data-ans="surplus">
         <div class="qtext"><span class="qn">Q13</span><span class="ctx">any ______ power they export</span></div>
-        <details class="ans"><summary>答案与解析</summary><div class="body">
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
           <div class="ansline"><span class="pill ok">surplus</span><span class="lbl">定位</span> 段落 H</div>
           <p><span class="lbl">原文依据：</span>“paid fairly for what they export；transmission networks … move rooftop surplus”</p>
           <p><span class="lbl">同义替换：</span>any surplus power ↔ rooftop surplus / what they export</p>
           <p><span class="lbl">失分提醒：</span>H 段先用 surplus 描述屋顶余电，再用 what they export 指同一物，这里取名词 surplus。填 exported 语法上也通，但原文的对应名词是 surplus。</p>
         </div></details>
       </div>
+    
+    <div class="quizbar">
+      <button type="button" class="primary" data-action="grade">交卷批改</button>
+      <button type="button" class="ghost" data-action="reset">重做</button>
+      <button type="button" class="ghost" data-action="unlock">直接看全部解析</button>
+      <button type="button" class="ghost" data-action="copy">复制答案记录</button>
+    </div>
+    <div class="score"></div>
+
   </div>
 </section>
 
@@ -442,13 +482,145 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 <footer>教学材料，仅供个人练习使用。原文版权归 Yale Environment 360 所有；本页为依据原文所做的教学改写，事实与观点均来自原文。</footer>
 </div>
 <script>
-document.querySelectorAll('.tfng').forEach(function(box){
-  box.addEventListener('click', function(e){
-    if(e.target.tagName!=='BUTTON') return;
-    box.querySelectorAll('button').forEach(function(b){b.classList.remove('sel');});
-    e.target.classList.add('sel');
+(function(){
+  var date = document.body.getAttribute('data-date') || 'x';
+  var KEY = 'ielts-answers-' + date;
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e){ state = {}; }
+  var qBlocks = Array.prototype.slice.call(document.querySelectorAll('.q[data-q]'));
+
+  function save(){ try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e){} }
+  function norm(s){ return String(s || '').toLowerCase().replace(/\s+/g,' ').replace(/[.,;:!?"'\u2019()]/g,'').trim(); }
+
+  function apply(){
+    qBlocks.forEach(function(q){
+      var v = state[q.dataset.q];
+      var tf = q.querySelector('.tfng');
+      if (tf) { Array.prototype.forEach.call(tf.querySelectorAll('button'), function(b){
+        b.classList.toggle('sel', v != null && b.textContent.trim() === v); }); }
+      var opts = q.querySelector('.opts');
+      if (opts) { Array.prototype.forEach.call(opts.querySelectorAll('li'), function(li){
+        li.classList.toggle('sel', v != null && li.dataset.k === v); }); }
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('input.blank'), function(inp){
+      var v = state['b' + inp.dataset.q];
+      if (v != null && inp.value !== v) inp.value = v;
+    });
+  }
+
+  function mark(q, ok, got, ans){
+    var badge = q.querySelector('.badge');
+    if (!badge){ badge = document.createElement('div'); badge.className = 'badge'; q.insertBefore(badge, q.firstChild); }
+    badge.className = 'badge ' + (ok ? 'ok' : 'bad');
+    badge.textContent = ok ? '✓ 正确' : (got ? '✗ 你的答案：' + got + '　正确：' + ans : '✗ 未作答　正确：' + ans);
+    q.classList.toggle('ok', ok);
+    q.classList.toggle('bad', !ok);
+  }
+
+  function grade(){
+    var right = 0;
+    qBlocks.forEach(function(q){
+      var ans = q.dataset.ans || '';
+      var got = q.dataset.kind === 'blank' ? (state['b' + q.dataset.q] || '') : (state[q.dataset.q] || '');
+      var ok = norm(got) !== '' && norm(got) === norm(ans);
+      if (ok) right++;
+      mark(q, ok, got, ans);
+      var d = q.querySelector('details.ans');
+      if (d){ d.classList.remove('locked'); if (!ok) d.open = true; }
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('input.blank'), function(inp){
+      var v = inp.value, ok = norm(v) !== '' && norm(v) === norm(inp.dataset.ans);
+      inp.classList.toggle('ok', ok);
+      inp.classList.toggle('bad', !ok);
+    });
+    var el = document.querySelector('.score');
+    var pct = Math.round(right / qBlocks.length * 100);
+    var hint = right === qBlocks.length ? '全对，下一期可以试试更难的题材'
+      : (pct >= 85 ? '很稳，重点看错题是哪个替换没认出来'
+      : (pct >= 60 ? '过线边缘，先把错题的同义替换点抄下来' : '先不追速度，把原文重读一遍再重做'));
+    var msg = '答对 ' + right + ' / ' + qBlocks.length + '（' + pct + '%）· ' + hint;
+    Array.prototype.forEach.call(document.querySelectorAll('.score'), function(s){
+      s.textContent = msg; s.classList.add('show');
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.quizbar'), function(bar){
+      bar.classList.add('graded');
+    });
+    window.scrollTo({ top: document.getElementById('questions').offsetTop - 40, behavior: 'smooth' });
+  }
+
+  function reset(){
+    state = {};
+    try { localStorage.removeItem(KEY); } catch(e){}
+    qBlocks.forEach(function(q){
+      q.classList.remove('ok','bad');
+      var b = q.querySelector('.badge'); if (b) b.remove();
+      var d = q.querySelector('details.ans'); if (d){ d.classList.add('locked'); d.open = false; }
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('input.blank'), function(inp){
+      inp.value = ''; inp.classList.remove('ok','bad');
+    });
+    var el = document.querySelector('.score');
+    Array.prototype.forEach.call(document.querySelectorAll('.score'), function(s){
+      s.textContent = ''; s.classList.remove('show');
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.quizbar'), function(bar){ bar.classList.remove('graded'); });
+    apply();
+    window.scrollTo({ top: document.getElementById('questions').offsetTop - 40, behavior: 'smooth' });
+  }
+
+  function unlockAll(){
+    Array.prototype.forEach.call(document.querySelectorAll('details.ans'), function(d){ d.classList.remove('locked'); });
+    Array.prototype.forEach.call(document.querySelectorAll('.quizbar'), function(bar){ bar.classList.add('graded'); });
+  }
+
+  function copyRecord(btn){
+    var lines = [];
+    qBlocks.forEach(function(q){
+      var got = q.dataset.kind === 'blank' ? (state['b' + q.dataset.q] || '') : (state[q.dataset.q] || '');
+      lines.push('Q' + q.dataset.q + ' ' + (got || '—'));
+    });
+    var txt = 'IELTS Reading ' + date + ' 我的答案：' + lines.join(' / ') + '　（做完批改后想让你讲讲错题）';
+    var done = function(){ if (btn){ var old = btn.textContent; btn.textContent = '已复制'; setTimeout(function(){ btn.textContent = old; }, 1600); } };
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(done, function(){ window.prompt('复制下面这段发给小橘子：', txt); });
+    } else { window.prompt('复制下面这段发给小橘子：', txt); }
+  }
+
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('.tfng button');
+    if (b){ var q1 = b.closest('.q'); state[q1.dataset.q] = b.textContent.trim(); apply(); save(); return; }
+    var li = e.target.closest('.opts li');
+    if (li){ var q2 = li.closest('.q'); state[q2.dataset.q] = li.dataset.k; apply(); save(); return; }
+    var act = e.target.closest('[data-action]');
+    if (act){
+      var a = act.getAttribute('data-action');
+      if (a === 'grade') grade();
+      else if (a === 'reset') reset();
+      else if (a === 'unlock') unlockAll();
+      else if (a === 'copy') copyRecord(act);
+    }
   });
-});
+
+  document.addEventListener('input', function(e){
+    if (e.target.matches && e.target.matches('input.blank')){
+      state['b' + e.target.dataset.q] = e.target.value;
+      e.target.classList.remove('ok','bad');
+      save();
+    }
+  });
+
+  // 未批改时，解析默认锁住
+  Array.prototype.forEach.call(document.querySelectorAll('details.ans.locked > summary'), function(s){
+    s.setAttribute('title', '先做完这题，再点「交卷批改」解锁解析');
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('details.ans.locked'), function(d){
+    d.addEventListener('toggle', function(){
+      if (d.open && d.classList.contains('locked')) { d.open = false; }
+    });
+  });
+
+  apply();
+})();
 </script>
 </body>
 </html>
