@@ -161,7 +161,44 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   .passage p[data-id]::before{width:20px;margin-left:-26px;font-size:13px}
   .card{padding:16px 15px}
 }
+/* ---------- 侧边目录 ---------- */
+.shell{display:block}
+.side{background:#fff;border-right:1px solid var(--line);padding:18px 14px 20px;
+ font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;overflow-y:auto}
+.side-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}
+.side .brand{font:700 16px/1.2 Georgia,"Songti SC",serif;color:var(--ink);text-decoration:none}
+.side-close{display:none;border:0;background:none;font-size:22px;line-height:1;color:var(--muted);cursor:pointer;padding:0 4px}
+.side-label{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:#93a0b0;margin:0 0 8px}
+.side-list{display:flex;flex-direction:column;gap:4px}
+.sitem{display:block;text-decoration:none;color:inherit;padding:9px 10px;border-radius:9px;border:1px solid transparent}
+.sitem:hover{background:#f2f6f9}
+.sitem.current{background:var(--accent-soft);border-color:#cfe2ec}
+.sitem .sd{display:block;font-size:11.5px;color:var(--muted);letter-spacing:.04em}
+.sitem .st{display:block;font-size:13.5px;line-height:1.4;margin-top:2px;color:#2a3645}
+.sitem.current .st{font-weight:700;color:var(--accent)}
+.side-foot{display:block;margin-top:16px;padding-top:12px;border-top:1px solid var(--line);
+ font-size:12.5px;color:var(--muted);text-decoration:none}
+.side-foot:hover{color:var(--accent)}
+.overlay{display:none}
+.sidetoggle{display:none;border:1px solid var(--line);background:#fff;color:var(--muted);
+ font:600 12.5px/1 -apple-system,"Segoe UI",sans-serif;border-radius:999px;padding:5px 11px;cursor:pointer;margin-right:4px}
+@media (min-width:1100px){
+  .shell{display:grid;grid-template-columns:252px minmax(0,1fr);align-items:start}
+  .side{position:sticky;top:0;height:100vh}
+  .wrap{margin:0 auto}
+}
+@media (max-width:1099px){
+  .sidetoggle{display:inline-block}
+  .side{position:fixed;left:0;top:0;bottom:0;width:80vw;max-width:310px;z-index:60;
+   transform:translateX(-102%);transition:transform .22s ease;box-shadow:0 0 30px rgba(18,28,40,.12)}
+  body.side-open .side{transform:none}
+  .overlay{display:block;position:fixed;inset:0;background:rgba(18,28,40,.34);z-index:55;
+   opacity:0;pointer-events:none;transition:opacity .2s}
+  body.side-open .overlay{opacity:1;pointer-events:auto}
+  .side-close{display:block}
+}
 @media print{
+  .side,.overlay,.sidetoggle{display:none!important}
   nav.toc{display:none} body{background:#fff} details.ans,details.zh{display:block}
   details.ans .body,details.zh .body{display:block!important}
 }
@@ -342,6 +379,12 @@ JS = """
     });
   });
 
+  // 侧边目录开合（窄屏）
+  var tgl = document.getElementById('sidetoggle'), ovl = document.getElementById('overlay'), scl = document.getElementById('sideclose');
+  if (tgl) tgl.addEventListener('click', function(){ document.body.classList.toggle('side-open'); });
+  if (ovl) ovl.addEventListener('click', function(){ document.body.classList.remove('side-open'); });
+  if (scl) scl.addEventListener('click', function(){ document.body.classList.remove('side-open'); });
+
   apply();
   // 刷新后恢复「已批改」状态
   try { if (localStorage.getItem(GKEY) === '1') grade(true); } catch(e){}
@@ -432,7 +475,7 @@ def render_summary(summary: dict) -> str:
 
 
 
-def render(issue: dict) -> str:
+def render(issue: dict, siblings: list[dict] | None = None) -> str:
     src = issue["source"]
     wc = word_count(issue)
     tfng = "".join(render_question_block(q) for q in issue["questions"]["tfng"])
@@ -470,6 +513,25 @@ def render(issue: dict) -> str:
 
     adapted = ('<span class="tag adapted">教学改写</span>' if src.get("adapted") else "")
 
+    sibs = siblings or [issue]
+    side_items = "".join(f"""
+        <a class="sitem{' current' if s['date'] == issue['date'] else ''}" href="{esc(s.get('_file', '#'))}">
+          <span class="sd">{esc(s['date'])} · {esc(s['topic'])}</span>
+          <span class="st">{esc(s['title'])}</span>
+        </a>""" for s in sibs)
+    side_html = f"""
+  <aside class="side" id="side">
+    <div class="side-head">
+      <a class="brand" href="../index.html">雅思阅读</a>
+      <button class="side-close" id="sideclose" type="button" aria-label="收起目录">×</button>
+    </div>
+    <div class="side-label">目录 · 共 {len(sibs)} 期</div>
+    <nav class="side-list">{side_items}
+    </nav>
+    <a class="side-foot" href="../index.html">← 回到目录页</a>
+  </aside>
+  <div class="overlay" id="overlay"></div>"""
+
     return f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -480,6 +542,7 @@ def render(issue: dict) -> str:
 <style>{CSS}</style>
 </head>
 <body data-date="{esc(issue['date'])}">
+<div class="shell">{side_html}
 <div class="wrap">
 <header class="top">
   <div class="kicker">IELTS Reading · 第 {issue.get('slot', 1)} 期 · {esc(issue['date'])}</div>
@@ -500,6 +563,7 @@ def render(issue: dict) -> str:
 </header>
 
 <nav class="toc"><div class="inner">
+  <button class="sidetoggle" id="sidetoggle" type="button" aria-label="打开目录">☰ 目录</button>
   <a href="#passage">原文</a><a href="#questions">题目</a><a href="#vocab">重点词汇</a>
   <a href="#sentences">长难句</a><a href="#synonyms">同义替换表</a><a href="#plan">今日流程</a>
 </div></nav>
@@ -550,19 +614,17 @@ def render(issue: dict) -> str:
 
 <footer>教学材料，仅供个人练习使用。原文版权归 {esc(src['outlet'])} 所有；本页为依据原文所做的教学改写，事实与观点均来自原文。</footer>
 </div>
+</div>
 <script>{JS}</script>
 </body>
 </html>
 """
 
 
-def build_one(path: Path) -> dict:
-    issue = json.loads(path.read_text(encoding="utf-8"))
-    slug = SLUG.get(issue["topic"], "misc")
-    out = EXERCISES / f"{issue['date']}-{slug}.html"
+def build_one(issue: dict, siblings: list[dict]) -> dict:
+    out = EXERCISES / issue["_file"]
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(render(issue), encoding="utf-8")
-    issue["_file"] = out.name
+    out.write_text(render(issue, siblings), encoding="utf-8")
     return issue
 
 
@@ -643,11 +705,12 @@ def publish(issues: list[dict]) -> None:
 
 
 def main(argv: list[str]) -> int:
-    if len(argv) > 1:
-        build_one(Path(argv[1]))
-    issues = []
-    for p in sorted(ISSUES.glob("*.json")):
-        issues.append(build_one(p))
+    loaded = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(ISSUES.glob("*.json"))]
+    for it in loaded:
+        it["_file"] = f"{it['date']}-{SLUG.get(it['topic'], 'misc')}.html"
+    # 侧边目录：新的在上
+    sibs = sorted(loaded, key=lambda i: i["date"], reverse=True)
+    issues = [build_one(it, sibs) for it in loaded]
     build_index(issues)
     build_state(issues)
     publish(issues)
