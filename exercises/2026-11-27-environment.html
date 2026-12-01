@@ -61,6 +61,7 @@ h3{font-size:17px;margin:24px 0 8px}
 .quizbar button:hover{border-color:var(--accent);color:var(--accent)}
 .quizbar button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
 .quizbar button.primary:hover{background:#275a75}
+.quizbar button:disabled{opacity:.55;cursor:default}
 .score{display:none;font:600 14px/1.6 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
  background:#eef7f1;color:#20583f;border:1px solid #cfe6da;border-radius:10px;padding:10px 14px;margin:0 0 14px}
 .score.show{display:block}
@@ -72,6 +73,11 @@ details.ans.locked>summary{color:#9aa7b6;cursor:not-allowed}
 details.ans.locked>summary::before{content:"🔒 "}
 input.blank.ok{border-bottom-color:var(--ok);background:#f1f9f4}
 input.blank.bad{border-bottom-color:var(--bad);background:#fdf4f3}
+body.graded-mode .tfng button{pointer-events:none}
+body.graded-mode .tfng button:not(.sel){opacity:.45}
+.opts li.locked{cursor:default;pointer-events:none}
+body.graded-mode .opts li[data-k]:not(.sel){opacity:.55}
+input.blank.locked{pointer-events:none;cursor:default}
 .opts .k{position:absolute;left:0;top:0;font:700 13px/1.9 -apple-system,"Segoe UI",sans-serif;color:var(--muted)}
 .tfng{display:flex;gap:8px;margin:10px 0 2px}
 .tfng button{font:600 13px/1 -apple-system,"Segoe UI",Roboto,sans-serif;padding:7px 13px;border-radius:8px;
@@ -486,6 +492,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   var date = document.body.getAttribute('data-date') || 'x';
   var KEY = 'ielts-answers-' + date;
   var GKEY = KEY + '-graded';
+  var SNAPKEY = KEY + '-snap';
   var state = {};
   try { state = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e){ state = {}; }
   var qBlocks = Array.prototype.slice.call(document.querySelectorAll('.q[data-q]'));
@@ -493,9 +500,32 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   function save(){ try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e){} }
   function norm(s){ return String(s || '').toLowerCase().replace(/\s+/g,' ').replace(/[.,;:!?"'\u2019()]/g,'').trim(); }
 
+  function isGraded(){ try { return localStorage.getItem(GKEY) === '1'; } catch(e){ return false; } }
+
+  // 交卷后一律以「交卷那一刻的快照」为准，之后不能再改
+  function answersNow(){
+    if (isGraded()){
+      try { return JSON.parse(localStorage.getItem(SNAPKEY) || '{}') || {}; } catch(e){}
+    }
+    return state;
+  }
+
+  function lockUI(on){
+    Array.prototype.forEach.call(document.querySelectorAll('.tfng button'), function(b){ b.disabled = on; });
+    Array.prototype.forEach.call(document.querySelectorAll('.opts li[data-k]'), function(li){ li.classList.toggle('locked', on); });
+    Array.prototype.forEach.call(document.querySelectorAll('input.blank'), function(i){
+      i.readOnly = on; i.classList.toggle('locked', on);
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.quizbar [data-action="grade"]'), function(b){
+      b.disabled = on; b.textContent = on ? '已交卷' : '交卷批改';
+    });
+    document.body.classList.toggle('graded-mode', on);
+  }
+
   function apply(){
+    var cur = answersNow();
     qBlocks.forEach(function(q){
-      var v = state[q.dataset.q];
+      var v = cur[q.dataset.q];
       var tf = q.querySelector('.tfng');
       if (tf) { Array.prototype.forEach.call(tf.querySelectorAll('button'), function(b){
         b.classList.toggle('sel', v != null && b.textContent.trim() === v); }); }
@@ -504,7 +534,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
         li.classList.toggle('sel', v != null && li.dataset.k === v); }); }
     });
     Array.prototype.forEach.call(document.querySelectorAll('input.blank'), function(inp){
-      var v = state['b' + inp.dataset.q];
+      var v = cur['b' + inp.dataset.q];
       if (v != null && inp.value !== v) inp.value = v;
     });
   }
@@ -519,10 +549,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   }
 
   function grade(silent){
+    if (!isGraded()){ try { localStorage.setItem(SNAPKEY, JSON.stringify(state)); } catch(e){} }
+    var cur = answersNow();
     var right = 0;
     qBlocks.forEach(function(q){
       var ans = q.dataset.ans || '';
-      var got = q.dataset.kind === 'blank' ? (state['b' + q.dataset.q] || '') : (state[q.dataset.q] || '');
+      var got = q.dataset.kind === 'blank' ? (cur['b' + q.dataset.q] || '') : (cur[q.dataset.q] || '');
       var ok = norm(got) !== '' && norm(got) === norm(ans);
       if (ok) right++;
       mark(q, ok, got, ans);
@@ -540,6 +572,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       : (pct >= 85 ? '很稳，重点看错题是哪个替换没认出来'
       : (pct >= 60 ? '过线边缘，先把错题的同义替换点抄下来' : '先不追速度，把原文重读一遍再重做'));
     var msg = '答对 ' + right + ' / ' + qBlocks.length + '（' + pct + '%）· ' + hint
+      + '　｜　已交卷，答案已锁定，显示的就是你交卷时的选择；要重做请点「重做」。'
       + '　｜　想让我逐题讲错因：点「复制答案记录」，把那行贴到聊天里。';
     Array.prototype.forEach.call(document.querySelectorAll('.score'), function(s){
       s.textContent = msg; s.classList.add('show');
@@ -548,6 +581,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       bar.classList.add('graded');
     });
     try { localStorage.setItem(GKEY, '1'); } catch(e){}
+    lockUI(true);
     if (!silent) window.scrollTo({ top: document.getElementById('questions').offsetTop - 40, behavior: 'smooth' });
   }
 
@@ -555,6 +589,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     state = {};
     try { localStorage.removeItem(KEY); } catch(e){}
     try { localStorage.removeItem(GKEY); } catch(e){}
+    try { localStorage.removeItem(SNAPKEY); } catch(e){}
+    lockUI(false);
     qBlocks.forEach(function(q){
       q.classList.remove('ok','bad');
       var b = q.querySelector('.badge'); if (b) b.remove();
@@ -578,9 +614,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   }
 
   function copyRecord(btn){
+    var cur = answersNow();
     var lines = [];
     qBlocks.forEach(function(q){
-      var got = q.dataset.kind === 'blank' ? (state['b' + q.dataset.q] || '') : (state[q.dataset.q] || '');
+      var got = q.dataset.kind === 'blank' ? (cur['b' + q.dataset.q] || '') : (cur[q.dataset.q] || '');
       lines.push('Q' + q.dataset.q + ' ' + (got || '—'));
     });
     var txt = 'IELTS Reading ' + date + ' 我的答案：' + lines.join(' / ') + '　（做完批改后想让你讲讲错题）';
@@ -591,6 +628,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   }
 
   document.addEventListener('click', function(e){
+    if (isGraded() && (e.target.closest('.tfng') || e.target.closest('.opts'))) return;
     var b = e.target.closest('.tfng button');
     if (b){ var q1 = b.closest('.q'); state[q1.dataset.q] = b.textContent.trim(); apply(); save(); return; }
     var li = e.target.closest('.opts li');
@@ -606,6 +644,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   });
 
   document.addEventListener('input', function(e){
+    if (isGraded()) return;
     if (e.target.matches && e.target.matches('input.blank')){
       state['b' + e.target.dataset.q] = e.target.value;
       e.target.classList.remove('ok','bad');
