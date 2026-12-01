@@ -165,6 +165,7 @@ JS = """
 (function(){
   var date = document.body.getAttribute('data-date') || 'x';
   var KEY = 'ielts-answers-' + date;
+  var GKEY = KEY + '-graded';
   var state = {};
   try { state = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e){ state = {}; }
   var qBlocks = Array.prototype.slice.call(document.querySelectorAll('.q[data-q]'));
@@ -197,7 +198,7 @@ JS = """
     q.classList.toggle('bad', !ok);
   }
 
-  function grade(){
+  function grade(silent){
     var right = 0;
     qBlocks.forEach(function(q){
       var ans = q.dataset.ans || '';
@@ -226,12 +227,14 @@ JS = """
     Array.prototype.forEach.call(document.querySelectorAll('.quizbar'), function(bar){
       bar.classList.add('graded');
     });
-    window.scrollTo({ top: document.getElementById('questions').offsetTop - 40, behavior: 'smooth' });
+    try { localStorage.setItem(GKEY, '1'); } catch(e){}
+    if (!silent) window.scrollTo({ top: document.getElementById('questions').offsetTop - 40, behavior: 'smooth' });
   }
 
   function reset(){
     state = {};
     try { localStorage.removeItem(KEY); } catch(e){}
+    try { localStorage.removeItem(GKEY); } catch(e){}
     qBlocks.forEach(function(q){
       q.classList.remove('ok','bad');
       var b = q.querySelector('.badge'); if (b) b.remove();
@@ -301,6 +304,8 @@ JS = """
   });
 
   apply();
+  // 刷新后恢复「已批改」状态
+  try { if (localStorage.getItem(GKEY) === '1') grade(true); } catch(e){}
 })();
 """
 
