@@ -1,7 +1,7 @@
 {
-  "last_date": "2026-11-27",
-  "last_topic": "环境",
-  "next_topic": "科技",
+  "last_date": "2026-12-01",
+  "last_topic": "科技",
+  "next_topic": "社会",
   "issues": [
     {
       "date": "2026-11-27",
@@ -9,10 +9,18 @@
       "title": "When Rooftop Solar Outpaces the Grid",
       "file": "2026-11-27-environment.html",
       "source": "https://e360.yale.edu/features/developing-countries-solar-boom"
+    },
+    {
+      "date": "2026-12-01",
+      "topic": "科技",
+      "title": "The Four Shapes That Break a Network",
+      "file": "2026-12-01-technology.html",
+      "source": "https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/"
     }
   ],
   "sources_used": [
-    "https://e360.yale.edu/features/developing-countries-solar-boom"
+    "https://e360.yale.edu/features/developing-countries-solar-boom",
+    "https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/"
   ],
-  "count": 1
+  "count": 2
 }
