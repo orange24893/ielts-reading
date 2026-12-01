@@ -24,7 +24,7 @@
     {
       "id": "B",
       "en": "Some failures, however, are too severe to route around: if every path between two points is cut, no packet can arrive. Researchers therefore ask for something stronger — a network that survives any combination of link failures short of that total disconnection. They call the property perfect resilience, and for more than a decade no one could say exactly which networks possess it. In a paper presented at the Symposium on Theory of Computing in June 2026, Stefan Schmid and Matthias Bentert closed the question. They proved that precisely four small network shapes prevent perfect resilience, and that every network free of them can be given routing rules that never lose a packet.",
-      "zh": "然而有些故障严重到无法绕开：如果两点之间的所有路径都被切断，任何数据包都送不到。于是研究者想要一种更强的东西——一个能够挺过任何一组链路故障、只除了「彻底断开」这种最坏情况的网络。他们把这个性质称为「完美韧性」，而十多年来，没有人能确切说出究竟哪些网络具备它。在 2026 年 6 月计算理论研讨会上发表的一篇论文中，Stefan Schmid 与 Matthias Bentert 终结了这个问题。他们证明了：恰好有四种小的网络形状会妨碍完美韧性，而任何不含这四种形状的网络，都可以配置出一套永不丢包的转发规则。"
+      "zh": "然而有些故障严重到无法绕开：如果两点之间的所有路径都被切断，任何数据包都送不到。于是研究者想要一种更强的东西——一个能扛住除「彻底断开」之外任何一组链路故障的网络——只要还没到两点之间所有路径全部断掉的地步，它都不该失效。他们把这个性质称为「完美韧性」，而十多年来，没有人能确切说出究竟哪些网络具备它。在 2026 年 6 月计算理论研讨会上发表的一篇论文中，Stefan Schmid 与 Matthias Bentert 终结了这个问题。他们证明了：恰好有四种小的网络形状会妨碍完美韧性，而任何不含这四种形状的网络，都可以配置出一套永不丢包的转发规则。"
     },
     {
       "id": "C",
@@ -230,6 +230,14 @@
       "cn": "路由器",
       "ex": "Each router decides where to send the next packet using only what it can see locally.",
       "ex_cn": "每台路由器只凭本地可见的信息决定下一个数据包发往哪里。"
+    },
+    {
+      "w": "short of",
+      "ipa": "/ʃɔːt əv/",
+      "pos": "prep. phrase",
+      "cn": "除…之外；不到…的程度（不是「缺少」）",
+      "ex": "The network survives any pattern of link failures short of a total disconnection.",
+      "ex_cn": "只要没到彻底断开的地步，这个网络能挺过任何模式的链路故障。"
     },
     {
       "w": "contingency",
