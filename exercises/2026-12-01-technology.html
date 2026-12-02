@@ -62,9 +62,17 @@ h3{font-size:17px;margin:24px 0 8px}
 .quizbar button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
 .quizbar button.primary:hover{background:#275a75}
 .quizbar button:disabled{opacity:.55;cursor:default}
-.score{display:none;font:600 14px/1.6 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
- background:#eef7f1;color:#20583f;border:1px solid #cfe6da;border-radius:10px;padding:10px 14px;margin:0 0 14px}
-.score.show{display:block}
+.score{display:none;gap:16px;align-items:center;font:500 13.5px/1.6 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ background:#eef7f1;color:#20583f;border:1px solid #cfe6da;border-radius:12px;padding:14px 16px;margin:0 0 14px}
+.score.show{display:flex}
+.score .band{flex:0 0 auto;text-align:center;padding-right:16px;border-right:1px solid #cfe6da}
+.score .band b{display:block;font:700 30px/1 Oswald,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.01em}
+.score .band small{display:block;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:#5f8a72;margin-top:3px}
+.score .sbars{flex:1 1 auto;min-width:0}
+.score .mline{font-weight:700;color:#1d4d38}
+.score .chips{margin:3px 0 2px;font-size:12.5px;color:#3c6b55}
+.score .hint{font-size:13px;color:#2f5c47}
+.score .tiny{font-size:11.5px;color:#6f8f7f;margin-top:4px;line-height:1.5}
 .badge{font:700 12.5px/1 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
  display:block;width:fit-content;padding:4px 9px;border-radius:6px;margin:0 0 8px}
 .badge.ok{background:#e6f3ec;color:var(--ok)}
@@ -573,6 +581,22 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 
   function isGraded(){ try { return localStorage.getItem(GKEY) === '1'; } catch(e){ return false; } }
 
+  // 13 题按比例折算成 40 题，再套雅思阅读分数带
+  function bandFor(x){
+    if (x >= 39) return '9.0';
+    if (x >= 37) return '8.5';
+    if (x >= 35) return '8.0';
+    if (x >= 33) return '7.5';
+    if (x >= 30) return '7.0';
+    if (x >= 27) return '6.5';
+    if (x >= 23) return '6.0';
+    if (x >= 19) return '5.5';
+    if (x >= 15) return '5.0';
+    if (x >= 13) return '4.5';
+    if (x >= 10) return '4.0';
+    return '3.5';
+  }
+
   // 交卷后一律以「交卷那一刻的快照」为准，之后不能再改
   function answersNow(){
     if (isGraded()){
@@ -639,14 +663,32 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     });
     var el = document.querySelector('.score');
     var pct = Math.round(right / qBlocks.length * 100);
+    var scaled = Math.round(right / qBlocks.length * 40);
+    var band = bandFor(scaled);
+    var kinds = { tfng: { r: 0, t: 0, n: '判断题' }, mcq: { r: 0, t: 0, n: '单选' }, blank: { r: 0, t: 0, n: '填空' } };
+    qBlocks.forEach(function(q){
+      var k = kinds[q.dataset.kind]; if (!k) return;
+      k.t++;
+      var ans = q.dataset.ans || '';
+      var got = q.dataset.kind === 'blank' ? (cur['b' + q.dataset.q] || '') : (cur[q.dataset.q] || '');
+      if (norm(got) !== '' && norm(got) === norm(ans)) k.r++;
+    });
+    var chips = Object.keys(kinds).map(function(k){ return kinds[k].n + ' ' + kinds[k].r + '/' + kinds[k].t; }).join('　·　');
+    var weak = Object.keys(kinds).filter(function(k){ return kinds[k].t && kinds[k].r / kinds[k].t <= 0.5; })
+      .map(function(k){ return kinds[k].n; });
     var hint = right === qBlocks.length ? '全对，下一期可以试试更难的题材'
       : (pct >= 85 ? '很稳，重点看错题是哪个替换没认出来'
       : (pct >= 60 ? '过线边缘，先把错题的同义替换点抄下来' : '先不追速度，把原文重读一遍再重做'));
-    var msg = '答对 ' + right + ' / ' + qBlocks.length + '（' + pct + '%）· ' + hint
-      + '　｜　已交卷，答案已锁定，显示的就是你交卷时的选择；要重做请点「重做」。'
-      + '　｜　想让我逐题讲错因：点「复制答案记录」，把那行贴到聊天里。';
+    if (weak.length) hint += '　｜　短板在' + weak.join('、') + '，这类题先单独练。';
+    var html = '<div class="band"><b>' + band + '</b><small>预计 Band</small></div>'
+      + '<div class="sbars">'
+      + '<div class="mline">答对 ' + right + ' / ' + qBlocks.length + '（' + pct + '%）· 折算 40 题约 ' + scaled + ' 题正确</div>'
+      + '<div class="chips">' + chips + '</div>'
+      + '<div class="hint">' + hint + '</div>'
+      + '<div class="tiny">分数按 13 题等比例折算，样本小，只作区间参考。已交卷，答案已锁定；要重做点「重做」。想让我逐题讲错因：点「复制答案记录」贴到聊天里。</div>'
+      + '</div>';
     Array.prototype.forEach.call(document.querySelectorAll('.score'), function(s){
-      s.textContent = msg; s.classList.add('show');
+      s.innerHTML = html; s.classList.add('show');
     });
     Array.prototype.forEach.call(document.querySelectorAll('.quizbar'), function(bar){
       bar.classList.add('graded');
