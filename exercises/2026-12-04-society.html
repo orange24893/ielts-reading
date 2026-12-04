@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Throne Built for Men · 雅思阅读 · 2026-12-04</title>
+<meta name="description" content="社会类雅思阅读练习：13 题 + 逐题解析 + 逐段翻译 + 词汇与长难句。">
+<style>
+:root{
+  --bg:#f6f7f9; --card:#ffffff; --ink:#17202b; --muted:#5d6b7c; --line:#e3e8ee;
+  --accent:#2f6f8f; --accent-soft:#eaf3f8; --warn:#b4562f; --ok:#2e7d5b; --bad:#b3453b;
+  --radius:14px; --maxw:820px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font:16px/1.72 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Songti SC","Noto Serif CJK SC",serif;}
+a{color:var(--accent);text-underline-offset:3px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px 80px}
+header.top{padding:38px 0 10px}
+.kicker{font:600 12px/1.4 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:31px;line-height:1.25;margin:.28em 0 .3em;letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:16px;margin:0 0 16px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;font-size:13px}
+.tag{background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:3px 11px;font-weight:600;white-space:nowrap}
+.tag.plain{background:#eef1f5;color:var(--muted);font-weight:500}
+.tag.adapted{background:#fdf1e7;color:var(--warn);font-weight:600}
+.srcbox{border:1px solid var(--line);background:var(--card);border-radius:var(--radius);padding:14px 16px;margin:0 0 26px;
+ font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;font-size:13.5px;line-height:1.6}
+.srcbox b{color:var(--ink)}
+.srcbox .note{color:var(--muted);margin-top:6px}
+nav.toc{position:sticky;top:0;z-index:20;background:rgba(246,247,249,.94);backdrop-filter:blur(6px);
+ border-bottom:1px solid var(--line);margin:0 0 24px;
+ font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;font-size:13px}
+nav.toc .inner{max-width:var(--maxw);margin:0 auto;padding:9px 20px;display:flex;gap:6px;overflow-x:auto}
+nav.toc a{white-space:nowrap;color:var(--muted);text-decoration:none;padding:4px 10px;border-radius:999px}
+nav.toc a:hover{background:#e9eef4;color:var(--ink)}
+section{margin:0 0 34px;scroll-margin-top:56px}
+h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;
+ font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif}
+h3{font-size:17px;margin:24px 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
+.qhead{font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif}
+.instruction{font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;font-size:14px;
+ color:var(--muted);background:#eef2f6;border-radius:10px;padding:11px 14px;margin:0 0 16px}
+.q{border-top:1px solid var(--line);padding:15px 0 6px}
+.q:first-of-type{border-top:0;padding-top:6px}
+.qn{font:700 13px/1 -apple-system,"Segoe UI",Roboto,sans-serif;color:var(--accent);margin-right:8px}
+.qtext{display:inline;font-size:16px}
+.ctx{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace;font-size:14px;color:var(--muted)}
+.opts{margin:10px 0 4px;padding:0;list-style:none}
+.opts li{margin:5px 0;padding-left:26px;position:relative;font-size:15.5px}
+.opts li[data-k]{cursor:pointer;border-radius:8px;padding:6px 8px 6px 30px;border:1px solid transparent}
+.opts li[data-k]:hover{background:#f4f8fb;border-color:var(--line)}
+.opts li.sel{background:var(--accent-soft);border-color:var(--accent)}
+.opts li.sel .k{color:var(--accent)}
+.quizbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:12px 0 4px;margin:0 0 6px}
+.quizbar button{font:600 13.5px/1 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ padding:10px 15px;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--muted);cursor:pointer}
+.quizbar button:hover{border-color:var(--accent);color:var(--accent)}
+.quizbar button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.quizbar button.primary:hover{background:#275a75}
+.quizbar button:disabled{opacity:.55;cursor:default}
+.score{display:none;font:600 14px/1.6 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ background:#eef7f1;color:#20583f;border:1px solid #cfe6da;border-radius:10px;padding:10px 14px;margin:0 0 14px}
+.score.show{display:block}
+.badge{font:700 12.5px/1 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ display:block;width:fit-content;padding:4px 9px;border-radius:6px;margin:0 0 8px}
+.badge.ok{background:#e6f3ec;color:var(--ok)}
+.badge.bad{background:#fbeae8;color:var(--bad)}
+details.ans.locked>summary{color:#9aa7b6;cursor:not-allowed}
+details.ans.locked>summary::before{content:"🔒 "}
+input.blank.ok{border-bottom-color:var(--ok);background:#f1f9f4}
+input.blank.bad{border-bottom-color:var(--bad);background:#fdf4f3}
+body.graded-mode .tfng button{pointer-events:none}
+body.graded-mode .tfng button:not(.sel){opacity:.45}
+.opts li.locked{cursor:default;pointer-events:none}
+body.graded-mode .opts li[data-k]:not(.sel){opacity:.55}
+input.blank.locked{pointer-events:none;cursor:default}
+.opts .k{position:absolute;left:0;top:0;font:700 13px/1.9 -apple-system,"Segoe UI",sans-serif;color:var(--muted)}
+.tfng{display:flex;gap:8px;margin:10px 0 2px}
+.tfng button{font:600 13px/1 -apple-system,"Segoe UI",Roboto,sans-serif;padding:7px 13px;border-radius:8px;
+ border:1px solid var(--line);background:#fbfcfd;color:var(--muted);cursor:pointer}
+.tfng button:hover{border-color:var(--accent);color:var(--accent)}
+.tfng button.sel{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+details.ans{margin:10px 0 2px;border:1px dashed var(--line);border-radius:10px;background:#fbfcfd}
+details.ans>summary{list-style:none;cursor:pointer;padding:9px 13px;
+ font:600 13px/1.4 -apple-system,"Segoe UI",Roboto,sans-serif;color:var(--muted)}
+details.ans>summary::-webkit-details-marker{display:none}
+details.ans>summary::before{content:"▸ ";color:var(--accent)}
+details.ans[open]>summary::before{content:"▾ "}
+details.ans .body{padding:2px 15px 14px;font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ font-size:14px;line-height:1.72;color:#243040}
+details.ans .body p{margin:7px 0}
+.ansline{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin:8px 0 4px}
+.pill{font:700 12px/1 -apple-system,sans-serif;padding:5px 10px;border-radius:6px;background:#e7f0f6;color:var(--accent)}
+.pill.ok{background:#e6f3ec;color:var(--ok)}
+.pill.bad{background:#fbeae8;color:var(--bad)}
+.lbl{font-weight:700;color:var(--ink)}
+.passage p{margin:0 0 17px}
+.passage p[data-id]::before{content:attr(data-id);float:left;width:24px;margin-left:-32px;
+ font:700 14px/1.6 -apple-system,sans-serif;color:var(--accent)}
+.passage{padding-left:32px}
+details.zh{margin:-8px 0 18px}
+details.zh>summary{list-style:none;cursor:pointer;display:inline-block;
+ font:500 12.5px/1 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;color:var(--muted);
+ border:1px solid var(--line);border-radius:999px;padding:5px 11px;background:#fbfcfd}
+details.zh>summary::-webkit-details-marker{display:none}
+details.zh[open]>summary{color:var(--accent);border-color:var(--accent)}
+details.zh .body{margin:11px 0 0;padding:12px 15px;border-left:2px solid var(--accent-soft);background:#fbfcfd;
+ font-size:15px;line-height:1.8;color:#33404f;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.summarytext p{margin:0 0 14px}
+input.blank{width:130px;border:0;border-bottom:1.5px solid var(--accent);background:#fbfcfd;
+ font:600 14px/1.6 -apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);padding:2px 6px;margin:0 3px;border-radius:4px 4px 0 0}
+input.blank:focus{outline:none;background:var(--accent-soft);border-bottom-color:var(--ink)}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.v{border:1px solid var(--line);border-radius:12px;padding:13px 15px;background:#fff}
+.v .w{font:700 16px/1.3 Georgia,serif}
+.v .ipa{font:400 13px/1.4 -apple-system,"Segoe UI",sans-serif;color:var(--muted);margin-left:6px}
+.v .cn{font-size:13.5px;color:#33404f;margin:5px 0 8px;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.v .ex{font-size:13.5px;color:#3c4a5a;line-height:1.6}
+.v .excn{font-size:13px;color:var(--muted);line-height:1.6;margin-top:3px;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.sent{border-top:1px solid var(--line);padding:14px 0}
+.sent:first-of-type{border-top:0}
+.sent .en{font-size:15.5px}
+.sent .row{font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:13.5px;color:#3c4a5a;margin-top:7px}
+.sent .row b{color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:14px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+td.en{width:38%}
+ol.check{padding-left:22px;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:14.5px;line-height:1.85}
+footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:16px;
+ font-family:-apple-system,"Segoe UI",sans-serif}
+@media (max-width:600px){
+  h1{font-size:25px} .wrap{padding:0 16px 60px} .passage{padding-left:26px}
+  .passage p[data-id]::before{width:20px;margin-left:-26px;font-size:13px}
+  .card{padding:16px 15px}
+}
+/* ---------- 侧边目录 ---------- */
+.shell{display:block}
+.side{background:#fff;border-right:1px solid var(--line);padding:18px 14px 20px;
+ font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;overflow-y:auto}
+.side-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}
+.side .brand{font:700 16px/1.2 Georgia,"Songti SC",serif;color:var(--ink);text-decoration:none}
+.side-close{display:none;border:0;background:none;font-size:22px;line-height:1;color:var(--muted);cursor:pointer;padding:0 4px}
+.side-label{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:#93a0b0;margin:0 0 8px}
+.side-list{display:flex;flex-direction:column;gap:4px}
+.sitem{display:block;text-decoration:none;color:inherit;padding:9px 10px;border-radius:9px;border:1px solid transparent}
+.sitem:hover{background:#f2f6f9}
+.sitem.current{background:var(--accent-soft);border-color:#cfe2ec}
+.sitem .sd{display:block;font-size:11.5px;color:var(--muted);letter-spacing:.04em}
+.sitem .st{display:block;font-size:13.5px;line-height:1.4;margin-top:2px;color:#2a3645}
+.sitem.current .st{font-weight:700;color:var(--accent)}
+.side-foot{display:block;margin-top:16px;padding-top:12px;border-top:1px solid var(--line);
+ font-size:12.5px;color:var(--muted);text-decoration:none}
+.side-foot:hover{color:var(--accent)}
+.overlay{display:none}
+.sidetoggle{display:none;border:1px solid var(--line);background:#fff;color:var(--muted);
+ font:600 12.5px/1 -apple-system,"Segoe UI",sans-serif;border-radius:999px;padding:5px 11px;cursor:pointer;margin-right:4px}
+@media (min-width:1100px){
+  .shell{display:grid;grid-template-columns:252px minmax(0,1fr);align-items:start}
+  .side{position:sticky;top:0;height:100vh}
+  .wrap{margin:0 auto}
+}
+@media (max-width:1099px){
+  .sidetoggle{display:inline-block}
+  .side{position:fixed;left:0;top:0;bottom:0;width:80vw;max-width:310px;z-index:60;
+   transform:translateX(-102%);transition:transform .22s ease;box-shadow:0 0 30px rgba(18,28,40,.12)}
+  body.side-open .side{transform:none}
+  .overlay{display:block;position:fixed;inset:0;background:rgba(18,28,40,.34);z-index:55;
+   opacity:0;pointer-events:none;transition:opacity .2s}
+  body.side-open .overlay{opacity:1;pointer-events:auto}
+  .side-close{display:block}
+}
+@media print{
+  .side,.overlay,.sidetoggle{display:none!important}
+  nav.toc{display:none} body{background:#fff} details.ans,details.zh{display:block}
+  details.ans .body,details.zh .body{display:block!important}
+}
+</style>
+</head>
+<body data-date="2026-12-04">
+<div class="shell">
+  <aside class="side" id="side">
+    <div class="side-head">
+      <a class="brand" href="../index.html">雅思阅读</a>
+      <button class="side-close" id="sideclose" type="button" aria-label="收起目录">×</button>
+    </div>
+    <div class="side-label">目录 · 共 3 期</div>
+    <nav class="side-list">
+        <a class="sitem current" href="2026-12-04-society.html">
+          <span class="sd">2026-12-04 · 社会</span>
+          <span class="st">The Throne Built for Men</span>
+        </a>
+        <a class="sitem" href="2026-12-01-technology.html">
+          <span class="sd">2026-12-01 · 科技</span>
+          <span class="st">The Four Shapes That Break a Network</span>
+        </a>
+        <a class="sitem" href="2026-11-27-environment.html">
+          <span class="sd">2026-11-27 · 环境</span>
+          <span class="st">When Rooftop Solar Outpaces the Grid</span>
+        </a>
+    </nav>
+    <a class="side-foot" href="../index.html">← 回到目录页</a>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+<div class="wrap">
+<header class="top">
+  <div class="kicker">IELTS Reading · 第 3 期 · 2026-12-04</div>
+  <h1>The Throne Built for Men</h1>
+  <p class="sub">For three thousand years the record was written by victors — and the people at the top were almost always men. Does a style of leadership built on command still work?</p>
+  <div class="meta">
+    <span class="tag">社会</span>
+    <span class="tag plain">IELTS Academic 6.5–7.5</span>
+    <span class="tag plain">998 词</span>
+    <span class="tag plain">13 题 · 建议 20 分钟</span>
+    <span class="tag plain">TRUE/FALSE/NOT GIVEN · 单选 · 摘要填空</span>
+  </div>
+  <div class="srcbox">
+    <b>来源：</b><a href="https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well" target="_blank" rel="noopener">Aeon — “Should women be kings?”</a>
+    <span class="tag adapted">教学改写</span>
+    <div class="note">作者 Zachary H Garfield，2026-12-03。教学改写：原文为 Aeon 长文（约 5,200 词），此处压缩、改写并分级至约 1,000 词，分成 A–H 段；所有事实、数据与作者观点均出自上述原文，未虚构任何来源或数据。</div>
+  </div>
+</header>
+
+<nav class="toc"><div class="inner">
+  <button class="sidetoggle" id="sidetoggle" type="button" aria-label="打开目录">☰ 目录</button>
+  <a href="#passage">原文</a><a href="#questions">题目</a><a href="#vocab">重点词汇</a>
+  <a href="#sentences">长难句</a><a href="#synonyms">同义替换表</a><a href="#plan">今日流程</a>
+</div></nav>
+
+<section id="passage">
+  <h2>一 · 英文原文（段落 A–H，译文可展开）</h2>
+  <div class="card passage"><p data-id="A">In the fifteenth century BCE, Hatshepsut took the Egyptian throne and ruled as a woman in a king's regalia. Within a few years her sculptors were carving her as a male pharaoh, false beard included. The pressure came from the throne itself: because kingship admitted no female form, she could be accepted only if she were represented as a man. For some fifteen years she governed alongside her stepson, Thutmose III, in an office that men had occupied almost exclusively. After her death he set about unmaking her reign: her name was chiselled from temple walls, her statues broken and buried in pits or reused as building material. For more than three thousand years she was almost absent from the record, until nineteenth-century scholars learned to read her cartouches. The damage was selective, falling only on images and inscriptions in which she appeared as king.</p><details class="zh"><summary>译文 · 段落 A</summary><div class="body">公元前十五世纪，哈特谢普苏特登上埃及王位，以女性之身穿着法老的礼服统治。几年之内，她的雕刻师就把她刻成了男性法老，还加上了假胡须。压力来自王位本身：因为王权不容许女性形象，她只有被表现为男人才能被接受。她与继子图特摩斯三世共同执政约十五年，占据着一个几乎只由男性担任的位置。她死后，他开始抹去她的统治：她的名字被从神庙墙壁上凿掉，雕像被砸毁、埋进坑里或当作建筑材料再利用。三千多年里，她几乎从记载中消失，直到十九世纪的学者学会解读她的象形文字名圈。破坏是有选择的，只针对她以国王身份出现的图像和铭文。</div></details><p data-id="B">This should not surprise us. Wherever societies have kept records, and wherever anthropologists have worked, those who hold formal authority have been overwhelmingly male: the chief, the president, the chief executive. The pattern persists. At the start of 2026, women were head of state or government in only 28 of the world's roughly 195 countries, and more than a hundred of those countries had never had a woman in either role. In the same year, fewer than one in ten companies in the S&amp;P 500 had a female chief executive, and women ran just 11 per cent of Fortune 500 companies.</p><details class="zh"><summary>译文 · 段落 B</summary><div class="body">这样的对待并不令人意外。凡是社会留下记录的地方，凡是人类学家做过田野的地方，掌握正式权威的人绝大多数是男性：酋长、总统、首席执行官。这一模式延续至今。2026 年初，在全球约 195 个国家中，只有 28 个国家的元首或政府首脑是女性，而其中一百多个国家从未有过女性担任这两种职务中的任何一种。同年，标普 500 公司中由女性担任首席执行官的不及十分之一，女性只掌管财富 500 强企业的 11%。</div></details><p data-id="C">One familiar explanation is aptitude. Philosophers from Aristotle to Schopenhauer argued that women could not rule, and the argument has not died. In 2005 Lawrence Summers, then president of Harvard, blamed 'issues of intrinsic aptitude' for the shortage of women in senior science posts. In 2017 the Google engineer James Damore made a similar case, claiming that women were underrepresented in technical leadership because their psychological traits differed. Such arguments treat women's absence as a fact about women, and so obscure a simpler possibility: leadership has been defined in ways that reward qualities coded as male. That is why the few women who reach the top of politics — Hillary Clinton, Ellen Johnson Sirleaf, Margaret Thatcher, Jacinda Ardern — are scrutinised so intensely.</p><details class="zh"><summary>译文 · 段落 C</summary><div class="body">一种常见的解释是天资。从亚里士多德到叔本华，哲学家们主张女性缺乏统治能力，这一论调至今未消。2005 年，时任哈佛大学校长的劳伦斯·萨默斯把女性在科学高级职位上的稀少归咎于所谓的「内在天资问题」。2017 年，谷歌工程师詹姆斯·达莫尔提出类似说法，称女性在技术领导层中占比偏低是因为心理特质不同。这类论证把女性的缺席当成关于女性的事实，因而掩盖了一个更简单的可能：领导力本身被定义成偏袒那些被归为男性的品质。正因如此，少数登上政治顶端的女性——希拉里·克林顿、埃伦·约翰逊·瑟利夫、玛格丽特·撒切尔、杰辛达·阿德恩——才会受到如此密集的审视。</div></details><p data-id="D">Centuries of male rule have shaped what people expect. Disproportionate weight is given to the commanding, solitary figure: the conquering general, the successful chief executive, the 'broad-shouldered' statesman. When people feel threatened, voters reliably prefer candidates who display 'masculine' traits such as dominance and assertiveness, qualities that long structured human status hierarchies. In some settings a dominant style has served groups well and come to be treated as the default. The question is whether it still serves us, and what happens when a crisis cannot be settled by command or coercion.</p><details class="zh"><summary>译文 · 段落 D</summary><div class="body">几个世纪的男性统治塑造了人们的期待。那种发号施令、独自担当的形象被赋予过重的分量：征服者的将军、成功的首席执行官、「宽肩膀」的政治家。当人们感到受威胁时，选民总是更青睐表现出「男性化」特质——如支配性与强势——的候选人，而这些特质长期塑造着人类的社会等级。在某些情境下，支配型风格确实对群体有益，因而被视为默认。问题在于，它是否仍然适用于我们；当一场危机无法靠命令或强制解决时，又会发生什么。</div></details><p data-id="E">Leadership takes far more forms than this fixation suggests. Searching ethnographic archives, the author assembled a database of more than a thousand descriptions of leaders from 59 non-industrial societies, ranging from politically leaderless bands to chiefdoms and early states. The comparison is risky, yet it is revealing: every society faces the same problem of how a group should organise itself to meet the demands it faces. The answers vary with ecology, group size, how much wealth can be stored or defended, and how members are related to one another.</p><details class="zh"><summary>译文 · 段落 E</summary><div class="body">事实上，领导的形式远比这种执念所暗示的丰富。作者检索民族志档案，建立了一个包含 59 个非工业社会、一千多条领导者描述的数据库，范围从政治上没有首领的群体，一直到酋邦和早期国家。这种比较有风险，却很能说明问题：每个社会都面对同一个问题——一个群体应当如何组织起来，去应对它所面临的要求？答案则随生态、群体规模、可储存或可守卫的财富多少，以及成员之间的亲属关系而变化。</div></details><p data-id="F">In 2001 the anthropologist Joseph Henrich and the psychologist Francisco Gil-White proposed two routes to influence. Dominance works through coercion and intimidation; it is ancient, shared with other social mammals, and rests on fear. Prestige works through respect for valued skills and prosocial behaviour; it is more distinctly human, leading by example and expertise. Either route can be taken by anyone. Yet in the author's data, male leaders relied on prestige more often than on dominance. Men's prestige tends to rest on conspicuous skills, such as securing scarce resources or defending territory, while women's is usually earned behind the scenes, through care, mediation and holding communities together. Women's authority commonly appears in health, conflict resolution and family management; it often builds late in life, over decades, and is sustained by social position and expertise rather than force.</p><details class="zh"><summary>译文 · 段落 F</summary><div class="body">2001 年，人类学家约瑟夫·亨里奇与心理学家弗朗西斯科·吉尔-怀特提出两条获得影响力的路径。支配依靠强制与恐吓，是一种古老的策略，与其他社会性哺乳动物共有，建立在恐惧之上。声望则依靠人们对其珍视的技能与亲社会行为的尊重，更具人类特色，通过以身作则和专业能力来引领。两条路径任何人都可以走。然而在作者的数据中，男性领导者依靠声望多于依靠支配。男性的声望往往建立在显眼的技能上，比如获取稀缺资源或保卫领地；女性的声望则通常在幕后赢得，靠照料、调解以及把社群维系在一起的工作。女性的权威常见于健康、冲突调解和家族事务；它往往在人生较晚阶段、历经数十年才建立起来，靠社会位置与专业能力而非武力维持。</div></details><p data-id="G">Dominant leadership works by making people fall in line; it punishes those who take more than their share. Our most serious problems now offer nobody to punish. Climate change, pandemics and declining trust cross borders and occur at scales no authority can monitor. Compliance has to be given, not coerced: a government cannot force millions of people to stay at home during an epidemic, it can only persuade. A study of 177 countries covering the first 21 months of COVID-19 found that trust in government and in other people was more closely associated with lower infection rates than healthcare capacity or pandemic preparation. The authors estimated that global infections would have been 40 per cent lower if every country had matched Denmark's level of interpersonal trust. Building trust and explaining complex risk are precisely the skills the ethnographic record credits to women. Some studies also report better public health outcomes in countries and US states led by women, though critics ask whether such correlations are spurious.</p><details class="zh"><summary>译文 · 段落 G</summary><div class="body">支配型领导的运作方式是让人服从，惩罚那些多占便宜的人。而我们眼下最严重的问题，找不到可以惩罚的对象。气候变化、流行病与信任衰退，跨越国界，其规模之大没有任何权威能够监控。服从必须是被给予的，而不能被强制：政府无法强迫数百万人居家，只能说服。一项覆盖 177 个国家、横跨新冠疫情前 21 个月的研究发现，对政府和对他人信任程度较高的地方，感染率更低，其关联比医疗能力或防疫准备更强。作者估计，如果所有国家都达到丹麦那样高的人际信任水平，全球感染会减少 40%。建立信任、解释复杂风险，正是民族志记录归于女性的技能。也有研究显示，由女性领导的国家和美国一些州公共卫生结果更好，尽管批评者质疑这类相关性是否只是虚假相关。</div></details><p data-id="H">History offers examples. Lillian Wald, born in 1867, trained as a nurse, moved into a New York tenement district to treat patients at home, and coined the phrase 'public health nurse'. During the influenza pandemic of 1918 she coordinated a citywide response from the Henry Street Settlement, mapping cases, dividing the city into nursing districts, deploying nurses and volunteers, and pressing donors for money. The historian Nancy Bristow argues that the disaster raised the standing of women through nursing while male-dominated medicine struggled. In the 1950s Annie Dodge Wauneka chaired the health committee of the Navajo Tribal Council, broadcasting in Navajo and building trust in hospitals. In September 1918 President Wilson urged the Senate to pass the suffrage amendment, citing women's wartime service. In each case leadership arrived by an unconventional route — public health, caregiving, community work — and widened what the word could mean.</p><details class="zh"><summary>译文 · 段落 H</summary><div class="body">历史提供了例证。莉莲·沃尔德 1867 年出生，受训成为护士后搬进纽约的廉租公寓区，到病人家中诊治，并创造了「公共卫生护士」这一说法。1918 年流感大流行期间，她以亨利街社区中心为基地协调全市应对：标绘病例，把城市划分为护理片区，调配护士与志愿者，并向捐款人筹钱。历史学家南希·布里斯托认为，这场灾难经由护理行业提升了女性的地位，而当时以男性为主的医学界正陷入困境。1950 年代，安妮·道奇·沃尼卡主持纳瓦霍部落委员会的健康委员会，用纳瓦霍语广播，并在医院中建立信任。1918 年 9 月，威尔逊总统敦促参议院通过赋予女性投票权的修正案，理由正是女性在战时的服务。每一次，领导力都是经由非常规路径——公共卫生、照护、社区工作——到来的，并因此拓宽了「领导」一词的含义。</div></details></div>
+</section>
+
+<section id="questions">
+  <h2>二 · 题目 13 道</h2>
+  <div class="card">
+    <div class="instruction">选完 13 题后点「交卷批改」：当场判分，错题的解析会自动展开。答案记在本机，刷新不会丢。</div>
+    
+    <div class="quizbar">
+      <button type="button" class="primary" data-action="grade">交卷批改</button>
+      <button type="button" class="ghost" data-action="reset">重做</button>
+      <button type="button" class="ghost" data-action="unlock">直接看全部解析</button>
+      <button type="button" class="ghost" data-action="copy">复制答案记录</button>
+    </div>
+    <div class="score"></div>
+
+    <h3>Q1–Q6 判断题</h3>
+    <div class="instruction">Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.</div>
+    
+    <div class="q" id="q1" data-q="1" data-kind="tfng" data-ans="FALSE">
+      <div class="qtext"><span class="qn">Q1</span>Hatshepsut's sculptors showed her as a man because she had taken power by force.</div>
+      <div class="tfng" data-q="1">
+        <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
+      </div>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">FALSE</span><span class="lbl">定位</span> 段落 A</div>
+        <p><span class="lbl">原文依据：</span>“because kingship admitted no female form, she could be accepted only if she were represented as a man”</p>
+        <p><span class="lbl">同义替换：</span>taken power by force ↔ the office itself allowed no female form</p>
+        <p><span class="lbl">干扰项分析：</span>原文给的原因是制度性的：王权没有女性形象，她只能被表现成男性才被接受，与夺权方式无关。选 TRUE 多是把「女性能否合法统治」这个文化限制，误读成「她篡位」。此处原文有明确解释，所以不是 NOT GIVEN。</p>
+      </div></details>
+    </div>
+    <div class="q" id="q2" data-q="2" data-kind="tfng" data-ans="TRUE">
+      <div class="qtext"><span class="qn">Q2</span>Only those images and inscriptions that presented Hatshepsut as pharaoh were destroyed.</div>
+      <div class="tfng" data-q="2">
+        <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
+      </div>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">TRUE</span><span class="lbl">定位</span> 段落 A</div>
+        <p><span class="lbl">原文依据：</span>“The damage was selective, falling only on images and inscriptions in which she appeared as king”</p>
+        <p><span class="lbl">同义替换：</span>only those images … were destroyed ↔ the damage was selective, falling only on; presented her as pharaoh ↔ appeared as king</p>
+        <p><span class="lbl">干扰项分析：</span>selective + only 与题干 only 完全对应。误选 FALSE 通常是看到前面「名字被凿、雕像被砸」就以为破坏是全面的，漏读了最后一句的限定。</p>
+      </div></details>
+    </div>
+    <div class="q" id="q3" data-q="3" data-kind="tfng" data-ans="TRUE">
+      <div class="qtext"><span class="qn">Q3</span>In early 2026, fewer than 10 per cent of S&amp;P 500 companies were run by a woman.</div>
+      <div class="tfng" data-q="3">
+        <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
+      </div>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">TRUE</span><span class="lbl">定位</span> 段落 B</div>
+        <p><span class="lbl">原文依据：</span>“fewer than one in ten companies in the S&amp;P 500 had a female chief executive”</p>
+        <p><span class="lbl">同义替换：</span>fewer than 10 per cent ↔ fewer than one in ten; were run by a woman ↔ had a female chief executive</p>
+        <p><span class="lbl">干扰项分析：</span>one in ten 就是 10%，fewer than 保留方向，数字与对象都吻合。注意不要把财富 500 强的 11% 混进来——那是另一组数据，且 11% 高于 10%。</p>
+      </div></details>
+    </div>
+    <div class="q" id="q4" data-q="4" data-kind="tfng" data-ans="NOT GIVEN">
+      <div class="qtext"><span class="qn">Q4</span>Lawrence Summers was forced to leave his post at Harvard because of the remarks he made in 2005.</div>
+      <div class="tfng" data-q="4">
+        <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
+      </div>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">NOT GIVEN</span><span class="lbl">定位</span> 段落 C</div>
+        <p><span class="lbl">原文依据：</span>“In 2005 Lawrence Summers, then president of Harvard, blamed 'issues of intrinsic aptitude' …”</p>
+        <p><span class="lbl">同义替换：</span>was forced to leave his post ↔ 原文只说 then president of Harvard</p>
+        <p><span class="lbl">干扰项分析：</span>原文只交代他当时的身份和他说了什么，完全没有提他后来是否离职、为何离职。凡是「结果/后续」在原文找不到，就是 NOT GIVEN；凭常识补出来的答案一律错。</p>
+      </div></details>
+    </div>
+    <div class="q" id="q5" data-q="5" data-kind="tfng" data-ans="FALSE">
+      <div class="qtext"><span class="qn">Q5</span>The author's database covered only societies that already had chiefs or kings.</div>
+      <div class="tfng" data-q="5">
+        <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
+      </div>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">FALSE</span><span class="lbl">定位</span> 段落 E</div>
+        <p><span class="lbl">原文依据：</span>“ranging from politically leaderless bands to chiefdoms and early states”</p>
+        <p><span class="lbl">同义替换：</span>only societies that had chiefs or kings ↔ ranging from politically leaderless bands to …</p>
+        <p><span class="lbl">干扰项分析：</span>原文的范围从「没有首领的群体」一直到酋邦与早期国家，题干用 only 把下界砍掉了。出现 only / all / exclusively 时先去原文找范围词。</p>
+      </div></details>
+    </div>
+    <div class="q" id="q6" data-q="6" data-kind="tfng" data-ans="FALSE">
+      <div class="qtext"><span class="qn">Q6</span>Research has established beyond doubt that women leaders produce better health outcomes.</div>
+      <div class="tfng" data-q="6">
+        <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
+      </div>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">FALSE</span><span class="lbl">定位</span> 段落 G</div>
+        <p><span class="lbl">原文依据：</span>“Some studies also report better public health outcomes … though critics ask whether such correlations are spurious”</p>
+        <p><span class="lbl">同义替换：</span>established beyond doubt ↔ critics ask whether … spurious; produce ↔ correlations</p>
+        <p><span class="lbl">干扰项分析：</span>原文说的是「有研究报告」「相关性」，并明确提到批评者质疑是否虚假相关，因此「毫无疑问地证明」与原文冲突。若只看到前半句就选 TRUE，正是被绝对化措辞骗了。</p>
+      </div></details>
+    </div>
+    <h3>Q7–Q9 单项选择</h3>
+    <div class="instruction">Choose the best answer, A, B, C or D.</div>
+    
+    <div class="q" id="q7" data-q="7" data-kind="mcq" data-ans="A">
+      <div class="qtext"><span class="qn">Q7</span>Why does the writer consider the aptitude explanation weak?</div>
+      <ul class="opts"><li data-k="A"><span class="k">A</span>It mistakes a pattern created by how leadership is defined for a quality of women themselves.</li><li data-k="B"><span class="k">B</span>It depends on philosophers whose views are no longer taken seriously by anyone.</li><li data-k="C"><span class="k">C</span>Summers and Damore offered no evidence at all for the claims they made.</li><li data-k="D"><span class="k">D</span>Women are now as well qualified as men for senior posts in science and engineering.</li></ul>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">A</span><span class="lbl">定位</span> 段落 C</div>
+        <p><span class="lbl">原文依据：</span>“Such arguments treat women's absence as a fact about women … leadership has been defined in ways that reward qualities coded as male”</p>
+        <p><span class="lbl">同义替换：</span>mistakes a pattern … for a quality of women ↔ treat women's absence as a fact about women</p>
+        <p><span class="lbl">干扰项分析：</span>A 复现了作者的反驳逻辑：把制度定义的产物当成女性自身的属性。B 把「从亚里士多德到叔本华」误读成「这些人的观点已无人相信」，作者并未这样说；C 说两人「完全没有证据」，原文未评价证据多少；D 讨论的是现在的资格，与作者对论证结构的批评无关。</p>
+      </div></details>
+    </div>
+    <div class="q" id="q8" data-q="8" data-kind="mcq" data-ans="B">
+      <div class="qtext"><span class="qn">Q8</span>What does the dominance–prestige model describe?</div>
+      <ul class="opts"><li data-k="A"><span class="k">A</span>Two stages that every society passes through as it grows larger.</li><li data-k="B"><span class="k">B</span>Two different ways in which a person may come to influence others.</li><li data-k="C"><span class="k">C</span>Two styles of leadership found only in industrialised countries.</li><li data-k="D"><span class="k">D</span>Two approaches that are available to men but not to women.</li></ul>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">B</span><span class="lbl">定位</span> 段落 F</div>
+        <p><span class="lbl">原文依据：</span>“proposed two routes to influence. Dominance works through coercion … Prestige works through respect …”</p>
+        <p><span class="lbl">同义替换：</span>two different ways … to influence others ↔ two routes to influence</p>
+        <p><span class="lbl">干扰项分析：</span>B 是对「两条影响力路径」的准确改写。A 把路径当成发展阶段，原文强调二者并存；C 与「每个社会都面对同样问题」及 59 个非工业社会的样本矛盾；D 与「两条路径任何人都可以走」直接相反。</p>
+      </div></details>
+    </div>
+    <div class="q" id="q9" data-q="9" data-kind="mcq" data-ans="C">
+      <div class="qtext"><span class="qn">Q9</span>According to the writer, why is a dominant style inadequate for present-day problems?</div>
+      <ul class="opts"><li data-k="A"><span class="k">A</span>Modern leaders have far less power than rulers had in the past.</li><li data-k="B"><span class="k">B</span>Today's crises are limited to individual countries and can be handled locally.</li><li data-k="C"><span class="k">C</span>Such problems cannot be solved by punishment, so cooperation has to be voluntary.</li><li data-k="D"><span class="k">D</span>Dominance is not a natural human strategy and is therefore short-lived.</li></ul>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">C</span><span class="lbl">定位</span> 段落 G</div>
+        <p><span class="lbl">原文依据：</span>“offer nobody to punish … Compliance has to be given, not coerced”</p>
+        <p><span class="lbl">同义替换：</span>cooperation has to be voluntary ↔ compliance has to be given, not coerced</p>
+        <p><span class="lbl">干扰项分析：</span>C 对应「没有人可以惩罚，所以只能靠自愿服从」。A 原文未比较权力大小；B 与「跨越任何单一国家的边界」相反；D 与「古老的策略、与其他社会性哺乳动物共有」相反。</p>
+      </div></details>
+    </div>
+    
+    <h3>Q10–Q13 摘要填空</h3>
+    <div class="instruction">Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.</div>
+    <div class="summarytext"><p>In the societies the author examined, women's influence was generally based on social position and <input class="blank" id="b10" data-q="10" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q10" data-ans="expertise"> rather than on physical force. The dominance route, by contrast, depends on coercion and <input class="blank" id="b11" data-q="11" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q11" data-ans="intimidation"> and is very old in evolutionary terms. Because present-day threats cannot be contained by punishment, governments must rely on public trust: in one study of 177 countries, trust was more closely linked to lower infection rates than healthcare <input class="blank" id="b12" data-q="12" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q12" data-ans="capacity"> was. History shows a similar pattern. Women gained authority through caregiving and public health, and in 1918 Woodrow Wilson cited women's wartime <input class="blank" id="b13" data-q="13" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q13" data-ans="service"> when he asked the Senate to approve votes for women.</p></div>
+    
+      <div class="q" id="q10" data-q="10" data-kind="blank" data-ans="expertise">
+        <div class="qtext"><span class="qn">Q10</span><span class="ctx">social position and ______</span></div>
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">expertise</span><span class="lbl">定位</span> 段落 F</div>
+          <p><span class="lbl">原文依据：</span>“is sustained by social position and expertise rather than force”</p>
+          <p><span class="lbl">同义替换：</span>was generally based on ↔ is sustained by; rather than on physical force ↔ rather than force</p>
+          <p><span class="lbl">失分提醒：</span>空格前是 social position and，后面接 rather than force，只能填名词。原文对应词是 expertise；knowledge 意思接近但原文没写，填空只认原文用词。</p>
+        </div></details>
+      </div>
+      <div class="q" id="q11" data-q="11" data-kind="blank" data-ans="intimidation">
+        <div class="qtext"><span class="qn">Q11</span><span class="ctx">coercion and ______</span></div>
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">intimidation</span><span class="lbl">定位</span> 段落 F</div>
+          <p><span class="lbl">原文依据：</span>“Dominance works through coercion and intimidation”</p>
+          <p><span class="lbl">同义替换：</span>depends on coercion and ___ ↔ works through coercion and intimidation</p>
+          <p><span class="lbl">失分提醒：</span>题干已给 coercion，只能补并列的另一个词 intimidation。拼写注意 -timid-，不要写成 intimidation 的形近词 intimidating（词性不符）。</p>
+        </div></details>
+      </div>
+      <div class="q" id="q12" data-q="12" data-kind="blank" data-ans="capacity">
+        <div class="qtext"><span class="qn">Q12</span><span class="ctx">healthcare ______</span></div>
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">capacity</span><span class="lbl">定位</span> 段落 G</div>
+          <p><span class="lbl">原文依据：</span>“more closely associated with lower infection rates than healthcare capacity or pandemic preparation were”</p>
+          <p><span class="lbl">同义替换：</span>healthcare ___ ↔ healthcare capacity</p>
+          <p><span class="lbl">失分提醒：</span>原文是 healthcare capacity or pandemic preparation，题干只留 healthcare，所以填 capacity 一词。不要填 preparation，那是并列的另一项，题干末尾已经用 was 单数收尾对应 capacity。</p>
+        </div></details>
+      </div>
+      <div class="q" id="q13" data-q="13" data-kind="blank" data-ans="service">
+        <div class="qtext"><span class="qn">Q13</span><span class="ctx">women's wartime ______</span></div>
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">service</span><span class="lbl">定位</span> 段落 H</div>
+          <p><span class="lbl">原文依据：</span>“President Wilson urged the Senate to pass the suffrage amendment, citing women's wartime service”</p>
+          <p><span class="lbl">同义替换：</span>cited … when he asked ↔ citing; wartime ___ ↔ wartime service</p>
+          <p><span class="lbl">失分提醒：</span>原文 wartime service 是名词短语，空格在 wartime 之后，只填 service。不要填 suffrage——那是修正案的名字，不是威尔逊引用的理由。</p>
+        </div></details>
+      </div>
+    
+    <div class="quizbar">
+      <button type="button" class="primary" data-action="grade">交卷批改</button>
+      <button type="button" class="ghost" data-action="reset">重做</button>
+      <button type="button" class="ghost" data-action="unlock">直接看全部解析</button>
+      <button type="button" class="ghost" data-action="copy">复制答案记录</button>
+    </div>
+    <div class="score"></div>
+
+  </div>
+</section>
+
+<section id="vocab">
+  <h2>三 · 重点词汇 14 个</h2>
+  <div class="vgrid">
+      <div class="v">
+        <div><span class="w">regalia</span><span class="ipa">/rɪˈɡeɪliə/</span></div>
+        <div class="cn">n. （王权、典礼的）整套服饰与标志</div>
+        <div class="ex">She ruled as a woman in a king's regalia, wearing the symbols of an office made for men.</div>
+        <div class="excn">她以女性之身穿着法老的整套礼服统治，佩戴着为男人设计的职位象征。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">cartouche</span><span class="ipa">/kɑːˈtuːʃ/</span></div>
+        <div class="cn">n. （古埃及刻有王名的）椭圆形名圈</div>
+        <div class="ex">Her name survived only in cartouches that later scholars learned to read.</div>
+        <div class="excn">她的名字只保存在后人学会解读的象形文字名圈里。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">selective</span><span class="ipa">/sɪˈlektɪv/</span></div>
+        <div class="cn">adj. 有选择性的；只针对部分的</div>
+        <div class="ex">The damage was selective: only images showing her as king were attacked.</div>
+        <div class="excn">破坏是有选择的：只针对她以国王身份出现的图像。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">aptitude</span><span class="ipa">/ˈæptɪtjuːd/</span></div>
+        <div class="cn">n. 天资；资质</div>
+        <div class="ex">Summers blamed what he called issues of intrinsic aptitude.</div>
+        <div class="excn">萨默斯把原因归咎于他所谓的「内在天资问题」。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">scrutinise</span><span class="ipa">/ˈskruːtənaɪz/</span></div>
+        <div class="cn">v. 仔细审视；严密审查</div>
+        <div class="ex">The few women at the top of politics are scrutinised far more closely than their male rivals.</div>
+        <div class="excn">少数登上政治顶端的女性，受到的审视远比男性对手严格。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">dominance</span><span class="ipa">/ˈdɒmɪnəns/</span></div>
+        <div class="cn">n. 支配；统治地位</div>
+        <div class="ex">Voters under threat tend to reward displays of dominance.</div>
+        <div class="excn">感到受威胁的选民往往更认可支配性的表现。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">prestige</span><span class="ipa">/preˈstiːʒ/</span></div>
+        <div class="cn">n. 声望；威望</div>
+        <div class="ex">Prestige earns influence through respect for skill rather than through fear.</div>
+        <div class="excn">声望靠的是人们对技能的尊重，而不是恐惧。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">coercion</span><span class="ipa">/kəʊˈɜːʃn/</span></div>
+        <div class="cn">n. 强制；胁迫</div>
+        <div class="ex">A crisis that crosses borders cannot be settled by coercion.</div>
+        <div class="excn">跨越国界的危机无法靠强制解决。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">intimidation</span><span class="ipa">/ɪnˌtɪmɪˈdeɪʃn/</span></div>
+        <div class="cn">n. 恐吓；威吓</div>
+        <div class="ex">Dominance rests on coercion and intimidation, and it is very old.</div>
+        <div class="excn">支配依靠强制与恐吓，而且非常古老。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">prosocial</span><span class="ipa">/ˌprəʊˈsəʊʃl/</span></div>
+        <div class="cn">adj. 亲社会的；利他的</div>
+        <div class="ex">Prestige rewards prosocial behaviour such as sharing and helping.</div>
+        <div class="excn">声望会回报分享、帮助这类亲社会行为。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">compliance</span><span class="ipa">/kəmˈplaɪəns/</span></div>
+        <div class="cn">n. 遵从；服从</div>
+        <div class="ex">During an epidemic, compliance has to be given rather than forced.</div>
+        <div class="excn">疫情期间，遵从必须出于自愿，而不能被强迫。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">spurious</span><span class="ipa">/ˈspjʊəriəs/</span></div>
+        <div class="cn">adj. （统计上）虚假的；似是而非的</div>
+        <div class="ex">Critics ask whether the link between female leaders and better health is spurious.</div>
+        <div class="excn">批评者质疑女性领导人与更好公共卫生之间的关联是否是虚假相关。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">tenement</span><span class="ipa">/ˈtenəmənt/</span></div>
+        <div class="cn">n. （城市贫民区的）廉租公寓</div>
+        <div class="ex">Wald moved into a tenement district to nurse patients in their own homes.</div>
+        <div class="excn">沃尔德搬进廉租公寓区，到病人家中护理。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">suffrage</span><span class="ipa">/ˈsʌfrɪdʒ/</span></div>
+        <div class="cn">n. 选举权；投票权</div>
+        <div class="ex">Wilson urged the Senate to pass the suffrage amendment in 1918.</div>
+        <div class="excn">1918 年，威尔逊敦促参议院通过赋予女性选举权的修正案。</div>
+      </div></div>
+</section>
+
+<section id="sentences">
+  <h2>四 · 长难句解析</h2>
+  <div class="card">
+      <div class="sent">
+        <div class="en">Because kingship admitted no female form, she could be accepted only if she were represented as a man.</div>
+        <div class="row"><b>结构：</b>Because 引导的原因状语从句 + 主句 + only if 引导的条件状语从句（虚拟语气 were）</div>
+        <div class="row"><b>怎么抓主干：</b>主干是 she could be accepted。前半句解释「为什么」，后半句的 only if 是唯一条件；读的时候先跳过 Because 从句，抓住 she could be accepted，再回头补条件。</div>
+        <div class="row"><b>参考译文：</b>因为王权不容许女性形象，她只有被表现为男人才能被接受。</div>
+      </div>
+      <div class="sent">
+        <div class="en">Men's prestige tends to rest on conspicuous skills, such as securing scarce resources or defending territory, while women's is usually earned behind the scenes, through care, mediation and the work of holding communities together.</div>
+        <div class="row"><b>结构：</b>主句 + such as 举例 + while 引导的对比分句（women's 后省略 prestige）</div>
+        <div class="row"><b>怎么抓主干：</b>两个主干对照：Men's prestige rests on … while women's is earned …。such as 后面是动名词并列，不是句子；破折号/逗号后的 through 短语说明方式。</div>
+        <div class="row"><b>参考译文：</b>男性的声望往往建立在显眼的技能上，比如获取稀缺资源或保卫领地；女性的声望则通常在幕后赢得，靠照料、调解以及把社群维系在一起的工作。</div>
+      </div>
+      <div class="sent">
+        <div class="en">The authors estimated that global infections would have been 40 per cent lower if every country had matched Denmark's level of interpersonal trust.</div>
+        <div class="row"><b>结构：</b>主句 + that 宾语从句，从句内是虚拟条件句（would have been … if had matched）</div>
+        <div class="row"><b>怎么抓主干：</b>主干 The authors estimated that …。宾语从句本身是「与过去事实相反的假设」：would have been + had matched，别把 would have been 当成过去完成时。</div>
+        <div class="row"><b>参考译文：</b>作者估计，如果所有国家都达到丹麦那样的人际信任水平，全球感染会减少 40%。</div>
+      </div>
+      <div class="sent">
+        <div class="en">During the influenza pandemic of 1918 she coordinated a citywide response from the Henry Street Settlement, mapping cases, dividing the city into nursing districts, deploying nurses and volunteers, and pressing donors for money.</div>
+        <div class="row"><b>结构：</b>时间状语 + 主句 + 四个并列的现在分词短语作伴随/方式状语</div>
+        <div class="row"><b>怎么抓主干：</b>主干只有 she coordinated a response。四个 -ing 短语是同一主语的四个动作，读时按逗号切开，不必找连词；这种结构在雅思里常被改写成列举题。</div>
+        <div class="row"><b>参考译文：</b>1918 年流感大流行期间，她以亨利街社区中心为基地协调全市应对：标绘新增病例，把城市划分为护理片区，调配护士与志愿者，并向捐款人筹钱。</div>
+      </div></div>
+</section>
+
+<section id="synonyms">
+  <h2>五 · 同义替换表</h2>
+  <div class="card" style="overflow-x:auto">
+    <table><thead><tr><th>原文表达</th><th>题目常见替换</th><th>中文释义</th></tr></thead>
+    <tbody><tr><td>could be accepted only if she were represented as a man</td><td>her sculptors showed her as a man because the office allowed no female form</td><td>因制度不容女性形象而被表现为男性</td></tr><tr><td>the damage was selective, falling only on images … in which she appeared as king</td><td>only images presenting her as pharaoh were destroyed</td><td>只破坏她以国王身份出现的图像</td></tr><tr><td>fewer than one in ten … had a female chief executive</td><td>fewer than 10 per cent were run by a woman</td><td>不到十分之一由女性执掌</td></tr><tr><td>more than a hundred of those countries had never had a woman in either role</td><td>over 100 countries have never been led by a woman</td><td>一百多个国家从未有女性担任元首或政府首脑</td></tr><tr><td>ranging from politically leaderless bands to chiefdoms and early states</td><td>societies without chiefs as well as those with them</td><td>范围从无首领群体到酋邦</td></tr><tr><td>treat women's absence as a fact about women</td><td>mistake a pattern for a quality of women themselves</td><td>把模式当成女性自身的属性</td></tr><tr><td>leadership has been defined in ways that reward qualities coded as male</td><td>the very idea of leadership favours male-coded traits</td><td>领导力的定义偏袒男性化特质</td></tr><tr><td>two routes to influence</td><td>two different ways of coming to influence others</td><td>获得影响力的两条路径</td></tr><tr><td>Dominance works through coercion and intimidation</td><td>the dominance route depends on coercion and intimidation</td><td>支配依靠强制与恐吓</td></tr><tr><td>is sustained by social position and expertise rather than force</td><td>was based on social position and expertise, not physical force</td><td>靠社会位置与专业能力而非武力</td></tr><tr><td>offer nobody to punish … Compliance has to be given, not coerced</td><td>cannot be solved by punishment, so cooperation must be voluntary</td><td>无可惩罚对象，只能靠自愿合作</td></tr><tr><td>more closely associated with lower infection rates than healthcare capacity</td><td>trust mattered more than healthcare capacity</td><td>信任比医疗能力更关键</td></tr><tr><td>critics ask whether such correlations are spurious</td><td>research has not established the link beyond doubt</td><td>相关性是否虚假仍受质疑</td></tr><tr><td>citing women's wartime service</td><td>on the grounds of women's wartime service</td><td>以女性战时服务为由</td></tr></tbody></table>
+  </div>
+</section>
+
+<section id="plan">
+  <h2>六 · 今日学习流程</h2>
+  <div class="card"><ol class="check"><li>先用 20 分钟做完 13 题，不查词、不看译文；判断题写完把依据段落标在题号旁。</li><li>对答案只记对错，不给错题找理由；把错题分成「定位错」「替换没认出」「逻辑判反」三类。</li><li>逐题读解析，重点看「同义替换」一行：这一期的高频替换是 appeared as king ↔ presented her as pharaoh、be given ↔ voluntary、associated with ↔ linked to。</li><li>展开 A–H 译文对照重读，只精读你定位错的那一段，把该段的转折词（however / yet / while / though）圈出来。</li><li>过一遍 14 个词汇，每个词跟读例句一遍，再用 dominance / prestige / compliance 各造一句和文章主题相关的句子。</li><li>最后 5 分钟遮住同义替换表右栏，只看原文表达回忆题目说法；回忆不出的那三行抄进生词本。</li></ol></div>
+</section>
+
+<footer>教学材料，仅供个人练习使用。原文版权归 Aeon 所有；本页为依据原文所做的教学改写，事实与观点均来自原文。</footer>
+</div>
+</div>
+<script>
+(function(){
+  var date = document.body.getAttribute('data-date') || 'x';
+  var KEY = 'ielts-answers-' + date;
+  var GKEY = KEY + '-graded';
+  var SNAPKEY = KEY + '-snap';
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e){ state = {}; }
+  var qBlocks = Array.prototype.slice.call(document.querySelectorAll('.q[data-q]'));
+
+  function save(){ try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e){} }
+  function norm(s){ return String(s || '').toLowerCase().replace(/\s+/g,' ').replace(/[.,;:!?"'\u2019()]/g,'').trim(); }
+
+  function isGraded(){ try { return localStorage.getItem(GKEY) === '1'; } catch(e){ return false; } }
+
+  // 交卷后一律以「交卷那一刻的快照」为准，之后不能再改
+  function answersNow(){
+    if (isGraded()){
+      try { return JSON.parse(localStorage.getItem(SNAPKEY) || '{}') || {}; } catch(e){}
+    }
+    return state;
+  }
+
+  function lockUI(on){
+    Array.prototype.forEach.call(document.querySelectorAll('.tfng button'), function(b){ b.disabled = on; });
+    Array.prototype.forEach.call(document.querySelectorAll('.opts li[data-k]'), function(li){ li.classList.toggle('locked', on); });
+    Array.prototype.forEach.call(document.querySelectorAll('input.blank'), function(i){
+      i.readOnly = on; i.classList.toggle('locked', on);
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.quizbar [data-action="grade"]'), function(b){
+      b.disabled = on; b.textContent = on ? '已交卷' : '交卷批改';
+    });
+    document.body.classList.toggle('graded-mode', on);
+  }
+
+  function apply(){
+    var cur = answersNow();
+    qBlocks.forEach(function(q){
+      var v = cur[q.dataset.q];
+      var tf = q.querySelector('.tfng');
+      if (tf) { Array.prototype.forEach.call(tf.querySelectorAll('button'), function(b){
+        b.classList.toggle('sel', v != null && b.textContent.trim() === v); }); }
+      var opts = q.querySelector('.opts');
+      if (opts) { Array.prototype.forEach.call(opts.querySelectorAll('li'), function(li){
+        li.classList.toggle('sel', v != null && li.dataset.k === v); }); }
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('input.blank'), function(inp){
+      var v = cur['b' + inp.dataset.q];
+      if (v != null && inp.value !== v) inp.value = v;
+    });
+  }
+
+  function mark(q, ok, got, ans){
+    var badge = q.querySelector('.badge');
+    if (!badge){ badge = document.createElement('div'); badge.className = 'badge'; q.insertBefore(badge, q.firstChild); }
+    badge.className = 'badge ' + (ok ? 'ok' : 'bad');
+    badge.textContent = ok ? '✓ 正确' : (got ? '✗ 你的答案：' + got + '　正确：' + ans : '✗ 未作答　正确：' + ans);
+    q.classList.toggle('ok', ok);
+    q.classList.toggle('bad', !ok);
+  }
+
+  function grade(silent){
+    if (!isGraded()){ try { localStorage.setItem(SNAPKEY, JSON.stringify(state)); } catch(e){} }
+    var cur = answersNow();
+    var right = 0;
+    qBlocks.forEach(function(q){
+      var ans = q.dataset.ans || '';
+      var got = q.dataset.kind === 'blank' ? (cur['b' + q.dataset.q] || '') : (cur[q.dataset.q] || '');
+      var ok = norm(got) !== '' && norm(got) === norm(ans);
+      if (ok) right++;
+      mark(q, ok, got, ans);
+      var d = q.querySelector('details.ans');
+      if (d){ d.classList.remove('locked'); if (!ok) d.open = true; }
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('input.blank'), function(inp){
+      var v = inp.value, ok = norm(v) !== '' && norm(v) === norm(inp.dataset.ans);
+      inp.classList.toggle('ok', ok);
+      inp.classList.toggle('bad', !ok);
+    });
+    var el = document.querySelector('.score');
+    var pct = Math.round(right / qBlocks.length * 100);
+    var hint = right === qBlocks.length ? '全对，下一期可以试试更难的题材'
+      : (pct >= 85 ? '很稳，重点看错题是哪个替换没认出来'
+      : (pct >= 60 ? '过线边缘，先把错题的同义替换点抄下来' : '先不追速度，把原文重读一遍再重做'));
+    var msg = '答对 ' + right + ' / ' + qBlocks.length + '（' + pct + '%）· ' + hint
+      + '　｜　已交卷，答案已锁定，显示的就是你交卷时的选择；要重做请点「重做」。'
+      + '　｜　想让我逐题讲错因：点「复制答案记录」，把那行贴到聊天里。';
+    Array.prototype.forEach.call(document.querySelectorAll('.score'), function(s){
+      s.textContent = msg; s.classList.add('show');
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.quizbar'), function(bar){
+      bar.classList.add('graded');
+    });
+    try { localStorage.setItem(GKEY, '1'); } catch(e){}
+    lockUI(true);
+    if (!silent) window.scrollTo({ top: document.getElementById('questions').offsetTop - 40, behavior: 'smooth' });
+  }
+
+  function reset(){
+    state = {};
+    try { localStorage.removeItem(KEY); } catch(e){}
+    try { localStorage.removeItem(GKEY); } catch(e){}
+    try { localStorage.removeItem(SNAPKEY); } catch(e){}
+    lockUI(false);
+    qBlocks.forEach(function(q){
+      q.classList.remove('ok','bad');
+      var b = q.querySelector('.badge'); if (b) b.remove();
+      var d = q.querySelector('details.ans'); if (d){ d.classList.add('locked'); d.open = false; }
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('input.blank'), function(inp){
+      inp.value = ''; inp.classList.remove('ok','bad');
+    });
+    var el = document.querySelector('.score');
+    Array.prototype.forEach.call(document.querySelectorAll('.score'), function(s){
+      s.textContent = ''; s.classList.remove('show');
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.quizbar'), function(bar){ bar.classList.remove('graded'); });
+    apply();
+    window.scrollTo({ top: document.getElementById('questions').offsetTop - 40, behavior: 'smooth' });
+  }
+
+  function unlockAll(){
+    Array.prototype.forEach.call(document.querySelectorAll('details.ans'), function(d){ d.classList.remove('locked'); });
+    Array.prototype.forEach.call(document.querySelectorAll('.quizbar'), function(bar){ bar.classList.add('graded'); });
+  }
+
+  function copyRecord(btn){
+    var cur = answersNow();
+    var lines = [];
+    qBlocks.forEach(function(q){
+      var got = q.dataset.kind === 'blank' ? (cur['b' + q.dataset.q] || '') : (cur[q.dataset.q] || '');
+      lines.push('Q' + q.dataset.q + ' ' + (got || '—'));
+    });
+    var txt = 'IELTS Reading ' + date + ' 我的答案：' + lines.join(' / ') + '　（做完批改后想让你讲讲错题）';
+    var done = function(){ if (btn){ var old = btn.textContent; btn.textContent = '已复制'; setTimeout(function(){ btn.textContent = old; }, 1600); } };
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(done, function(){ window.prompt('复制下面这段发给小橘子：', txt); });
+    } else { window.prompt('复制下面这段发给小橘子：', txt); }
+  }
+
+  document.addEventListener('click', function(e){
+    if (isGraded() && (e.target.closest('.tfng') || e.target.closest('.opts'))) return;
+    var b = e.target.closest('.tfng button');
+    if (b){ var q1 = b.closest('.q'); state[q1.dataset.q] = b.textContent.trim(); apply(); save(); return; }
+    var li = e.target.closest('.opts li');
+    if (li){ var q2 = li.closest('.q'); state[q2.dataset.q] = li.dataset.k; apply(); save(); return; }
+    var act = e.target.closest('[data-action]');
+    if (act){
+      var a = act.getAttribute('data-action');
+      if (a === 'grade') grade();
+      else if (a === 'reset') reset();
+      else if (a === 'unlock') unlockAll();
+      else if (a === 'copy') copyRecord(act);
+    }
+  });
+
+  document.addEventListener('input', function(e){
+    if (isGraded()) return;
+    if (e.target.matches && e.target.matches('input.blank')){
+      state['b' + e.target.dataset.q] = e.target.value;
+      e.target.classList.remove('ok','bad');
+      save();
+    }
+  });
+
+  // 未批改时，解析默认锁住
+  Array.prototype.forEach.call(document.querySelectorAll('details.ans.locked > summary'), function(s){
+    s.setAttribute('title', '先做完这题，再点「交卷批改」解锁解析');
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('details.ans.locked'), function(d){
+    d.addEventListener('toggle', function(){
+      if (d.open && d.classList.contains('locked')) { d.open = false; }
+    });
+  });
+
+  // 侧边目录开合（窄屏）
+  var tgl = document.getElementById('sidetoggle'), ovl = document.getElementById('overlay'), scl = document.getElementById('sideclose');
+  if (tgl) tgl.addEventListener('click', function(){ document.body.classList.toggle('side-open'); });
+  if (ovl) ovl.addEventListener('click', function(){ document.body.classList.remove('side-open'); });
+  if (scl) scl.addEventListener('click', function(){ document.body.classList.remove('side-open'); });
+
+  apply();
+  // 刷新后恢复「已批改」状态
+  try { if (localStorage.getItem(GKEY) === '1') grade(true); } catch(e){}
+})();
+</script>
+</body>
+</html>

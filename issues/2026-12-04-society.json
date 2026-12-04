@@ -1,0 +1,429 @@
+{
+  "date": "2026-12-04",
+  "slot": 3,
+  "topic": "社会",
+  "title": "The Throne Built for Men",
+  "subtitle": "For three thousand years the record was written by victors — and the people at the top were almost always men. Does a style of leadership built on command still work?",
+  "difficulty": "IELTS Academic 6.5–7.5",
+  "minutes": 20,
+  "source": {
+    "outlet": "Aeon",
+    "headline": "Should women be kings?",
+    "author": "Zachary H Garfield",
+    "published": "2026-12-03",
+    "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
+    "adapted": true,
+    "note": "教学改写：原文为 Aeon 长文（约 5,200 词），此处压缩、改写并分级至约 1,000 词，分成 A–H 段；所有事实、数据与作者观点均出自上述原文，未虚构任何来源或数据。"
+  },
+  "passage": [
+    {
+      "id": "A",
+      "en": "In the fifteenth century BCE, Hatshepsut took the Egyptian throne and ruled as a woman in a king's regalia. Within a few years her sculptors were carving her as a male pharaoh, false beard included. The pressure came from the throne itself: because kingship admitted no female form, she could be accepted only if she were represented as a man. For some fifteen years she governed alongside her stepson, Thutmose III, in an office that men had occupied almost exclusively. After her death he set about unmaking her reign: her name was chiselled from temple walls, her statues broken and buried in pits or reused as building material. For more than three thousand years she was almost absent from the record, until nineteenth-century scholars learned to read her cartouches. The damage was selective, falling only on images and inscriptions in which she appeared as king.",
+      "zh": "公元前十五世纪，哈特谢普苏特登上埃及王位，以女性之身穿着法老的礼服统治。几年之内，她的雕刻师就把她刻成了男性法老，还加上了假胡须。压力来自王位本身：因为王权不容许女性形象，她只有被表现为男人才能被接受。她与继子图特摩斯三世共同执政约十五年，占据着一个几乎只由男性担任的位置。她死后，他开始抹去她的统治：她的名字被从神庙墙壁上凿掉，雕像被砸毁、埋进坑里或当作建筑材料再利用。三千多年里，她几乎从记载中消失，直到十九世纪的学者学会解读她的象形文字名圈。破坏是有选择的，只针对她以国王身份出现的图像和铭文。"
+    },
+    {
+      "id": "B",
+      "en": "This should not surprise us. Wherever societies have kept records, and wherever anthropologists have worked, those who hold formal authority have been overwhelmingly male: the chief, the president, the chief executive. The pattern persists. At the start of 2026, women were head of state or government in only 28 of the world's roughly 195 countries, and more than a hundred of those countries had never had a woman in either role. In the same year, fewer than one in ten companies in the S&P 500 had a female chief executive, and women ran just 11 per cent of Fortune 500 companies.",
+      "zh": "这样的对待并不令人意外。凡是社会留下记录的地方，凡是人类学家做过田野的地方，掌握正式权威的人绝大多数是男性：酋长、总统、首席执行官。这一模式延续至今。2026 年初，在全球约 195 个国家中，只有 28 个国家的元首或政府首脑是女性，而其中一百多个国家从未有过女性担任这两种职务中的任何一种。同年，标普 500 公司中由女性担任首席执行官的不及十分之一，女性只掌管财富 500 强企业的 11%。"
+    },
+    {
+      "id": "C",
+      "en": "One familiar explanation is aptitude. Philosophers from Aristotle to Schopenhauer argued that women could not rule, and the argument has not died. In 2005 Lawrence Summers, then president of Harvard, blamed 'issues of intrinsic aptitude' for the shortage of women in senior science posts. In 2017 the Google engineer James Damore made a similar case, claiming that women were underrepresented in technical leadership because their psychological traits differed. Such arguments treat women's absence as a fact about women, and so obscure a simpler possibility: leadership has been defined in ways that reward qualities coded as male. That is why the few women who reach the top of politics — Hillary Clinton, Ellen Johnson Sirleaf, Margaret Thatcher, Jacinda Ardern — are scrutinised so intensely.",
+      "zh": "一种常见的解释是天资。从亚里士多德到叔本华，哲学家们主张女性缺乏统治能力，这一论调至今未消。2005 年，时任哈佛大学校长的劳伦斯·萨默斯把女性在科学高级职位上的稀少归咎于所谓的「内在天资问题」。2017 年，谷歌工程师詹姆斯·达莫尔提出类似说法，称女性在技术领导层中占比偏低是因为心理特质不同。这类论证把女性的缺席当成关于女性的事实，因而掩盖了一个更简单的可能：领导力本身被定义成偏袒那些被归为男性的品质。正因如此，少数登上政治顶端的女性——希拉里·克林顿、埃伦·约翰逊·瑟利夫、玛格丽特·撒切尔、杰辛达·阿德恩——才会受到如此密集的审视。"
+    },
+    {
+      "id": "D",
+      "en": "Centuries of male rule have shaped what people expect. Disproportionate weight is given to the commanding, solitary figure: the conquering general, the successful chief executive, the 'broad-shouldered' statesman. When people feel threatened, voters reliably prefer candidates who display 'masculine' traits such as dominance and assertiveness, qualities that long structured human status hierarchies. In some settings a dominant style has served groups well and come to be treated as the default. The question is whether it still serves us, and what happens when a crisis cannot be settled by command or coercion.",
+      "zh": "几个世纪的男性统治塑造了人们的期待。那种发号施令、独自担当的形象被赋予过重的分量：征服者的将军、成功的首席执行官、「宽肩膀」的政治家。当人们感到受威胁时，选民总是更青睐表现出「男性化」特质——如支配性与强势——的候选人，而这些特质长期塑造着人类的社会等级。在某些情境下，支配型风格确实对群体有益，因而被视为默认。问题在于，它是否仍然适用于我们；当一场危机无法靠命令或强制解决时，又会发生什么。"
+    },
+    {
+      "id": "E",
+      "en": "Leadership takes far more forms than this fixation suggests. Searching ethnographic archives, the author assembled a database of more than a thousand descriptions of leaders from 59 non-industrial societies, ranging from politically leaderless bands to chiefdoms and early states. The comparison is risky, yet it is revealing: every society faces the same problem of how a group should organise itself to meet the demands it faces. The answers vary with ecology, group size, how much wealth can be stored or defended, and how members are related to one another.",
+      "zh": "事实上，领导的形式远比这种执念所暗示的丰富。作者检索民族志档案，建立了一个包含 59 个非工业社会、一千多条领导者描述的数据库，范围从政治上没有首领的群体，一直到酋邦和早期国家。这种比较有风险，却很能说明问题：每个社会都面对同一个问题——一个群体应当如何组织起来，去应对它所面临的要求？答案则随生态、群体规模、可储存或可守卫的财富多少，以及成员之间的亲属关系而变化。"
+    },
+    {
+      "id": "F",
+      "en": "In 2001 the anthropologist Joseph Henrich and the psychologist Francisco Gil-White proposed two routes to influence. Dominance works through coercion and intimidation; it is ancient, shared with other social mammals, and rests on fear. Prestige works through respect for valued skills and prosocial behaviour; it is more distinctly human, leading by example and expertise. Either route can be taken by anyone. Yet in the author's data, male leaders relied on prestige more often than on dominance. Men's prestige tends to rest on conspicuous skills, such as securing scarce resources or defending territory, while women's is usually earned behind the scenes, through care, mediation and holding communities together. Women's authority commonly appears in health, conflict resolution and family management; it often builds late in life, over decades, and is sustained by social position and expertise rather than force.",
+      "zh": "2001 年，人类学家约瑟夫·亨里奇与心理学家弗朗西斯科·吉尔-怀特提出两条获得影响力的路径。支配依靠强制与恐吓，是一种古老的策略，与其他社会性哺乳动物共有，建立在恐惧之上。声望则依靠人们对其珍视的技能与亲社会行为的尊重，更具人类特色，通过以身作则和专业能力来引领。两条路径任何人都可以走。然而在作者的数据中，男性领导者依靠声望多于依靠支配。男性的声望往往建立在显眼的技能上，比如获取稀缺资源或保卫领地；女性的声望则通常在幕后赢得，靠照料、调解以及把社群维系在一起的工作。女性的权威常见于健康、冲突调解和家族事务；它往往在人生较晚阶段、历经数十年才建立起来，靠社会位置与专业能力而非武力维持。"
+    },
+    {
+      "id": "G",
+      "en": "Dominant leadership works by making people fall in line; it punishes those who take more than their share. Our most serious problems now offer nobody to punish. Climate change, pandemics and declining trust cross borders and occur at scales no authority can monitor. Compliance has to be given, not coerced: a government cannot force millions of people to stay at home during an epidemic, it can only persuade. A study of 177 countries covering the first 21 months of COVID-19 found that trust in government and in other people was more closely associated with lower infection rates than healthcare capacity or pandemic preparation. The authors estimated that global infections would have been 40 per cent lower if every country had matched Denmark's level of interpersonal trust. Building trust and explaining complex risk are precisely the skills the ethnographic record credits to women. Some studies also report better public health outcomes in countries and US states led by women, though critics ask whether such correlations are spurious.",
+      "zh": "支配型领导的运作方式是让人服从，惩罚那些多占便宜的人。而我们眼下最严重的问题，找不到可以惩罚的对象。气候变化、流行病与信任衰退，跨越国界，其规模之大没有任何权威能够监控。服从必须是被给予的，而不能被强制：政府无法强迫数百万人居家，只能说服。一项覆盖 177 个国家、横跨新冠疫情前 21 个月的研究发现，对政府和对他人信任程度较高的地方，感染率更低，其关联比医疗能力或防疫准备更强。作者估计，如果所有国家都达到丹麦那样高的人际信任水平，全球感染会减少 40%。建立信任、解释复杂风险，正是民族志记录归于女性的技能。也有研究显示，由女性领导的国家和美国一些州公共卫生结果更好，尽管批评者质疑这类相关性是否只是虚假相关。"
+    },
+    {
+      "id": "H",
+      "en": "History offers examples. Lillian Wald, born in 1867, trained as a nurse, moved into a New York tenement district to treat patients at home, and coined the phrase 'public health nurse'. During the influenza pandemic of 1918 she coordinated a citywide response from the Henry Street Settlement, mapping cases, dividing the city into nursing districts, deploying nurses and volunteers, and pressing donors for money. The historian Nancy Bristow argues that the disaster raised the standing of women through nursing while male-dominated medicine struggled. In the 1950s Annie Dodge Wauneka chaired the health committee of the Navajo Tribal Council, broadcasting in Navajo and building trust in hospitals. In September 1918 President Wilson urged the Senate to pass the suffrage amendment, citing women's wartime service. In each case leadership arrived by an unconventional route — public health, caregiving, community work — and widened what the word could mean.",
+      "zh": "历史提供了例证。莉莲·沃尔德 1867 年出生，受训成为护士后搬进纽约的廉租公寓区，到病人家中诊治，并创造了「公共卫生护士」这一说法。1918 年流感大流行期间，她以亨利街社区中心为基地协调全市应对：标绘病例，把城市划分为护理片区，调配护士与志愿者，并向捐款人筹钱。历史学家南希·布里斯托认为，这场灾难经由护理行业提升了女性的地位，而当时以男性为主的医学界正陷入困境。1950 年代，安妮·道奇·沃尼卡主持纳瓦霍部落委员会的健康委员会，用纳瓦霍语广播，并在医院中建立信任。1918 年 9 月，威尔逊总统敦促参议院通过赋予女性投票权的修正案，理由正是女性在战时的服务。每一次，领导力都是经由非常规路径——公共卫生、照护、社区工作——到来的，并因此拓宽了「领导」一词的含义。"
+    }
+  ],
+  "questions": {
+    "tfng": [
+      {
+        "n": 1,
+        "stmt": "Hatshepsut's sculptors showed her as a man because she had taken power by force.",
+        "ans": "FALSE",
+        "para": "A",
+        "ev": "because kingship admitted no female form, she could be accepted only if she were represented as a man",
+        "syn": "taken power by force ↔ the office itself allowed no female form",
+        "why": "原文给的原因是制度性的：王权没有女性形象，她只能被表现成男性才被接受，与夺权方式无关。选 TRUE 多是把「女性能否合法统治」这个文化限制，误读成「她篡位」。此处原文有明确解释，所以不是 NOT GIVEN。"
+      },
+      {
+        "n": 2,
+        "stmt": "Only those images and inscriptions that presented Hatshepsut as pharaoh were destroyed.",
+        "ans": "TRUE",
+        "para": "A",
+        "ev": "The damage was selective, falling only on images and inscriptions in which she appeared as king",
+        "syn": "only those images … were destroyed ↔ the damage was selective, falling only on; presented her as pharaoh ↔ appeared as king",
+        "why": "selective + only 与题干 only 完全对应。误选 FALSE 通常是看到前面「名字被凿、雕像被砸」就以为破坏是全面的，漏读了最后一句的限定。"
+      },
+      {
+        "n": 3,
+        "stmt": "In early 2026, fewer than 10 per cent of S&P 500 companies were run by a woman.",
+        "ans": "TRUE",
+        "para": "B",
+        "ev": "fewer than one in ten companies in the S&P 500 had a female chief executive",
+        "syn": "fewer than 10 per cent ↔ fewer than one in ten; were run by a woman ↔ had a female chief executive",
+        "why": "one in ten 就是 10%，fewer than 保留方向，数字与对象都吻合。注意不要把财富 500 强的 11% 混进来——那是另一组数据，且 11% 高于 10%。"
+      },
+      {
+        "n": 4,
+        "stmt": "Lawrence Summers was forced to leave his post at Harvard because of the remarks he made in 2005.",
+        "ans": "NOT GIVEN",
+        "para": "C",
+        "ev": "In 2005 Lawrence Summers, then president of Harvard, blamed 'issues of intrinsic aptitude' …",
+        "syn": "was forced to leave his post ↔ 原文只说 then president of Harvard",
+        "why": "原文只交代他当时的身份和他说了什么，完全没有提他后来是否离职、为何离职。凡是「结果/后续」在原文找不到，就是 NOT GIVEN；凭常识补出来的答案一律错。"
+      },
+      {
+        "n": 5,
+        "stmt": "The author's database covered only societies that already had chiefs or kings.",
+        "ans": "FALSE",
+        "para": "E",
+        "ev": "ranging from politically leaderless bands to chiefdoms and early states",
+        "syn": "only societies that had chiefs or kings ↔ ranging from politically leaderless bands to …",
+        "why": "原文的范围从「没有首领的群体」一直到酋邦与早期国家，题干用 only 把下界砍掉了。出现 only / all / exclusively 时先去原文找范围词。"
+      },
+      {
+        "n": 6,
+        "stmt": "Research has established beyond doubt that women leaders produce better health outcomes.",
+        "ans": "FALSE",
+        "para": "G",
+        "ev": "Some studies also report better public health outcomes … though critics ask whether such correlations are spurious",
+        "syn": "established beyond doubt ↔ critics ask whether … spurious; produce ↔ correlations",
+        "why": "原文说的是「有研究报告」「相关性」，并明确提到批评者质疑是否虚假相关，因此「毫无疑问地证明」与原文冲突。若只看到前半句就选 TRUE，正是被绝对化措辞骗了。"
+      }
+    ],
+    "mcq": [
+      {
+        "n": 7,
+        "q": "Why does the writer consider the aptitude explanation weak?",
+        "opts": [
+          "It mistakes a pattern created by how leadership is defined for a quality of women themselves.",
+          "It depends on philosophers whose views are no longer taken seriously by anyone.",
+          "Summers and Damore offered no evidence at all for the claims they made.",
+          "Women are now as well qualified as men for senior posts in science and engineering."
+        ],
+        "ans": 0,
+        "para": "C",
+        "ev": "Such arguments treat women's absence as a fact about women … leadership has been defined in ways that reward qualities coded as male",
+        "syn": "mistakes a pattern … for a quality of women ↔ treat women's absence as a fact about women",
+        "why": "A 复现了作者的反驳逻辑：把制度定义的产物当成女性自身的属性。B 把「从亚里士多德到叔本华」误读成「这些人的观点已无人相信」，作者并未这样说；C 说两人「完全没有证据」，原文未评价证据多少；D 讨论的是现在的资格，与作者对论证结构的批评无关。"
+      },
+      {
+        "n": 8,
+        "q": "What does the dominance–prestige model describe?",
+        "opts": [
+          "Two stages that every society passes through as it grows larger.",
+          "Two different ways in which a person may come to influence others.",
+          "Two styles of leadership found only in industrialised countries.",
+          "Two approaches that are available to men but not to women."
+        ],
+        "ans": 1,
+        "para": "F",
+        "ev": "proposed two routes to influence. Dominance works through coercion … Prestige works through respect …",
+        "syn": "two different ways … to influence others ↔ two routes to influence",
+        "why": "B 是对「两条影响力路径」的准确改写。A 把路径当成发展阶段，原文强调二者并存；C 与「每个社会都面对同样问题」及 59 个非工业社会的样本矛盾；D 与「两条路径任何人都可以走」直接相反。"
+      },
+      {
+        "n": 9,
+        "q": "According to the writer, why is a dominant style inadequate for present-day problems?",
+        "opts": [
+          "Modern leaders have far less power than rulers had in the past.",
+          "Today's crises are limited to individual countries and can be handled locally.",
+          "Such problems cannot be solved by punishment, so cooperation has to be voluntary.",
+          "Dominance is not a natural human strategy and is therefore short-lived."
+        ],
+        "ans": 2,
+        "para": "G",
+        "ev": "offer nobody to punish … Compliance has to be given, not coerced",
+        "syn": "cooperation has to be voluntary ↔ compliance has to be given, not coerced",
+        "why": "C 对应「没有人可以惩罚，所以只能靠自愿服从」。A 原文未比较权力大小；B 与「跨越任何单一国家的边界」相反；D 与「古老的策略、与其他社会性哺乳动物共有」相反。"
+      }
+    ],
+    "summary": {
+      "intro": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "parts": [
+        "In the societies the author examined, women's influence was generally based on social position and [[10]] rather than on physical force. The dominance route, by contrast, depends on coercion and [[11]] and is very old in evolutionary terms. Because present-day threats cannot be contained by punishment, governments must rely on public trust: in one study of 177 countries, trust was more closely linked to lower infection rates than healthcare [[12]] was. History shows a similar pattern. Women gained authority through caregiving and public health, and in 1918 Woodrow Wilson cited women's wartime [[13]] when he asked the Senate to approve votes for women."
+      ],
+      "items": [
+        {
+          "n": 10,
+          "ans": "expertise",
+          "para": "F",
+          "ev": "is sustained by social position and expertise rather than force",
+          "syn": "was generally based on ↔ is sustained by; rather than on physical force ↔ rather than force",
+          "note": "空格前是 social position and，后面接 rather than force，只能填名词。原文对应词是 expertise；knowledge 意思接近但原文没写，填空只认原文用词。",
+          "ctx": "social position and ______"
+        },
+        {
+          "n": 11,
+          "ans": "intimidation",
+          "para": "F",
+          "ev": "Dominance works through coercion and intimidation",
+          "syn": "depends on coercion and ___ ↔ works through coercion and intimidation",
+          "note": "题干已给 coercion，只能补并列的另一个词 intimidation。拼写注意 -timid-，不要写成 intimidation 的形近词 intimidating（词性不符）。",
+          "ctx": "coercion and ______"
+        },
+        {
+          "n": 12,
+          "ans": "capacity",
+          "para": "G",
+          "ev": "more closely associated with lower infection rates than healthcare capacity or pandemic preparation were",
+          "syn": "healthcare ___ ↔ healthcare capacity",
+          "note": "原文是 healthcare capacity or pandemic preparation，题干只留 healthcare，所以填 capacity 一词。不要填 preparation，那是并列的另一项，题干末尾已经用 was 单数收尾对应 capacity。",
+          "ctx": "healthcare ______"
+        },
+        {
+          "n": 13,
+          "ans": "service",
+          "para": "H",
+          "ev": "President Wilson urged the Senate to pass the suffrage amendment, citing women's wartime service",
+          "syn": "cited … when he asked ↔ citing; wartime ___ ↔ wartime service",
+          "note": "原文 wartime service 是名词短语，空格在 wartime 之后，只填 service。不要填 suffrage——那是修正案的名字，不是威尔逊引用的理由。",
+          "ctx": "women's wartime ______"
+        }
+      ]
+    }
+  },
+  "vocab": [
+    {
+      "w": "regalia",
+      "ipa": "/rɪˈɡeɪliə/",
+      "pos": "n.",
+      "cn": "（王权、典礼的）整套服饰与标志",
+      "ex": "She ruled as a woman in a king's regalia, wearing the symbols of an office made for men.",
+      "ex_cn": "她以女性之身穿着法老的整套礼服统治，佩戴着为男人设计的职位象征。"
+    },
+    {
+      "w": "cartouche",
+      "ipa": "/kɑːˈtuːʃ/",
+      "pos": "n.",
+      "cn": "（古埃及刻有王名的）椭圆形名圈",
+      "ex": "Her name survived only in cartouches that later scholars learned to read.",
+      "ex_cn": "她的名字只保存在后人学会解读的象形文字名圈里。"
+    },
+    {
+      "w": "selective",
+      "ipa": "/sɪˈlektɪv/",
+      "pos": "adj.",
+      "cn": "有选择性的；只针对部分的",
+      "ex": "The damage was selective: only images showing her as king were attacked.",
+      "ex_cn": "破坏是有选择的：只针对她以国王身份出现的图像。"
+    },
+    {
+      "w": "aptitude",
+      "ipa": "/ˈæptɪtjuːd/",
+      "pos": "n.",
+      "cn": "天资；资质",
+      "ex": "Summers blamed what he called issues of intrinsic aptitude.",
+      "ex_cn": "萨默斯把原因归咎于他所谓的「内在天资问题」。"
+    },
+    {
+      "w": "scrutinise",
+      "ipa": "/ˈskruːtənaɪz/",
+      "pos": "v.",
+      "cn": "仔细审视；严密审查",
+      "ex": "The few women at the top of politics are scrutinised far more closely than their male rivals.",
+      "ex_cn": "少数登上政治顶端的女性，受到的审视远比男性对手严格。"
+    },
+    {
+      "w": "dominance",
+      "ipa": "/ˈdɒmɪnəns/",
+      "pos": "n.",
+      "cn": "支配；统治地位",
+      "ex": "Voters under threat tend to reward displays of dominance.",
+      "ex_cn": "感到受威胁的选民往往更认可支配性的表现。"
+    },
+    {
+      "w": "prestige",
+      "ipa": "/preˈstiːʒ/",
+      "pos": "n.",
+      "cn": "声望；威望",
+      "ex": "Prestige earns influence through respect for skill rather than through fear.",
+      "ex_cn": "声望靠的是人们对技能的尊重，而不是恐惧。"
+    },
+    {
+      "w": "coercion",
+      "ipa": "/kəʊˈɜːʃn/",
+      "pos": "n.",
+      "cn": "强制；胁迫",
+      "ex": "A crisis that crosses borders cannot be settled by coercion.",
+      "ex_cn": "跨越国界的危机无法靠强制解决。"
+    },
+    {
+      "w": "intimidation",
+      "ipa": "/ɪnˌtɪmɪˈdeɪʃn/",
+      "pos": "n.",
+      "cn": "恐吓；威吓",
+      "ex": "Dominance rests on coercion and intimidation, and it is very old.",
+      "ex_cn": "支配依靠强制与恐吓，而且非常古老。"
+    },
+    {
+      "w": "prosocial",
+      "ipa": "/ˌprəʊˈsəʊʃl/",
+      "pos": "adj.",
+      "cn": "亲社会的；利他的",
+      "ex": "Prestige rewards prosocial behaviour such as sharing and helping.",
+      "ex_cn": "声望会回报分享、帮助这类亲社会行为。"
+    },
+    {
+      "w": "compliance",
+      "ipa": "/kəmˈplaɪəns/",
+      "pos": "n.",
+      "cn": "遵从；服从",
+      "ex": "During an epidemic, compliance has to be given rather than forced.",
+      "ex_cn": "疫情期间，遵从必须出于自愿，而不能被强迫。"
+    },
+    {
+      "w": "spurious",
+      "ipa": "/ˈspjʊəriəs/",
+      "pos": "adj.",
+      "cn": "（统计上）虚假的；似是而非的",
+      "ex": "Critics ask whether the link between female leaders and better health is spurious.",
+      "ex_cn": "批评者质疑女性领导人与更好公共卫生之间的关联是否是虚假相关。"
+    },
+    {
+      "w": "tenement",
+      "ipa": "/ˈtenəmənt/",
+      "pos": "n.",
+      "cn": "（城市贫民区的）廉租公寓",
+      "ex": "Wald moved into a tenement district to nurse patients in their own homes.",
+      "ex_cn": "沃尔德搬进廉租公寓区，到病人家中护理。"
+    },
+    {
+      "w": "suffrage",
+      "ipa": "/ˈsʌfrɪdʒ/",
+      "pos": "n.",
+      "cn": "选举权；投票权",
+      "ex": "Wilson urged the Senate to pass the suffrage amendment in 1918.",
+      "ex_cn": "1918 年，威尔逊敦促参议院通过赋予女性选举权的修正案。"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Because kingship admitted no female form, she could be accepted only if she were represented as a man.",
+      "struct": "Because 引导的原因状语从句 + 主句 + only if 引导的条件状语从句（虚拟语气 were）",
+      "main": "主干是 she could be accepted。前半句解释「为什么」，后半句的 only if 是唯一条件；读的时候先跳过 Because 从句，抓住 she could be accepted，再回头补条件。",
+      "zh": "因为王权不容许女性形象，她只有被表现为男人才能被接受。"
+    },
+    {
+      "en": "Men's prestige tends to rest on conspicuous skills, such as securing scarce resources or defending territory, while women's is usually earned behind the scenes, through care, mediation and the work of holding communities together.",
+      "struct": "主句 + such as 举例 + while 引导的对比分句（women's 后省略 prestige）",
+      "main": "两个主干对照：Men's prestige rests on … while women's is earned …。such as 后面是动名词并列，不是句子；破折号/逗号后的 through 短语说明方式。",
+      "zh": "男性的声望往往建立在显眼的技能上，比如获取稀缺资源或保卫领地；女性的声望则通常在幕后赢得，靠照料、调解以及把社群维系在一起的工作。"
+    },
+    {
+      "en": "The authors estimated that global infections would have been 40 per cent lower if every country had matched Denmark's level of interpersonal trust.",
+      "struct": "主句 + that 宾语从句，从句内是虚拟条件句（would have been … if had matched）",
+      "main": "主干 The authors estimated that …。宾语从句本身是「与过去事实相反的假设」：would have been + had matched，别把 would have been 当成过去完成时。",
+      "zh": "作者估计，如果所有国家都达到丹麦那样的人际信任水平，全球感染会减少 40%。"
+    },
+    {
+      "en": "During the influenza pandemic of 1918 she coordinated a citywide response from the Henry Street Settlement, mapping cases, dividing the city into nursing districts, deploying nurses and volunteers, and pressing donors for money.",
+      "struct": "时间状语 + 主句 + 四个并列的现在分词短语作伴随/方式状语",
+      "main": "主干只有 she coordinated a response。四个 -ing 短语是同一主语的四个动作，读时按逗号切开，不必找连词；这种结构在雅思里常被改写成列举题。",
+      "zh": "1918 年流感大流行期间，她以亨利街社区中心为基地协调全市应对：标绘新增病例，把城市划分为护理片区，调配护士与志愿者，并向捐款人筹钱。"
+    }
+  ],
+  "synonyms": [
+    {
+      "src": "could be accepted only if she were represented as a man",
+      "q": "her sculptors showed her as a man because the office allowed no female form",
+      "cn": "因制度不容女性形象而被表现为男性"
+    },
+    {
+      "src": "the damage was selective, falling only on images … in which she appeared as king",
+      "q": "only images presenting her as pharaoh were destroyed",
+      "cn": "只破坏她以国王身份出现的图像"
+    },
+    {
+      "src": "fewer than one in ten … had a female chief executive",
+      "q": "fewer than 10 per cent were run by a woman",
+      "cn": "不到十分之一由女性执掌"
+    },
+    {
+      "src": "more than a hundred of those countries had never had a woman in either role",
+      "q": "over 100 countries have never been led by a woman",
+      "cn": "一百多个国家从未有女性担任元首或政府首脑"
+    },
+    {
+      "src": "ranging from politically leaderless bands to chiefdoms and early states",
+      "q": "societies without chiefs as well as those with them",
+      "cn": "范围从无首领群体到酋邦"
+    },
+    {
+      "src": "treat women's absence as a fact about women",
+      "q": "mistake a pattern for a quality of women themselves",
+      "cn": "把模式当成女性自身的属性"
+    },
+    {
+      "src": "leadership has been defined in ways that reward qualities coded as male",
+      "q": "the very idea of leadership favours male-coded traits",
+      "cn": "领导力的定义偏袒男性化特质"
+    },
+    {
+      "src": "two routes to influence",
+      "q": "two different ways of coming to influence others",
+      "cn": "获得影响力的两条路径"
+    },
+    {
+      "src": "Dominance works through coercion and intimidation",
+      "q": "the dominance route depends on coercion and intimidation",
+      "cn": "支配依靠强制与恐吓"
+    },
+    {
+      "src": "is sustained by social position and expertise rather than force",
+      "q": "was based on social position and expertise, not physical force",
+      "cn": "靠社会位置与专业能力而非武力"
+    },
+    {
+      "src": "offer nobody to punish … Compliance has to be given, not coerced",
+      "q": "cannot be solved by punishment, so cooperation must be voluntary",
+      "cn": "无可惩罚对象，只能靠自愿合作"
+    },
+    {
+      "src": "more closely associated with lower infection rates than healthcare capacity",
+      "q": "trust mattered more than healthcare capacity",
+      "cn": "信任比医疗能力更关键"
+    },
+    {
+      "src": "critics ask whether such correlations are spurious",
+      "q": "research has not established the link beyond doubt",
+      "cn": "相关性是否虚假仍受质疑"
+    },
+    {
+      "src": "citing women's wartime service",
+      "q": "on the grounds of women's wartime service",
+      "cn": "以女性战时服务为由"
+    }
+  ],
+  "checklist": [
+    "先用 20 分钟做完 13 题，不查词、不看译文；判断题写完把依据段落标在题号旁。",
+    "对答案只记对错，不给错题找理由；把错题分成「定位错」「替换没认出」「逻辑判反」三类。",
+    "逐题读解析，重点看「同义替换」一行：这一期的高频替换是 appeared as king ↔ presented her as pharaoh、be given ↔ voluntary、associated with ↔ linked to。",
+    "展开 A–H 译文对照重读，只精读你定位错的那一段，把该段的转折词（however / yet / while / though）圈出来。",
+    "过一遍 14 个词汇，每个词跟读例句一遍，再用 dominance / prestige / compliance 各造一句和文章主题相关的句子。",
+    "最后 5 分钟遮住同义替换表右栏，只看原文表达回忆题目说法；回忆不出的那三行抄进生词本。"
+  ]
+}
