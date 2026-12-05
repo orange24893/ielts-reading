@@ -30,13 +30,14 @@ SLUG = {"环境": "environment", "科技": "technology", "社会": "society", "�
 
 CSS = """
 :root{
-  --bg:#f6f7f9; --card:#ffffff; --ink:#17202b; --muted:#5d6b7c; --line:#e3e8ee;
+  color-scheme: only light;
+  --bg:#ffffff; --card:#ffffff; --ink:#17202b; --muted:#5d6b7c; --line:#e3e8ee;
   --accent:#2f6f8f; --accent-soft:#eaf3f8; --warn:#b4562f; --ok:#2e7d5b; --bad:#b3453b;
   --radius:14px; --maxw:820px;
 }
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);
+html{-webkit-text-size-adjust:100%;background:#ffffff}
+body{margin:0;background:#ffffff;color:#17202b;
  font:16px/1.72 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Songti SC","Noto Serif CJK SC",serif;}
 a{color:var(--accent);text-underline-offset:3px}
 .wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px 80px}
@@ -53,7 +54,7 @@ h1{font-size:31px;line-height:1.25;margin:.28em 0 .3em;letter-spacing:-.01em}
  font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;font-size:13.5px;line-height:1.6}
 .srcbox b{color:var(--ink)}
 .srcbox .note{color:var(--muted);margin-top:6px}
-nav.toc{position:sticky;top:0;z-index:20;background:rgba(246,247,249,.94);backdrop-filter:blur(6px);
+nav.toc{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);
  border-bottom:1px solid var(--line);margin:0 0 24px;
  font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;font-size:13px}
 nav.toc .inner{max-width:var(--maxw);margin:0 auto;padding:9px 20px;display:flex;gap:6px;overflow-x:auto}
@@ -63,7 +64,8 @@ section{margin:0 0 34px;scroll-margin-top:56px}
 h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;
  font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif}
 h3{font-size:17px;margin:24px 0 8px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;
+ box-shadow:0 1px 2px rgba(16,24,40,.04),0 1px 3px rgba(16,24,40,.05)}
 .qhead{font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif}
 .instruction{font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;font-size:14px;
  color:var(--muted);background:#eef2f6;border-radius:10px;padding:11px 14px;margin:0 0 16px}
@@ -537,6 +539,8 @@ def render(issue: dict, siblings: list[dict] | None = None) -> str:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#ffffff">
 <title>{esc(issue['title'])} · 雅思阅读 · {esc(issue['date'])}</title>
 <meta name="description" content="{esc(issue['topic'])}类雅思阅读练习：13 题 + 逐题解析 + 逐段翻译 + 词汇与长难句。">
 <style>{CSS}</style>
@@ -646,8 +650,10 @@ def build_index(issues: list[dict]) -> None:
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>雅思阅读 · 每 3 天一篇</title>
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#ffffff">
 <style>
-:root{{--bg:#f6f7f9;--card:#fff;--ink:#17202b;--muted:#5d6b7c;--line:#e3e8ee;--accent:#2f6f8f;--soft:#eaf3f8}}
+:root{{color-scheme:only light;--bg:#ffffff;--card:#fff;--ink:#17202b;--muted:#5d6b7c;--line:#e3e8ee;--accent:#2f6f8f;--soft:#eaf3f8}}
 *{{box-sizing:border-box}}
 body{{margin:0;background:var(--bg);color:var(--ink);
  font:16px/1.7 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif}}
@@ -658,7 +664,7 @@ h1{{font-family:Georgia,"Songti SC",serif;font-size:30px;margin:0 0 8px;letter-s
 .cycle span{{border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted);background:#fff}}
 .cycle span.now{{background:var(--soft);border-color:var(--accent);color:var(--accent);font-weight:600}}
 .item{{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);
- border-radius:14px;padding:18px 20px;margin:0 0 12px;transition:.15s}}
+ border-radius:14px;padding:18px 20px;margin:0 0 12px;transition:.15s;box-shadow:0 1px 2px rgba(16,24,40,.04)}}
 .item:hover{{border-color:var(--accent);transform:translateY(-1px)}}
 .item .d{{font-size:12.5px;color:var(--muted);letter-spacing:.08em}}
 .item .t{{font-family:Georgia,"Songti SC",serif;font-size:20px;margin:4px 0 10px}}
