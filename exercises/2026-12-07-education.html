@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#ffffff">
+<title>The Myth That Refuses to Die · 雅思阅读 · 2026-12-07</title>
+<meta name="description" content="教育类雅思阅读练习：13 题 + 逐题解析 + 逐段翻译 + 词汇与长难句。">
+<style>
+:root{
+  color-scheme: only light;
+  --bg:#ffffff; --card:#ffffff; --ink:#17202b; --muted:#5d6b7c; --line:#e3e8ee;
+  --accent:#2f6f8f; --accent-soft:#eaf3f8; --warn:#b4562f; --ok:#2e7d5b; --bad:#b3453b;
+  --radius:14px; --maxw:820px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:#ffffff}
+body{margin:0;background:#ffffff;color:#17202b;
+ font:16px/1.72 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Songti SC","Noto Serif CJK SC",serif;}
+a{color:var(--accent);text-underline-offset:3px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px 80px}
+header.top{padding:38px 0 10px}
+.kicker{font:600 12px/1.4 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:31px;line-height:1.25;margin:.28em 0 .3em;letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:16px;margin:0 0 16px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;font-size:13px}
+.tag{background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:3px 11px;font-weight:600;white-space:nowrap}
+.tag.plain{background:#eef1f5;color:var(--muted);font-weight:500}
+.tag.adapted{background:#fdf1e7;color:var(--warn);font-weight:600}
+.srcbox{border:1px solid var(--line);background:var(--card);border-radius:var(--radius);padding:14px 16px;margin:0 0 26px;
+ font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;font-size:13.5px;line-height:1.6}
+.srcbox b{color:var(--ink)}
+.srcbox .note{color:var(--muted);margin-top:6px}
+nav.toc{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);
+ border-bottom:1px solid var(--line);margin:0 0 24px;
+ font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;font-size:13px}
+nav.toc .inner{max-width:var(--maxw);margin:0 auto;padding:9px 20px;display:flex;gap:6px;overflow-x:auto}
+nav.toc a{white-space:nowrap;color:var(--muted);text-decoration:none;padding:4px 10px;border-radius:999px}
+nav.toc a:hover{background:#e9eef4;color:var(--ink)}
+section{margin:0 0 34px;scroll-margin-top:56px}
+h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;
+ font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif}
+h3{font-size:17px;margin:24px 0 8px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;
+ box-shadow:0 1px 2px rgba(16,24,40,.04),0 1px 3px rgba(16,24,40,.05)}
+.qhead{font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif}
+.instruction{font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;font-size:14px;
+ color:var(--muted);background:#eef2f6;border-radius:10px;padding:11px 14px;margin:0 0 16px}
+.q{border-top:1px solid var(--line);padding:15px 0 6px}
+.q:first-of-type{border-top:0;padding-top:6px}
+.qn{font:700 13px/1 -apple-system,"Segoe UI",Roboto,sans-serif;color:var(--accent);margin-right:8px}
+.qtext{display:inline;font-size:16px}
+.ctx{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace;font-size:14px;color:var(--muted)}
+.opts{margin:10px 0 4px;padding:0;list-style:none}
+.opts li{margin:5px 0;padding-left:26px;position:relative;font-size:15.5px}
+.opts li[data-k]{cursor:pointer;border-radius:8px;padding:6px 8px 6px 30px;border:1px solid transparent}
+.opts li[data-k]:hover{background:#f4f8fb;border-color:var(--line)}
+.opts li.sel{background:var(--accent-soft);border-color:var(--accent)}
+.opts li.sel .k{color:var(--accent)}
+.quizbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:12px 0 4px;margin:0 0 6px}
+.quizbar button{font:600 13.5px/1 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ padding:10px 15px;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--muted);cursor:pointer}
+.quizbar button:hover{border-color:var(--accent);color:var(--accent)}
+.quizbar button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.quizbar button.primary:hover{background:#275a75}
+.quizbar button:disabled{opacity:.55;cursor:default}
+.score{display:none;font:600 14px/1.6 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ background:#eef7f1;color:#20583f;border:1px solid #cfe6da;border-radius:10px;padding:10px 14px;margin:0 0 14px}
+.score.show{display:block}
+.badge{font:700 12.5px/1 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ display:block;width:fit-content;padding:4px 9px;border-radius:6px;margin:0 0 8px}
+.badge.ok{background:#e6f3ec;color:var(--ok)}
+.badge.bad{background:#fbeae8;color:var(--bad)}
+details.ans.locked>summary{color:#9aa7b6;cursor:not-allowed}
+details.ans.locked>summary::before{content:"🔒 "}
+input.blank.ok{border-bottom-color:var(--ok);background:#f1f9f4}
+input.blank.bad{border-bottom-color:var(--bad);background:#fdf4f3}
+body.graded-mode .tfng button{pointer-events:none}
+body.graded-mode .tfng button:not(.sel){opacity:.45}
+.opts li.locked{cursor:default;pointer-events:none}
+body.graded-mode .opts li[data-k]:not(.sel){opacity:.55}
+input.blank.locked{pointer-events:none;cursor:default}
+.opts .k{position:absolute;left:0;top:0;font:700 13px/1.9 -apple-system,"Segoe UI",sans-serif;color:var(--muted)}
+.tfng{display:flex;gap:8px;margin:10px 0 2px}
+.tfng button{font:600 13px/1 -apple-system,"Segoe UI",Roboto,sans-serif;padding:7px 13px;border-radius:8px;
+ border:1px solid var(--line);background:#fbfcfd;color:var(--muted);cursor:pointer}
+.tfng button:hover{border-color:var(--accent);color:var(--accent)}
+.tfng button.sel{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+details.ans{margin:10px 0 2px;border:1px dashed var(--line);border-radius:10px;background:#fbfcfd}
+details.ans>summary{list-style:none;cursor:pointer;padding:9px 13px;
+ font:600 13px/1.4 -apple-system,"Segoe UI",Roboto,sans-serif;color:var(--muted)}
+details.ans>summary::-webkit-details-marker{display:none}
+details.ans>summary::before{content:"▸ ";color:var(--accent)}
+details.ans[open]>summary::before{content:"▾ "}
+details.ans .body{padding:2px 15px 14px;font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ font-size:14px;line-height:1.72;color:#243040}
+details.ans .body p{margin:7px 0}
+.ansline{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin:8px 0 4px}
+.pill{font:700 12px/1 -apple-system,sans-serif;padding:5px 10px;border-radius:6px;background:#e7f0f6;color:var(--accent)}
+.pill.ok{background:#e6f3ec;color:var(--ok)}
+.pill.bad{background:#fbeae8;color:var(--bad)}
+.lbl{font-weight:700;color:var(--ink)}
+.passage p{margin:0 0 17px}
+.passage p[data-id]::before{content:attr(data-id);float:left;width:24px;margin-left:-32px;
+ font:700 14px/1.6 -apple-system,sans-serif;color:var(--accent)}
+.passage{padding-left:32px}
+details.zh{margin:-8px 0 18px}
+details.zh>summary{list-style:none;cursor:pointer;display:inline-block;
+ font:500 12.5px/1 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;color:var(--muted);
+ border:1px solid var(--line);border-radius:999px;padding:5px 11px;background:#fbfcfd}
+details.zh>summary::-webkit-details-marker{display:none}
+details.zh[open]>summary{color:var(--accent);border-color:var(--accent)}
+details.zh .body{margin:11px 0 0;padding:12px 15px;border-left:2px solid var(--accent-soft);background:#fbfcfd;
+ font-size:15px;line-height:1.8;color:#33404f;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.summarytext p{margin:0 0 14px}
+input.blank{width:130px;border:0;border-bottom:1.5px solid var(--accent);background:#fbfcfd;
+ font:600 14px/1.6 -apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);padding:2px 6px;margin:0 3px;border-radius:4px 4px 0 0}
+input.blank:focus{outline:none;background:var(--accent-soft);border-bottom-color:var(--ink)}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.v{border:1px solid var(--line);border-radius:12px;padding:13px 15px;background:#fff}
+.v .w{font:700 16px/1.3 Georgia,serif}
+.v .ipa{font:400 13px/1.4 -apple-system,"Segoe UI",sans-serif;color:var(--muted);margin-left:6px}
+.v .cn{font-size:13.5px;color:#33404f;margin:5px 0 8px;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.v .ex{font-size:13.5px;color:#3c4a5a;line-height:1.6}
+.v .excn{font-size:13px;color:var(--muted);line-height:1.6;margin-top:3px;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.sent{border-top:1px solid var(--line);padding:14px 0}
+.sent:first-of-type{border-top:0}
+.sent .en{font-size:15.5px}
+.sent .row{font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:13.5px;color:#3c4a5a;margin-top:7px}
+.sent .row b{color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:14px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+td.en{width:38%}
+ol.check{padding-left:22px;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:14.5px;line-height:1.85}
+footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:16px;
+ font-family:-apple-system,"Segoe UI",sans-serif}
+@media (max-width:600px){
+  h1{font-size:25px} .wrap{padding:0 16px 60px} .passage{padding-left:26px}
+  .passage p[data-id]::before{width:20px;margin-left:-26px;font-size:13px}
+  .card{padding:16px 15px}
+}
+/* ---------- 侧边目录 ---------- */
+.shell{display:block}
+.side{background:#fff;border-right:1px solid var(--line);padding:18px 14px 20px;
+ font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;overflow-y:auto}
+.side-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}
+.side .brand{font:700 16px/1.2 Georgia,"Songti SC",serif;color:var(--ink);text-decoration:none}
+.side-close{display:none;border:0;background:none;font-size:22px;line-height:1;color:var(--muted);cursor:pointer;padding:0 4px}
+.side-label{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:#93a0b0;margin:0 0 8px}
+.side-list{display:flex;flex-direction:column;gap:4px}
+.sitem{display:block;text-decoration:none;color:inherit;padding:9px 10px;border-radius:9px;border:1px solid transparent}
+.sitem:hover{background:#f2f6f9}
+.sitem.current{background:var(--accent-soft);border-color:#cfe2ec}
+.sitem .sd{display:block;font-size:11.5px;color:var(--muted);letter-spacing:.04em}
+.sitem .st{display:block;font-size:13.5px;line-height:1.4;margin-top:2px;color:#2a3645}
+.sitem.current .st{font-weight:700;color:var(--accent)}
+.side-foot{display:block;margin-top:16px;padding-top:12px;border-top:1px solid var(--line);
+ font-size:12.5px;color:var(--muted);text-decoration:none}
+.side-foot:hover{color:var(--accent)}
+.overlay{display:none}
+.sidetoggle{display:none;border:1px solid var(--line);background:#fff;color:var(--muted);
+ font:600 12.5px/1 -apple-system,"Segoe UI",sans-serif;border-radius:999px;padding:5px 11px;cursor:pointer;margin-right:4px}
+@media (min-width:1100px){
+  .shell{display:grid;grid-template-columns:252px minmax(0,1fr);align-items:start}
+  .side{position:sticky;top:0;height:100vh}
+  .wrap{margin:0 auto}
+}
+@media (max-width:1099px){
+  .sidetoggle{display:inline-block}
+  .side{position:fixed;left:0;top:0;bottom:0;width:80vw;max-width:310px;z-index:60;
+   transform:translateX(-102%);transition:transform .22s ease;box-shadow:0 0 30px rgba(18,28,40,.12)}
+  body.side-open .side{transform:none}
+  .overlay{display:block;position:fixed;inset:0;background:rgba(18,28,40,.34);z-index:55;
+   opacity:0;pointer-events:none;transition:opacity .2s}
+  body.side-open .overlay{opacity:1;pointer-events:auto}
+  .side-close{display:block}
+}
+@media print{
+  .side,.overlay,.sidetoggle{display:none!important}
+  nav.toc{display:none} body{background:#fff} details.ans,details.zh{display:block}
+  details.ans .body,details.zh .body{display:block!important}
+}
+</style>
+</head>
+<body data-date="2026-12-07">
+<div class="shell">
+  <aside class="side" id="side">
+    <div class="side-head">
+      <a class="brand" href="../index.html">雅思阅读</a>
+      <button class="side-close" id="sideclose" type="button" aria-label="收起目录">×</button>
+    </div>
+    <div class="side-label">目录 · 共 4 期</div>
+    <nav class="side-list">
+        <a class="sitem current" href="2026-12-07-education.html">
+          <span class="sd">2026-12-07 · 教育</span>
+          <span class="st">The Myth That Refuses to Die</span>
+        </a>
+        <a class="sitem" href="2026-12-04-society.html">
+          <span class="sd">2026-12-04 · 社会</span>
+          <span class="st">The Throne Built for Men</span>
+        </a>
+        <a class="sitem" href="2026-12-01-technology.html">
+          <span class="sd">2026-12-01 · 科技</span>
+          <span class="st">The Four Shapes That Break a Network</span>
+        </a>
+        <a class="sitem" href="2026-11-27-environment.html">
+          <span class="sd">2026-11-27 · 环境</span>
+          <span class="st">When Rooftop Solar Outpaces the Grid</span>
+        </a>
+    </nav>
+    <a class="side-foot" href="../index.html">← 回到目录页</a>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+<div class="wrap">
+<header class="top">
+  <div class="kicker">IELTS Reading · 第 4 期 · 2026-12-07</div>
+  <h1>The Myth That Refuses to Die</h1>
+  <p class="sub">Learning styles theory has failed every serious test for fifty years. Why is it still taught to teachers?</p>
+  <div class="meta">
+    <span class="tag">教育</span>
+    <span class="tag plain">IELTS Academic 6.5–7.5</span>
+    <span class="tag plain">938 词</span>
+    <span class="tag plain">13 题 · 建议 20 分钟</span>
+    <span class="tag plain">TRUE/FALSE/NOT GIVEN · 单选 · 摘要填空</span>
+  </div>
+  <div class="srcbox">
+    <b>来源：</b><a href="https://aeon.co/essays/the-evidence-is-clear-learning-styles-theory-doesnt-work" target="_blank" rel="noopener">Aeon — “The evidence is clear: learning styles theory doesn’t work”</a>
+    <span class="tag adapted">教学改写</span>
+    <div class="note">作者 Carl Hendrick，2023-01-26。教学改写：为阅读教学压缩、改写并分级至约 950 词，删除原文的哲学史铺陈与部分引语，保留 A–H 八段结构；所有研究结论、数字、人名、年份与作者观点均来自上述原文，未虚构任何来源或数据。</div>
+  </div>
+</header>
+
+<nav class="toc"><div class="inner">
+  <button class="sidetoggle" id="sidetoggle" type="button" aria-label="打开目录">☰ 目录</button>
+  <a href="#passage">原文</a><a href="#questions">题目</a><a href="#vocab">重点词汇</a>
+  <a href="#sentences">长难句</a><a href="#synonyms">同义替换表</a><a href="#plan">今日流程</a>
+</div></nav>
+
+<section id="passage">
+  <h2>一 · 英文原文（段落 A–H，译文可展开）</h2>
+  <div class="card passage"><p data-id="A">Picture two English classrooms. In the first, the teacher has planned a lesson on Macbeth around her students' individual learning styles. The class has been tested and sits in three groups: the visual learners work from a character diagram and a map of the play's locations on tablets, the auditory learners listen to a recorded production with sound effects, and the kinaesthetic learners act out the battles with props. Everyone is busy, the room hums, and a senior leader who looks in awards the lesson top marks. In the second room the desks face the front and there are no devices. The teacher simply explains a scene while the class reads it, asks probing questions, quizzes the class on last week's material, models an answer, and then has everyone write a paragraph in silence.</p><details class="zh"><summary>译文 · 段落 A</summary><div class="body">设想两间英语教室。第一间里，老师围绕学生各自的学习风格设计了一堂《麦克白》。全班先做过测试，然后分成三组：视觉型学习者用平板看人物关系图和剧中的地点地图，听觉型学习者听一段带音效的广播剧录音，动觉型学习者拿着道具把几场战斗演出来。人人都在忙，教室里一片嗡嗡声，一位推门进来的教研组长当场给这堂课打了最高分。第二间教室里，课桌一律朝前，没有任何电子设备。老师只是一边带全班读，一边讲解某一场戏，提出需要思考的问题，就上周的内容做一次小测验，示范一个答案，然后让所有人安静地写一段话。</div></details><p data-id="B">Most teachers and parents would prefer the first room. It looks modern, considerate and informed by evidence, whereas the second looks like a relic — 'chalk and talk', a hangover from the nineteenth century. The judgement is exactly backwards. Learning styles theory holds that people take in information mainly through a visual, auditory or kinaesthetic channel, and that teaching should therefore be matched to each student's channel, an assumption researchers call the meshing hypothesis. Its grip on the profession is extraordinary. A 2012 study found that more than nine in ten teachers believed students learn best when material arrives in their preferred style; a systematic review in 2020 reported that 95.4 per cent of trainee teachers agreed.</p><details class="zh"><summary>译文 · 段落 B</summary><div class="body">多数教师和家长会更喜欢第一间教室。它显得现代、体贴，而且似乎有证据支持；第二间则像个老古董——「粉笔加讲授」，十九世纪留下来的东西。这个判断恰好反了。学习风格理论认为，人主要通过视觉、听觉或动觉通道接收信息，因此教学应当与每个学生的通道相匹配，研究者把这一假设称为「匹配假说」。它在教育界的影响非同寻常。2012 年的一项研究发现，九成以上的教师相信，当材料以学生偏好的风格呈现时学习效果最好；2020 年的一项系统综述则报告，95.4% 的师范生持同样看法。</div></details><p data-id="C">The idea has deep roots. Hippocrates sorted people into four temperaments, and Rousseau argued in Émile (1762) that education should begin from the child's own interests rather than from books, a view carried forward by Pestalozzi and Montessori. In the twentieth century, personality psychology supplied the vocabulary of 'styles': Jung's types, Allport's 'cognitive style', Thorndike's attempt to treat the mind as a measurable mechanism. The phrase 'learning styles' entered the literature in the 1950s through Herbert Thelen; David Kolb's inventory divided learners into four types in the 1970s; Walter Barbe's VAK model, later popularised by Neil Fleming as VARK, supplied the version that reached classrooms; and Howard Gardner's theory of multiple intelligences lent the whole enterprise further scientific colour.</p><details class="zh"><summary>译文 · 段落 C</summary><div class="body">这一观念根子很深。希波克拉底把人分成四种气质，卢梭在《爱弥儿》（1762）中主张教育应从儿童自己的兴趣出发，而不是从书本出发，这一看法由裴斯泰洛齐和蒙台梭利继承下来。到二十世纪，人格心理学提供了「风格」这套词汇：荣格的类型说、奥尔波特的「认知风格」、桑代克把心智当作可测量机制的努力。「学习风格」这个说法在 1950 年代经由赫伯特·塞伦进入文献；1970 年代科尔布的量表把学习者分成四类；沃尔特·巴布的 VAK 模型后来被尼尔·弗莱明以 VARK 之名推广，成为真正进入课堂的版本；霍华德·加德纳的多元智能理论又给这整套东西添了一层科学色彩。</div></details><p data-id="D">By the end of the century the theory had become an industry. When Frank Coffield reviewed the literature in 2004, his team counted 71 different models of learning style, supported by a mass of articles, websites and conference papers, few of them peer-reviewed or based on well-designed studies. One American institute will certify you as a practitioner of its own instrument for $1,895 and recognises seven perceptual styles, including the olfactory learner, who is said to learn best through smell and taste. The persistence is easier to explain than the science. As Upton Sinclair observed in 1934, it is hard to make someone understand something when his salary depends on his not understanding it.</p><details class="zh"><summary>译文 · 段落 D</summary><div class="body">到二十世纪末，这套理论已经成了一门产业。2004 年弗兰克·科菲尔德梳理相关文献时，团队数出 71 种不同的学习风格模型，背后是一大批论文、网站和会议论文，其中很少有经过同行评审、或建立在设计良好的研究之上的。美国有一家机构只要交 1895 美元，就能把你认证为该机构自有量表的施测者，它还承认七种「感知风格」，包括据称「靠嗅觉和味觉学得最好」的嗅觉型学习者。它的延续比它的科学更容易解释。正如厄普顿·辛克莱 1934 年所说：要让一个人理解某件事是很难的，如果他的薪水正取决于他不理解它。</div></details><p data-id="E">The first serious problem is validity. At best these instruments measure a preference, not a style, and a preference does not predict understanding. In a 2016 experiment, students classed as visual learners studied material presented as pictures or as words, and students classed as verbal learners did the same. The visual group felt more confident with pictures and the verbal group felt more confident with words, yet neither group actually performed better in the format that supposedly suited it. The nature of the material matters far more than the learner's taste: a map teaches the geography of Africa better than a recording does, and hearing Spanish spoken teaches pronunciation better than any hands-on game.</p><details class="zh"><summary>译文 · 段落 E</summary><div class="body">第一个严重问题是效度。这些工具充其量测到的是一种偏好，而不是一种风格，而偏好并不能预测理解。2016 年的一项实验里，被归为视觉型的学习者分别以图片和文字形式学习材料，被归为言语型的学习者也做同样的处理。视觉组用图片时更有信心，言语组用文字时更有信心，可两组在「 supposedly 适合自己的」形式下，实际成绩都没有更好。材料的性质远比学习者的口味重要：讲非洲地理，一张地图胜过一段录音；学西班牙语发音，听人说出来胜过任何动手游戏。</div></details><p data-id="F">The second problem is that the categories cannot be measured consistently. Steven Stahl compared learning style questionnaires to fortune-telling: the statements are specific enough to sound meaningful and vague enough to be read in several ways. Most respondents pick the same option, and a tool that almost everyone answers identically cannot separate individuals. Reliability is poor too. Because the evidence comes from self-report, a student's stated style may vary from one month to the next; and if the label itself is unstable, teaching to it becomes meaningless.</p><details class="zh"><summary>译文 · 段落 F</summary><div class="body">第二个问题是这些类别无法被稳定地测量。史蒂文·斯塔尔把学习风格问卷比作算命：那些陈述具体到听起来有分量，又含糊到可以有多种解读。多数受访者会勾选同一个选项，而一个几乎所有人都答得一样的工具，根本无法区分个体。信度同样很差。由于证据来自自我报告，学生自述的风格可能这个月和下个月就不一样；而如果标签本身就不稳定，按它来教学也就失去了意义。</div></details><p data-id="G">The decisive question is whether matching teaching to style improves results, and the answer is no. In 2008 a panel convened by the Association for Psychological Science and chaired by Harold Pashler set out in advance what would count as acceptable proof: those classified as visual learners should do better with visual material, auditory learners with sound, and so on. The claims did not hold. Krätzig and Arbuthnott (2006) found no significant correlation between matching instruction to preference and scores on standardised tests, and a 2015 review by Joshua Cuevas concluded that the approach, though widely accepted, brings no benefit to learning. Paul Kirschner's comparison is apt: many people prefer sweet and salty food, but that is no reason to call it a good diet.</p><details class="zh"><summary>译文 · 段落 G</summary><div class="body">决定性的问题在于，让教学匹配风格究竟能不能提高成绩，答案是不能。2008 年，美国心理科学协会召集了一个由哈罗德·帕什勒主持的专家组，事先说明什么样的结果才算可接受的证据：被归为视觉型的人应当在视觉材料上表现更好，听觉型的人在声音材料上表现更好，以此类推。结果这些主张并不成立。克雷齐希与阿巴斯诺特（2006）发现，让教学匹配偏好与标准化测验成绩之间没有显著相关；约书亚·奎瓦斯 2015 年的综述则得出结论：这种方法虽被广泛接受，却对学习毫无益处。柯尔施纳的比喻很贴切：很多人偏爱甜咸食物，但这不构成称其为良好饮食的理由。</div></details><p data-id="H">What should replace it? Cognitive science offers a better foundation. Working memory is limited, while long-term memory is effectively unlimited and is the basis of expertise. Robert and Elizabeth Bjork distinguish performance from learning: students can look engaged while learning little, and can look passive while learning a great deal, which is why visible engagement is such a poor guide. Their 'desirable difficulties' — retrieving knowledge from memory, interleaving topics, spacing practice out over weeks, treating tests as a way of learning rather than only of measuring — feel harder and work better. Willingham and Daniel add that every student needs facts, durable memory and feedback. The conclusion is a paradox worth keeping: treat each student as an individual, but build the teaching on what all learners share.</p><details class="zh"><summary>译文 · 段落 H</summary><div class="body">那应该用什么替代它？认知科学提供了更好的基础。工作记忆容量有限，而长时记忆实际上没有上限，并且是专长的根基。罗伯特·比约克与伊丽莎白·比约克区分了「表现」与「学习」：学生可以看起来很投入却学得很少，也可以看起来被动却学到很多——正因如此，看得见的投入是非常糟糕的判断依据。他们所说的「合意困难」——从记忆中提取知识、交错安排不同主题、把练习分散到数周、把测验当作学习手段而不只是测量手段——做起来更难，效果却更好。威林厄姆与丹尼尔补充说，每个学生都需要事实性知识、牢固的记忆和反馈。结论是一个值得记住的悖论：把每个学生当作个体来对待，但把教学建立在所有学习者共通的东西上。</div></details></div>
+</section>
+
+<section id="questions">
+  <h2>二 · 题目 13 道</h2>
+  <div class="card">
+    <div class="instruction">选完 13 题后点「交卷批改」：当场判分，错题的解析会自动展开。答案记在本机，刷新不会丢。</div>
+    
+    <div class="quizbar">
+      <button type="button" class="primary" data-action="grade">交卷批改</button>
+      <button type="button" class="ghost" data-action="reset">重做</button>
+      <button type="button" class="ghost" data-action="unlock">直接看全部解析</button>
+      <button type="button" class="ghost" data-action="copy">复制答案记录</button>
+    </div>
+    <div class="score"></div>
+
+    <h3>Q1–Q6 判断题</h3>
+    <div class="instruction">Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.</div>
+    
+    <div class="q" id="q1" data-q="1" data-kind="tfng" data-ans="FALSE">
+      <div class="qtext"><span class="qn">Q1</span>The writer believes that teachers should copy the approach taken in the first classroom.</div>
+      <div class="tfng" data-q="1">
+        <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
+      </div>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">FALSE</span><span class="lbl">定位</span> 段落 B</div>
+        <p><span class="lbl">原文依据：</span>“Most teachers and parents would prefer the first room … The judgement is exactly backwards.”</p>
+        <p><span class="lbl">同义替换：</span>should copy the approach ↔ the judgement is exactly backwards</p>
+        <p><span class="lbl">干扰项分析：</span>作者把第一间教室当作反面例子：它看起来更现代、更体贴，但判断「恰好反了」。选 TRUE 是把举例当成了推荐。本题不是 NOT GIVEN——原文对第一间教室有明确评价，只是评价为负面。</p>
+      </div></details>
+    </div>
+    <div class="q" id="q2" data-q="2" data-kind="tfng" data-ans="TRUE">
+      <div class="qtext"><span class="qn">Q2</span>The expression 'learning styles' was already used by scholars before the 1970s.</div>
+      <div class="tfng" data-q="2">
+        <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
+      </div>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">TRUE</span><span class="lbl">定位</span> 段落 C</div>
+        <p><span class="lbl">原文依据：</span>“The phrase 'learning styles' entered the literature in the 1950s through Herbert Thelen”</p>
+        <p><span class="lbl">同义替换：</span>used by scholars before the 1970s ↔ entered the literature in the 1950s</p>
+        <p><span class="lbl">干扰项分析：</span>1950 年代早于 1970 年代，命题成立。误选 NOT GIVEN 多半是把「1970 年代科尔布的量表」当成了这个词的起点，其实量表和术语是两条时间线。</p>
+      </div></details>
+    </div>
+    <div class="q" id="q3" data-q="3" data-kind="tfng" data-ans="FALSE">
+      <div class="qtext"><span class="qn">Q3</span>Most of the 71 models counted in 2004 had been tested in carefully controlled studies.</div>
+      <div class="tfng" data-q="3">
+        <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
+      </div>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">FALSE</span><span class="lbl">定位</span> 段落 D</div>
+        <p><span class="lbl">原文依据：</span>“few of them peer-reviewed or based on well-designed studies”</p>
+        <p><span class="lbl">同义替换：</span>most … had been tested in carefully controlled studies ↔ few … based on well-designed studies</p>
+        <p><span class="lbl">干扰项分析：</span>few 与 most 直接对立，且「同行评审」这一条也未满足。绝对数量（71 种）容易让人误以为研究充分，其实数量多恰恰说明缺乏统一标准。</p>
+      </div></details>
+    </div>
+    <div class="q" id="q4" data-q="4" data-kind="tfng" data-ans="FALSE">
+      <div class="qtext"><span class="qn">Q4</span>A student who fills in a learning style questionnaire twice usually receives the same classification.</div>
+      <div class="tfng" data-q="4">
+        <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
+      </div>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">FALSE</span><span class="lbl">定位</span> 段落 F</div>
+        <p><span class="lbl">原文依据：</span>“a student's stated style may vary from one month to the next”</p>
+        <p><span class="lbl">同义替换：</span>receives the same classification ↔ may vary from one month to the next</p>
+        <p><span class="lbl">干扰项分析：</span>原文说自述风格会随时间变化，即前后不一致。选 TRUE 是把「偏好可能稳定」与「问卷能稳定测出」混为一谈——原文恰恰指出问卷测不出。</p>
+      </div></details>
+    </div>
+    <div class="q" id="q5" data-q="5" data-kind="tfng" data-ans="TRUE">
+      <div class="qtext"><span class="qn">Q5</span>The 2008 panel stated what evidence it would accept before judging the theory.</div>
+      <div class="tfng" data-q="5">
+        <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
+      </div>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">TRUE</span><span class="lbl">定位</span> 段落 G</div>
+        <p><span class="lbl">原文依据：</span>“set out in advance what would count as acceptable proof: … The claims did not hold.”</p>
+        <p><span class="lbl">同义替换：</span>stated … before judging ↔ set out in advance</p>
+        <p><span class="lbl">干扰项分析：</span>in advance 与 before judging 同义，后半句说明结论是「不成立」。这是雅思里典型的「程序句」，两个动作有先后顺序，不能颠倒成「先否定再找标准」。</p>
+      </div></details>
+    </div>
+    <div class="q" id="q6" data-q="6" data-kind="tfng" data-ans="NOT GIVEN">
+      <div class="qtext"><span class="qn">Q6</span>The senior leader gave the second teacher a lower rating than the first.</div>
+      <div class="tfng" data-q="6">
+        <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
+      </div>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">NOT GIVEN</span><span class="lbl">定位</span> 段落 A</div>
+        <p><span class="lbl">原文依据：</span>“第一间教室：a senior leader who looks in awards the lesson top marks；第二间教室只描述教学过程，未提听课与评分”</p>
+        <p><span class="lbl">同义替换：</span>lower rating ↔ 原文对第二节课的评分完全没有提及</p>
+        <p><span class="lbl">干扰项分析：</span>原文只给出了第一节课的评分，第二节是否有评分、评了多少，都没写，因此无法判断真伪。误选 FALSE 是把「作者认为第二节更好」当成了「督导也这么评」——作者的评价与督导的评分是两件事。</p>
+      </div></details>
+    </div>
+    <h3>Q7–Q9 单项选择</h3>
+    <div class="instruction">Choose the best answer, A, B, C or D.</div>
+    
+    <div class="q" id="q7" data-q="7" data-kind="mcq" data-ans="C">
+      <div class="qtext"><span class="qn">Q7</span>According to paragraph D, why has learning styles theory proved so durable?</div>
+      <ul class="opts"><li data-k="A"><span class="k">A</span>Its predictions have been confirmed by large-scale classroom trials.</li><li data-k="B"><span class="k">B</span>The field is too young for reliable evidence to have accumulated.</li><li data-k="C"><span class="k">C</span>Many people earn their living from it, so there is little incentive to question it.</li><li data-k="D"><span class="k">D</span>Teachers are legally required to assess every student's style.</li></ul>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">C</span><span class="lbl">定位</span> 段落 D</div>
+        <p><span class="lbl">原文依据：</span>“the theory had become an industry … it is hard to make someone understand something when his salary depends on his not understanding it”</p>
+        <p><span class="lbl">同义替换：</span>little incentive to question it ↔ his salary depends on his not understanding it</p>
+        <p><span class="lbl">干扰项分析：</span>C 是辛克莱那句引语的直译式改写，并对应「成了一门产业」。A 与原文相反（无大规模试验支持）；B 与「五十年、71 种模型」矛盾；D 原文从未提到法律要求，属自造细节。</p>
+      </div></details>
+    </div>
+    <div class="q" id="q8" data-q="8" data-kind="mcq" data-ans="B">
+      <div class="qtext"><span class="qn">Q8</span>What did the 2016 experiment described in paragraph E show?</div>
+      <ul class="opts"><li data-k="A"><span class="k">A</span>Learners perform best when material matches the style they were assigned.</li><li data-k="B"><span class="k">B</span>Learners' confidence rose in their preferred format while their results did not.</li><li data-k="C"><span class="k">C</span>Visual learners understood pictures better than verbal learners did.</li><li data-k="D"><span class="k">D</span>Questionnaires could not classify students as visual or verbal at all.</li></ul>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">B</span><span class="lbl">定位</span> 段落 E</div>
+        <p><span class="lbl">原文依据：</span>“felt more confident with pictures … yet neither group actually performed better in the format that supposedly suited it”</p>
+        <p><span class="lbl">同义替换：</span>confidence rose while results did not ↔ felt more confident … yet … performed better</p>
+        <p><span class="lbl">干扰项分析：</span>B 抓住了「信心升、成绩不升」这一反差。A 与结论相反；C 原文说两组成绩没有差别；D 说过头了——原文只说分类不可靠，没说完全无法分类。</p>
+      </div></details>
+    </div>
+    <div class="q" id="q9" data-q="9" data-kind="mcq" data-ans="C">
+      <div class="qtext"><span class="qn">Q9</span>Which statement best summarises the writer's recommendation in the final paragraph?</div>
+      <ul class="opts"><li data-k="A"><span class="k">A</span>Lessons should be designed around each student's preferred sense.</li><li data-k="B"><span class="k">B</span>Students should be allowed to choose how they study each topic.</li><li data-k="C"><span class="k">C</span>Teachers should treat students as individuals while teaching in ways that suit all learners.</li><li data-k="D"><span class="k">D</span>Tests should be abandoned because they measure performance rather than learning.</li></ul>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">C</span><span class="lbl">定位</span> 段落 H</div>
+        <p><span class="lbl">原文依据：</span>“treat each student as an individual, but build the teaching on what all learners share”</p>
+        <p><span class="lbl">同义替换：</span>in ways that suit all learners ↔ build the teaching on what all learners share</p>
+        <p><span class="lbl">干扰项分析：</span>C 保留了原文的两半：个体对待 + 共通规律，这正是作者所说的「悖论」。A 是他反对的做法；B 把「尊重个体」误读成「让学生自选方法」；D 与原文相反，原文主张把测验当作学习手段，而非取消。</p>
+      </div></details>
+    </div>
+    
+    <h3>Q10–Q13 摘要填空</h3>
+    <div class="instruction">Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.</div>
+    <div class="summarytext"><p>Research has repeatedly failed to support the theory. In 2008 a panel chaired by Harold Pashler first set out in advance what would count as acceptable <input class="blank" id="b10" data-q="10" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q10" data-ans="proof">, and the claims then failed to survive that test. Two years earlier, Krätzig and Arbuthnott had found no significant <input class="blank" id="b11" data-q="11" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q11" data-ans="correlation"> between matching instruction to a learner's preference and scores on standardised tests. Questionnaires are unreliable as well: because the answers are self-reported, a student's stated style may <input class="blank" id="b12" data-q="12" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q12" data-ans="vary"> from one month to the next. What matters more than any preference, the writer argues, is the <input class="blank" id="b13" data-q="13" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q13" data-ans="nature"> of the material being studied.</p></div>
+    
+      <div class="q" id="q10" data-q="10" data-kind="blank" data-ans="proof">
+        <div class="qtext"><span class="qn">Q10</span><span class="ctx">acceptable ______</span></div>
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">proof</span><span class="lbl">定位</span> 段落 G</div>
+          <p><span class="lbl">原文依据：</span>“set out in advance what would count as acceptable proof”</p>
+          <p><span class="lbl">同义替换：</span>acceptable ___ ↔ acceptable proof</p>
+          <p><span class="lbl">失分提醒：</span>填 evidence 意思上说得通，但原文这个位置用的名词是 proof（evidence 出现在别处），ONE WORD ONLY 且要求「从原文选词」，因此以 proof 为准。</p>
+        </div></details>
+      </div>
+      <div class="q" id="q11" data-q="11" data-kind="blank" data-ans="correlation">
+        <div class="qtext"><span class="qn">Q11</span><span class="ctx">no significant ______</span></div>
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">correlation</span><span class="lbl">定位</span> 段落 G</div>
+          <p><span class="lbl">原文依据：</span>“found no significant correlation between matching instruction to preference and scores on standardised tests”</p>
+          <p><span class="lbl">同义替换：</span>no significant ___ between A and B ↔ no significant correlation between A and B</p>
+          <p><span class="lbl">失分提醒：</span>不要填 relationship 或 connection：原文的固定搭配是 significant correlation，统计语境下只有这个词与 no significant 搭配。拼写注意 -rre-。</p>
+        </div></details>
+      </div>
+      <div class="q" id="q12" data-q="12" data-kind="blank" data-ans="vary">
+        <div class="qtext"><span class="qn">Q12</span><span class="ctx">may ______ from one month to the next</span></div>
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">vary</span><span class="lbl">定位</span> 段落 F</div>
+          <p><span class="lbl">原文依据：</span>“a student's stated style may vary from one month to the next”</p>
+          <p><span class="lbl">同义替换：</span>may ___ from one month to the next ↔ may vary from one month to the next</p>
+          <p><span class="lbl">失分提醒：</span>不能填 change：change 要与 from…to… 搭配需加 into，原文用的是 vary from A to B。词性上 may 后须接动词原形。</p>
+        </div></details>
+      </div>
+      <div class="q" id="q13" data-q="13" data-kind="blank" data-ans="nature">
+        <div class="qtext"><span class="qn">Q13</span><span class="ctx">the ______ of the material</span></div>
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">nature</span><span class="lbl">定位</span> 段落 E</div>
+          <p><span class="lbl">原文依据：</span>“The nature of the material matters far more than the learner's taste”</p>
+          <p><span class="lbl">同义替换：</span>the ___ of the material ↔ the nature of the material</p>
+          <p><span class="lbl">失分提醒：</span>不要填 content 或 type：原文的对比结构是 the nature of the material vs the learner's taste，空格后已有 of the material，只有 nature 同时满足搭配与原文用词。</p>
+        </div></details>
+      </div>
+    
+    <div class="quizbar">
+      <button type="button" class="primary" data-action="grade">交卷批改</button>
+      <button type="button" class="ghost" data-action="reset">重做</button>
+      <button type="button" class="ghost" data-action="unlock">直接看全部解析</button>
+      <button type="button" class="ghost" data-action="copy">复制答案记录</button>
+    </div>
+    <div class="score"></div>
+
+  </div>
+</section>
+
+<section id="vocab">
+  <h2>三 · 重点词汇 14 个</h2>
+  <div class="vgrid">
+      <div class="v">
+        <div><span class="w">meshing hypothesis</span><span class="ipa">/ˈmeʃɪŋ haɪˈpɒθəsɪs/</span></div>
+        <div class="cn">n. 匹配假说（认为教学方式应与学习者偏好的通道相吻合）</div>
+        <div class="ex">The meshing hypothesis assumes that a lesson works best when it is delivered in a student's preferred mode.</div>
+        <div class="excn">匹配假说认为，当课程以学生偏好的方式呈现时效果最好。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">relic</span><span class="ipa">/ˈrelɪk/</span></div>
+        <div class="cn">n. 遗物；过时的东西</div>
+        <div class="ex">To many young teachers, a lecture without slides looks like a relic of another era.</div>
+        <div class="excn">在许多年轻教师眼里，没有幻灯片的讲授像是另一个时代的遗物。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">temperament</span><span class="ipa">/ˈtemprəmənt/</span></div>
+        <div class="cn">n. 气质；性情</div>
+        <div class="ex">Hippocrates believed that each person's temperament was determined by bodily fluids.</div>
+        <div class="excn">希波克拉底认为，每个人的气质由体内的液体决定。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">peer-reviewed</span><span class="ipa">/ˌpɪə rɪˈvjuːd/</span></div>
+        <div class="cn">adj. 经同行评审的</div>
+        <div class="ex">Only a small share of the papers cited by the industry had been peer-reviewed.</div>
+        <div class="excn">该行业引用的论文中，只有一小部分经过同行评审。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">perceptual</span><span class="ipa">/pəˈseptʃuəl/</span></div>
+        <div class="cn">adj. 感知的；知觉的</div>
+        <div class="ex">The institute claims to identify seven perceptual styles, including one based on smell.</div>
+        <div class="excn">该机构声称能识别七种感知风格，其中一种以嗅觉为基础。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">validity</span><span class="ipa">/vəˈlɪdəti/</span></div>
+        <div class="cn">n. 效度；有效性（是否真的测到了它声称要测的东西）</div>
+        <div class="ex">The first objection concerns validity: the tests may measure taste rather than ability.</div>
+        <div class="excn">第一条反对意见关乎效度：这些测试测到的可能是口味而不是能力。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">reliability</span><span class="ipa">/rɪˌlaɪəˈbɪləti/</span></div>
+        <div class="cn">n. 信度；可靠性（多次测量结果是否一致）</div>
+        <div class="ex">Low reliability means the same student can be given a different label a month later.</div>
+        <div class="excn">信度低意味着同一个学生一个月后可能被贴上另一个标签。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">self-report</span><span class="ipa">/ˌself rɪˈpɔːt/</span></div>
+        <div class="cn">n./adj. 自我报告（由受测者自己陈述）</div>
+        <div class="ex">Self-report data are convenient but often unstable over time.</div>
+        <div class="excn">自我报告的数据收集方便，但往往随时间而不稳定。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">apt</span><span class="ipa">/æpt/</span></div>
+        <div class="cn">adj. 恰当的；贴切的</div>
+        <div class="ex">His comparison with junk food is apt: popularity is not the same as benefit.</div>
+        <div class="excn">他拿垃圾食品作比很贴切：受欢迎并不等于有益。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">interleave</span><span class="ipa">/ˌɪntəˈliːv/</span></div>
+        <div class="cn">v. 交错安排；穿插</div>
+        <div class="ex">Better to interleave two topics than to drill one for three hours.</div>
+        <div class="excn">把两个主题交错着练，比把一个主题连钻三小时更好。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">spacing</span><span class="ipa">/ˈspeɪsɪŋ/</span></div>
+        <div class="cn">n. 间隔（把练习分散到一段时间里）</div>
+        <div class="ex">Spacing the same number of practice sessions over weeks beats cramming them into one evening.</div>
+        <div class="excn">把同样次数的练习分散到几周里，胜过挤在一个晚上。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">durable</span><span class="ipa">/ˈdjʊərəbl/</span></div>
+        <div class="cn">adj. 持久的；牢固的</div>
+        <div class="ex">Re-reading feels smooth but rarely produces durable memory.</div>
+        <div class="excn">重读让人感觉顺畅，却很少形成牢固的记忆。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">expertise</span><span class="ipa">/ˌekspɜːˈtiːz/</span></div>
+        <div class="cn">n. 专长；专业知识与技能</div>
+        <div class="ex">Long-term memory, not working memory, is where expertise is stored.</div>
+        <div class="excn">专长储存在长时记忆里，而不是工作记忆里。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">paradox</span><span class="ipa">/ˈpærədɒks/</span></div>
+        <div class="cn">n. 悖论；看似矛盾却可能成立的说法</div>
+        <div class="ex">The paradox is that difficult practice often produces the easiest long-term recall.</div>
+        <div class="excn">这个悖论在于：困难的练习往往带来最轻松的长期回忆。</div>
+      </div></div>
+</section>
+
+<section id="sentences">
+  <h2>四 · 长难句解析</h2>
+  <div class="card">
+      <div class="sent">
+        <div class="en">It looks modern, considerate and informed by evidence, whereas the second looks like a relic — 'chalk and talk', a hangover from the nineteenth century.</div>
+        <div class="row"><b>结构：</b>并列句：分句一 It looks + 三个并列表语（modern / considerate / informed by evidence）＋ whereas 引导对比分句＋破折号插入语作同位解释</div>
+        <div class="row"><b>怎么抓主干：</b>主干是 It looks modern …, whereas the second looks like a relic。informed by evidence 是过去分词短语作表语，不是谓语；破折号后的 chalk and talk 与 a hangover 都是对 relic 的补充说明，可先跳过。</div>
+        <div class="row"><b>参考译文：</b>它显得现代、体贴，而且似乎有证据支持；第二间则像个老古董——「粉笔加讲授」，十九世纪留下来的东西。</div>
+      </div>
+      <div class="sent">
+        <div class="en">A 2012 study found that more than nine in ten teachers believed students learn best when material arrives in their preferred style; a systematic review in 2020 reported that 95.4 per cent of trainee teachers agreed.</div>
+        <div class="row"><b>结构：</b>分号连接的两个并列主句，各带一个 that 宾语从句；第一个宾语从句内再套 when 引导的时间状语从句</div>
+        <div class="row"><b>怎么抓主干：</b>两个主干：A 2012 study found …；a systematic review … reported …。抓主干时把 that 从句整块当地址读，先记住「2012 九成以上、2020 95.4%」两组数字即可。</div>
+        <div class="row"><b>参考译文：</b>2012 年的一项研究发现，九成以上的教师相信，当材料以学生偏好的风格呈现时学习效果最好；2020 年的一项系统综述则报告，95.4% 的师范生持同样看法。</div>
+      </div>
+      <div class="sent">
+        <div class="en">Because the evidence comes from self-report, a student's stated style may vary from one month to the next; and if the label itself is unstable, teaching to it becomes meaningless.</div>
+        <div class="row"><b>结构：</b>原因状语从句 Because … ＋ 主句；分号后再接 if 条件从句＋主句，构成递进</div>
+        <div class="row"><b>怎么抓主干：</b>两个主干：style may vary；teaching becomes meaningless。关键是把 stated 看作形容词（「自述的」）而不是谓语动词，主语中心词是 style。</div>
+        <div class="row"><b>参考译文：</b>由于证据来自自我报告，学生自述的风格可能这个月和下个月就不一样；而如果标签本身就不稳定，按它来教学也就失去了意义。</div>
+      </div>
+      <div class="sent">
+        <div class="en">Their 'desirable difficulties' — retrieving knowledge from memory, interleaving topics, spacing practice out over weeks, treating tests as a way of learning rather than only of measuring — feel harder and work better.</div>
+        <div class="row"><b>结构：</b>主语 + 破折号插入的四个并列动名词短语（同位解释）+ 谓语 feel harder and work better</div>
+        <div class="row"><b>怎么抓主干：</b>主干极短：Their 'desirable difficulties' feel harder and work better。两个破折号之间的四个 -ing 短语是并列同位语，读的时候先整块括起来，不要误把 feel 当成某个动名词的谓语。</div>
+        <div class="row"><b>参考译文：</b>他们所说的「合意困难」——从记忆中提取知识、交错安排不同主题、把练习分散到数周、把测验当作学习手段而不只是测量手段——做起来更难，效果却更好。</div>
+      </div>
+      <div class="sent">
+        <div class="en">When Frank Coffield reviewed the literature in 2004, his team counted 71 different models of learning style, supported by a mass of articles, websites and conference papers, few of them peer-reviewed or based on well-designed studies.</div>
+        <div class="row"><b>结构：</b>时间状语从句 When … ＋ 主句＋过去分词短语 supported by … 作后置定语＋独立主格 few of them peer-reviewed …</div>
+        <div class="row"><b>怎么抓主干：</b>主干 his team counted 71 models。后面 supported by 修饰 models；few of them … 是独立主格（them 指那些文章与会议论文），对前文作补充评价，是本题 FALSE 的依据所在。</div>
+        <div class="row"><b>参考译文：</b>2004 年弗兰克·科菲尔德梳理相关文献时，团队数出 71 种不同的学习风格模型，背后是一大批论文、网站和会议论文，其中很少有经过同行评审、或建立在设计良好的研究之上的。</div>
+      </div></div>
+</section>
+
+<section id="synonyms">
+  <h2>五 · 同义替换表</h2>
+  <div class="card" style="overflow-x:auto">
+    <table><thead><tr><th>原文表达</th><th>题目常见替换</th><th>中文释义</th></tr></thead>
+    <tbody><tr><td>Most teachers and parents would prefer the first room</td><td>the first approach strikes most people as better</td><td>多数人觉得第一种做法更好</td></tr><tr><td>more than nine in ten teachers believed</td><td>over 90 per cent of teachers accepted</td><td>九成以上教师认可</td></tr><tr><td>the judgement is exactly backwards</td><td>the writer takes the opposite view</td><td>判断恰好相反</td></tr><tr><td>entered the literature in the 1950s</td><td>was already used by scholars before the 1970s</td><td>1950 年代已进入学术文献</td></tr><tr><td>few of them peer-reviewed or based on well-designed studies</td><td>most had not been properly tested</td><td>多数未经同行评审、研究设计不佳</td></tr><tr><td>became an industry … his salary depends on his not understanding it</td><td>people earn a living from it, so few question it</td><td>靠它吃饭，故少有人质疑</td></tr><tr><td>measure a preference, not a style</td><td>record a taste rather than an ability</td><td>测的是偏好而非风格</td></tr><tr><td>felt more confident … yet neither group performed better</td><td>confidence rose while results did not</td><td>信心上升而成绩未变</td></tr><tr><td>the nature of the material matters far more than the learner's taste</td><td>what is being studied counts for more than personal preference</td><td>材料本身比个人偏好更重要</td></tr><tr><td>may vary from one month to the next</td><td>does not stay the same over time</td><td>随时间并不稳定</td></tr><tr><td>set out in advance what would count as acceptable proof</td><td>stated in advance what evidence it would accept</td><td>事先界定可接受的证据</td></tr><tr><td>found no significant correlation</td><td>could not link the two</td><td>未发现显著相关</td></tr><tr><td>brings no benefit to learning</td><td>has no measurable effect on how much is learned</td><td>对学习没有可测的益处</td></tr><tr><td>visible engagement is such a poor guide</td><td>looking busy says little about learning</td><td>看起来投入并不能说明学得好</td></tr><tr><td>spacing practice out over weeks</td><td>spreading the same practice across several weeks</td><td>把练习分散到数周</td></tr><tr><td>build the teaching on what all learners share</td><td>base instruction on features common to every student</td><td>以所有学习者共有的特征为教学基础</td></tr></tbody></table>
+  </div>
+</section>
+
+<section id="plan">
+  <h2>六 · 今日学习流程</h2>
+  <div class="card"><ol class="check"><li>先用 20 分钟做完 13 题，不查词、不看译文；时间到就停笔，把没把握的题号圈出来。</li><li>对答案只看对错，先别展开解析；把错题标成 T/F/N 三类，判断错在「信息没找到」还是「逻辑读反了」。</li><li>逐题读解析的重点是同义替换那一行：这一期的替换集中在「偏好 vs 风格」「数量多 vs 质量好」，认不出替换就会连续错三题。</li><li>打开译文对照重读 A、D、G 三段——这三段分别是「场景」「产业」「证据」，是全场信息密度最高的部分。</li><li>把 14 个词汇的例句各读一遍，挑 5 个（validity、reliability、durable、expertise、interleave）自己造一句关于学习的句子。</li><li>最后 5 分钟遮住同义替换表右栏，只看原文表达，试着说出题目是怎么换的；说不出来的那几行抄进错题本。</li></ol></div>
+</section>
+
+<footer>教学材料，仅供个人练习使用。原文版权归 Aeon 所有；本页为依据原文所做的教学改写，事实与观点均来自原文。</footer>
+</div>
+</div>
+<script>
+(function(){
+  var date = document.body.getAttribute('data-date') || 'x';
+  var KEY = 'ielts-answers-' + date;
+  var GKEY = KEY + '-graded';
+  var SNAPKEY = KEY + '-snap';
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e){ state = {}; }
+  var qBlocks = Array.prototype.slice.call(document.querySelectorAll('.q[data-q]'));
+
+  function save(){ try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e){} }
+  function norm(s){ return String(s || '').toLowerCase().replace(/\s+/g,' ').replace(/[.,;:!?"'\u2019()]/g,'').trim(); }
+
+  function isGraded(){ try { return localStorage.getItem(GKEY) === '1'; } catch(e){ return false; } }
+
+  // 交卷后一律以「交卷那一刻的快照」为准，之后不能再改
+  function answersNow(){
+    if (isGraded()){
+      try { return JSON.parse(localStorage.getItem(SNAPKEY) || '{}') || {}; } catch(e){}
+    }
+    return state;
+  }
+
+  function lockUI(on){
+    Array.prototype.forEach.call(document.querySelectorAll('.tfng button'), function(b){ b.disabled = on; });
+    Array.prototype.forEach.call(document.querySelectorAll('.opts li[data-k]'), function(li){ li.classList.toggle('locked', on); });
+    Array.prototype.forEach.call(document.querySelectorAll('input.blank'), function(i){
+      i.readOnly = on; i.classList.toggle('locked', on);
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.quizbar [data-action="grade"]'), function(b){
+      b.disabled = on; b.textContent = on ? '已交卷' : '交卷批改';
+    });
+    document.body.classList.toggle('graded-mode', on);
+  }
+
+  function apply(){
+    var cur = answersNow();
+    qBlocks.forEach(function(q){
+      var v = cur[q.dataset.q];
+      var tf = q.querySelector('.tfng');
+      if (tf) { Array.prototype.forEach.call(tf.querySelectorAll('button'), function(b){
+        b.classList.toggle('sel', v != null && b.textContent.trim() === v); }); }
+      var opts = q.querySelector('.opts');
+      if (opts) { Array.prototype.forEach.call(opts.querySelectorAll('li'), function(li){
+        li.classList.toggle('sel', v != null && li.dataset.k === v); }); }
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('input.blank'), function(inp){
+      var v = cur['b' + inp.dataset.q];
+      if (v != null && inp.value !== v) inp.value = v;
+    });
+  }
+
+  function mark(q, ok, got, ans){
+    var badge = q.querySelector('.badge');
+    if (!badge){ badge = document.createElement('div'); badge.className = 'badge'; q.insertBefore(badge, q.firstChild); }
+    badge.className = 'badge ' + (ok ? 'ok' : 'bad');
+    badge.textContent = ok ? '✓ 正确' : (got ? '✗ 你的答案：' + got + '　正确：' + ans : '✗ 未作答　正确：' + ans);
+    q.classList.toggle('ok', ok);
+    q.classList.toggle('bad', !ok);
+  }
+
+  function grade(silent){
+    if (!isGraded()){ try { localStorage.setItem(SNAPKEY, JSON.stringify(state)); } catch(e){} }
+    var cur = answersNow();
+    var right = 0;
+    qBlocks.forEach(function(q){
+      var ans = q.dataset.ans || '';
+      var got = q.dataset.kind === 'blank' ? (cur['b' + q.dataset.q] || '') : (cur[q.dataset.q] || '');
+      var ok = norm(got) !== '' && norm(got) === norm(ans);
+      if (ok) right++;
+      mark(q, ok, got, ans);
+      var d = q.querySelector('details.ans');
+      if (d){ d.classList.remove('locked'); if (!ok) d.open = true; }
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('input.blank'), function(inp){
+      var v = inp.value, ok = norm(v) !== '' && norm(v) === norm(inp.dataset.ans);
+      inp.classList.toggle('ok', ok);
+      inp.classList.toggle('bad', !ok);
+    });
+    var el = document.querySelector('.score');
+    var pct = Math.round(right / qBlocks.length * 100);
+    var hint = right === qBlocks.length ? '全对，下一期可以试试更难的题材'
+      : (pct >= 85 ? '很稳，重点看错题是哪个替换没认出来'
+      : (pct >= 60 ? '过线边缘，先把错题的同义替换点抄下来' : '先不追速度，把原文重读一遍再重做'));
+    var msg = '答对 ' + right + ' / ' + qBlocks.length + '（' + pct + '%）· ' + hint
+      + '　｜　已交卷，答案已锁定，显示的就是你交卷时的选择；要重做请点「重做」。'
+      + '　｜　想让我逐题讲错因：点「复制答案记录」，把那行贴到聊天里。';
+    Array.prototype.forEach.call(document.querySelectorAll('.score'), function(s){
+      s.textContent = msg; s.classList.add('show');
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.quizbar'), function(bar){
+      bar.classList.add('graded');
+    });
+    try { localStorage.setItem(GKEY, '1'); } catch(e){}
+    lockUI(true);
+    if (!silent) window.scrollTo({ top: document.getElementById('questions').offsetTop - 40, behavior: 'smooth' });
+  }
+
+  function reset(){
+    state = {};
+    try { localStorage.removeItem(KEY); } catch(e){}
+    try { localStorage.removeItem(GKEY); } catch(e){}
+    try { localStorage.removeItem(SNAPKEY); } catch(e){}
+    lockUI(false);
+    qBlocks.forEach(function(q){
+      q.classList.remove('ok','bad');
+      var b = q.querySelector('.badge'); if (b) b.remove();
+      var d = q.querySelector('details.ans'); if (d){ d.classList.add('locked'); d.open = false; }
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('input.blank'), function(inp){
+      inp.value = ''; inp.classList.remove('ok','bad');
+    });
+    var el = document.querySelector('.score');
+    Array.prototype.forEach.call(document.querySelectorAll('.score'), function(s){
+      s.textContent = ''; s.classList.remove('show');
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.quizbar'), function(bar){ bar.classList.remove('graded'); });
+    apply();
+    window.scrollTo({ top: document.getElementById('questions').offsetTop - 40, behavior: 'smooth' });
+  }
+
+  function unlockAll(){
+    Array.prototype.forEach.call(document.querySelectorAll('details.ans'), function(d){ d.classList.remove('locked'); });
+    Array.prototype.forEach.call(document.querySelectorAll('.quizbar'), function(bar){ bar.classList.add('graded'); });
+  }
+
+  function copyRecord(btn){
+    var cur = answersNow();
+    var lines = [];
+    qBlocks.forEach(function(q){
+      var got = q.dataset.kind === 'blank' ? (cur['b' + q.dataset.q] || '') : (cur[q.dataset.q] || '');
+      lines.push('Q' + q.dataset.q + ' ' + (got || '—'));
+    });
+    var txt = 'IELTS Reading ' + date + ' 我的答案：' + lines.join(' / ') + '　（做完批改后想让你讲讲错题）';
+    var done = function(){ if (btn){ var old = btn.textContent; btn.textContent = '已复制'; setTimeout(function(){ btn.textContent = old; }, 1600); } };
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(done, function(){ window.prompt('复制下面这段发给小橘子：', txt); });
+    } else { window.prompt('复制下面这段发给小橘子：', txt); }
+  }
+
+  document.addEventListener('click', function(e){
+    if (isGraded() && (e.target.closest('.tfng') || e.target.closest('.opts'))) return;
+    var b = e.target.closest('.tfng button');
+    if (b){ var q1 = b.closest('.q'); state[q1.dataset.q] = b.textContent.trim(); apply(); save(); return; }
+    var li = e.target.closest('.opts li');
+    if (li){ var q2 = li.closest('.q'); state[q2.dataset.q] = li.dataset.k; apply(); save(); return; }
+    var act = e.target.closest('[data-action]');
+    if (act){
+      var a = act.getAttribute('data-action');
+      if (a === 'grade') grade();
+      else if (a === 'reset') reset();
+      else if (a === 'unlock') unlockAll();
+      else if (a === 'copy') copyRecord(act);
+    }
+  });
+
+  document.addEventListener('input', function(e){
+    if (isGraded()) return;
+    if (e.target.matches && e.target.matches('input.blank')){
+      state['b' + e.target.dataset.q] = e.target.value;
+      e.target.classList.remove('ok','bad');
+      save();
+    }
+  });
+
+  // 未批改时，解析默认锁住
+  Array.prototype.forEach.call(document.querySelectorAll('details.ans.locked > summary'), function(s){
+    s.setAttribute('title', '先做完这题，再点「交卷批改」解锁解析');
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('details.ans.locked'), function(d){
+    d.addEventListener('toggle', function(){
+      if (d.open && d.classList.contains('locked')) { d.open = false; }
+    });
+  });
+
+  // 侧边目录开合（窄屏）
+  var tgl = document.getElementById('sidetoggle'), ovl = document.getElementById('overlay'), scl = document.getElementById('sideclose');
+  if (tgl) tgl.addEventListener('click', function(){ document.body.classList.toggle('side-open'); });
+  if (ovl) ovl.addEventListener('click', function(){ document.body.classList.remove('side-open'); });
+  if (scl) scl.addEventListener('click', function(){ document.body.classList.remove('side-open'); });
+
+  apply();
+  // 刷新后恢复「已批改」状态
+  try { if (localStorage.getItem(GKEY) === '1') grade(true); } catch(e){}
+})();
+</script>
+</body>
+</html>

@@ -1,7 +1,7 @@
 {
-  "last_date": "2026-12-04",
-  "last_topic": "社会",
-  "next_topic": "教育",
+  "last_date": "2026-12-07",
+  "last_topic": "教育",
+  "next_topic": "心理",
   "issues": [
     {
       "date": "2026-11-27",
@@ -23,12 +23,20 @@
       "title": "The Throne Built for Men",
       "file": "2026-12-04-society.html",
       "source": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well"
+    },
+    {
+      "date": "2026-12-07",
+      "topic": "教育",
+      "title": "The Myth That Refuses to Die",
+      "file": "2026-12-07-education.html",
+      "source": "https://aeon.co/essays/the-evidence-is-clear-learning-styles-theory-doesnt-work"
     }
   ],
   "sources_used": [
     "https://e360.yale.edu/features/developing-countries-solar-boom",
     "https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/",
-    "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well"
+    "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
+    "https://aeon.co/essays/the-evidence-is-clear-learning-styles-theory-doesnt-work"
   ],
-  "count": 3
+  "count": 4
 }

@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-07",
+  "slot": 4,
+  "topic": "教育",
+  "title": "The Myth That Refuses to Die",
+  "subtitle": "Learning styles theory has failed every serious test for fifty years. Why is it still taught to teachers?",
+  "difficulty": "IELTS Academic 6.5–7.5",
+  "minutes": 20,
+  "source": {
+    "outlet": "Aeon",
+    "headline": "The evidence is clear: learning styles theory doesn’t work",
+    "author": "Carl Hendrick",
+    "published": "2023-01-26",
+    "url": "https://aeon.co/essays/the-evidence-is-clear-learning-styles-theory-doesnt-work",
+    "adapted": true,
+    "note": "教学改写：为阅读教学压缩、改写并分级至约 950 词，删除原文的哲学史铺陈与部分引语，保留 A–H 八段结构；所有研究结论、数字、人名、年份与作者观点均来自上述原文，未虚构任何来源或数据。"
+  },
+  "passage": [
+    {
+      "id": "A",
+      "en": "Picture two English classrooms. In the first, the teacher has planned a lesson on Macbeth around her students' individual learning styles. The class has been tested and sits in three groups: the visual learners work from a character diagram and a map of the play's locations on tablets, the auditory learners listen to a recorded production with sound effects, and the kinaesthetic learners act out the battles with props. Everyone is busy, the room hums, and a senior leader who looks in awards the lesson top marks. In the second room the desks face the front and there are no devices. The teacher simply explains a scene while the class reads it, asks probing questions, quizzes the class on last week's material, models an answer, and then has everyone write a paragraph in silence.",
+      "zh": "设想两间英语教室。第一间里，老师围绕学生各自的学习风格设计了一堂《麦克白》。全班先做过测试，然后分成三组：视觉型学习者用平板看人物关系图和剧中的地点地图，听觉型学习者听一段带音效的广播剧录音，动觉型学习者拿着道具把几场战斗演出来。人人都在忙，教室里一片嗡嗡声，一位推门进来的教研组长当场给这堂课打了最高分。第二间教室里，课桌一律朝前，没有任何电子设备。老师只是一边带全班读，一边讲解某一场戏，提出需要思考的问题，就上周的内容做一次小测验，示范一个答案，然后让所有人安静地写一段话。"
+    },
+    {
+      "id": "B",
+      "en": "Most teachers and parents would prefer the first room. It looks modern, considerate and informed by evidence, whereas the second looks like a relic — 'chalk and talk', a hangover from the nineteenth century. The judgement is exactly backwards. Learning styles theory holds that people take in information mainly through a visual, auditory or kinaesthetic channel, and that teaching should therefore be matched to each student's channel, an assumption researchers call the meshing hypothesis. Its grip on the profession is extraordinary. A 2012 study found that more than nine in ten teachers believed students learn best when material arrives in their preferred style; a systematic review in 2020 reported that 95.4 per cent of trainee teachers agreed.",
+      "zh": "多数教师和家长会更喜欢第一间教室。它显得现代、体贴，而且似乎有证据支持；第二间则像个老古董——「粉笔加讲授」，十九世纪留下来的东西。这个判断恰好反了。学习风格理论认为，人主要通过视觉、听觉或动觉通道接收信息，因此教学应当与每个学生的通道相匹配，研究者把这一假设称为「匹配假说」。它在教育界的影响非同寻常。2012 年的一项研究发现，九成以上的教师相信，当材料以学生偏好的风格呈现时学习效果最好；2020 年的一项系统综述则报告，95.4% 的师范生持同样看法。"
+    },
+    {
+      "id": "C",
+      "en": "The idea has deep roots. Hippocrates sorted people into four temperaments, and Rousseau argued in Émile (1762) that education should begin from the child's own interests rather than from books, a view carried forward by Pestalozzi and Montessori. In the twentieth century, personality psychology supplied the vocabulary of 'styles': Jung's types, Allport's 'cognitive style', Thorndike's attempt to treat the mind as a measurable mechanism. The phrase 'learning styles' entered the literature in the 1950s through Herbert Thelen; David Kolb's inventory divided learners into four types in the 1970s; Walter Barbe's VAK model, later popularised by Neil Fleming as VARK, supplied the version that reached classrooms; and Howard Gardner's theory of multiple intelligences lent the whole enterprise further scientific colour.",
+      "zh": "这一观念根子很深。希波克拉底把人分成四种气质，卢梭在《爱弥儿》（1762）中主张教育应从儿童自己的兴趣出发，而不是从书本出发，这一看法由裴斯泰洛齐和蒙台梭利继承下来。到二十世纪，人格心理学提供了「风格」这套词汇：荣格的类型说、奥尔波特的「认知风格」、桑代克把心智当作可测量机制的努力。「学习风格」这个说法在 1950 年代经由赫伯特·塞伦进入文献；1970 年代科尔布的量表把学习者分成四类；沃尔特·巴布的 VAK 模型后来被尼尔·弗莱明以 VARK 之名推广，成为真正进入课堂的版本；霍华德·加德纳的多元智能理论又给这整套东西添了一层科学色彩。"
+    },
+    {
+      "id": "D",
+      "en": "By the end of the century the theory had become an industry. When Frank Coffield reviewed the literature in 2004, his team counted 71 different models of learning style, supported by a mass of articles, websites and conference papers, few of them peer-reviewed or based on well-designed studies. One American institute will certify you as a practitioner of its own instrument for $1,895 and recognises seven perceptual styles, including the olfactory learner, who is said to learn best through smell and taste. The persistence is easier to explain than the science. As Upton Sinclair observed in 1934, it is hard to make someone understand something when his salary depends on his not understanding it.",
+      "zh": "到二十世纪末，这套理论已经成了一门产业。2004 年弗兰克·科菲尔德梳理相关文献时，团队数出 71 种不同的学习风格模型，背后是一大批论文、网站和会议论文，其中很少有经过同行评审、或建立在设计良好的研究之上的。美国有一家机构只要交 1895 美元，就能把你认证为该机构自有量表的施测者，它还承认七种「感知风格」，包括据称「靠嗅觉和味觉学得最好」的嗅觉型学习者。它的延续比它的科学更容易解释。正如厄普顿·辛克莱 1934 年所说：要让一个人理解某件事是很难的，如果他的薪水正取决于他不理解它。"
+    },
+    {
+      "id": "E",
+      "en": "The first serious problem is validity. At best these instruments measure a preference, not a style, and a preference does not predict understanding. In a 2016 experiment, students classed as visual learners studied material presented as pictures or as words, and students classed as verbal learners did the same. The visual group felt more confident with pictures and the verbal group felt more confident with words, yet neither group actually performed better in the format that supposedly suited it. The nature of the material matters far more than the learner's taste: a map teaches the geography of Africa better than a recording does, and hearing Spanish spoken teaches pronunciation better than any hands-on game.",
+      "zh": "第一个严重问题是效度。这些工具充其量测到的是一种偏好，而不是一种风格，而偏好并不能预测理解。2016 年的一项实验里，被归为视觉型的学习者分别以图片和文字形式学习材料，被归为言语型的学习者也做同样的处理。视觉组用图片时更有信心，言语组用文字时更有信心，可两组在「 supposedly 适合自己的」形式下，实际成绩都没有更好。材料的性质远比学习者的口味重要：讲非洲地理，一张地图胜过一段录音；学西班牙语发音，听人说出来胜过任何动手游戏。"
+    },
+    {
+      "id": "F",
+      "en": "The second problem is that the categories cannot be measured consistently. Steven Stahl compared learning style questionnaires to fortune-telling: the statements are specific enough to sound meaningful and vague enough to be read in several ways. Most respondents pick the same option, and a tool that almost everyone answers identically cannot separate individuals. Reliability is poor too. Because the evidence comes from self-report, a student's stated style may vary from one month to the next; and if the label itself is unstable, teaching to it becomes meaningless.",
+      "zh": "第二个问题是这些类别无法被稳定地测量。史蒂文·斯塔尔把学习风格问卷比作算命：那些陈述具体到听起来有分量，又含糊到可以有多种解读。多数受访者会勾选同一个选项，而一个几乎所有人都答得一样的工具，根本无法区分个体。信度同样很差。由于证据来自自我报告，学生自述的风格可能这个月和下个月就不一样；而如果标签本身就不稳定，按它来教学也就失去了意义。"
+    },
+    {
+      "id": "G",
+      "en": "The decisive question is whether matching teaching to style improves results, and the answer is no. In 2008 a panel convened by the Association for Psychological Science and chaired by Harold Pashler set out in advance what would count as acceptable proof: those classified as visual learners should do better with visual material, auditory learners with sound, and so on. The claims did not hold. Krätzig and Arbuthnott (2006) found no significant correlation between matching instruction to preference and scores on standardised tests, and a 2015 review by Joshua Cuevas concluded that the approach, though widely accepted, brings no benefit to learning. Paul Kirschner's comparison is apt: many people prefer sweet and salty food, but that is no reason to call it a good diet.",
+      "zh": "决定性的问题在于，让教学匹配风格究竟能不能提高成绩，答案是不能。2008 年，美国心理科学协会召集了一个由哈罗德·帕什勒主持的专家组，事先说明什么样的结果才算可接受的证据：被归为视觉型的人应当在视觉材料上表现更好，听觉型的人在声音材料上表现更好，以此类推。结果这些主张并不成立。克雷齐希与阿巴斯诺特（2006）发现，让教学匹配偏好与标准化测验成绩之间没有显著相关；约书亚·奎瓦斯 2015 年的综述则得出结论：这种方法虽被广泛接受，却对学习毫无益处。柯尔施纳的比喻很贴切：很多人偏爱甜咸食物，但这不构成称其为良好饮食的理由。"
+    },
+    {
+      "id": "H",
+      "en": "What should replace it? Cognitive science offers a better foundation. Working memory is limited, while long-term memory is effectively unlimited and is the basis of expertise. Robert and Elizabeth Bjork distinguish performance from learning: students can look engaged while learning little, and can look passive while learning a great deal, which is why visible engagement is such a poor guide. Their 'desirable difficulties' — retrieving knowledge from memory, interleaving topics, spacing practice out over weeks, treating tests as a way of learning rather than only of measuring — feel harder and work better. Willingham and Daniel add that every student needs facts, durable memory and feedback. The conclusion is a paradox worth keeping: treat each student as an individual, but build the teaching on what all learners share.",
+      "zh": "那应该用什么替代它？认知科学提供了更好的基础。工作记忆容量有限，而长时记忆实际上没有上限，并且是专长的根基。罗伯特·比约克与伊丽莎白·比约克区分了「表现」与「学习」：学生可以看起来很投入却学得很少，也可以看起来被动却学到很多——正因如此，看得见的投入是非常糟糕的判断依据。他们所说的「合意困难」——从记忆中提取知识、交错安排不同主题、把练习分散到数周、把测验当作学习手段而不只是测量手段——做起来更难，效果却更好。威林厄姆与丹尼尔补充说，每个学生都需要事实性知识、牢固的记忆和反馈。结论是一个值得记住的悖论：把每个学生当作个体来对待，但把教学建立在所有学习者共通的东西上。"
+    }
+  ],
+  "questions": {
+    "tfng": [
+      {
+        "n": 1,
+        "stmt": "The writer believes that teachers should copy the approach taken in the first classroom.",
+        "ans": "FALSE",
+        "para": "B",
+        "ev": "Most teachers and parents would prefer the first room … The judgement is exactly backwards.",
+        "syn": "should copy the approach ↔ the judgement is exactly backwards",
+        "why": "作者把第一间教室当作反面例子：它看起来更现代、更体贴，但判断「恰好反了」。选 TRUE 是把举例当成了推荐。本题不是 NOT GIVEN——原文对第一间教室有明确评价，只是评价为负面。"
+      },
+      {
+        "n": 2,
+        "stmt": "The expression 'learning styles' was already used by scholars before the 1970s.",
+        "ans": "TRUE",
+        "para": "C",
+        "ev": "The phrase 'learning styles' entered the literature in the 1950s through Herbert Thelen",
+        "syn": "used by scholars before the 1970s ↔ entered the literature in the 1950s",
+        "why": "1950 年代早于 1970 年代，命题成立。误选 NOT GIVEN 多半是把「1970 年代科尔布的量表」当成了这个词的起点，其实量表和术语是两条时间线。"
+      },
+      {
+        "n": 3,
+        "stmt": "Most of the 71 models counted in 2004 had been tested in carefully controlled studies.",
+        "ans": "FALSE",
+        "para": "D",
+        "ev": "few of them peer-reviewed or based on well-designed studies",
+        "syn": "most … had been tested in carefully controlled studies ↔ few … based on well-designed studies",
+        "why": "few 与 most 直接对立，且「同行评审」这一条也未满足。绝对数量（71 种）容易让人误以为研究充分，其实数量多恰恰说明缺乏统一标准。"
+      },
+      {
+        "n": 4,
+        "stmt": "A student who fills in a learning style questionnaire twice usually receives the same classification.",
+        "ans": "FALSE",
+        "para": "F",
+        "ev": "a student's stated style may vary from one month to the next",
+        "syn": "receives the same classification ↔ may vary from one month to the next",
+        "why": "原文说自述风格会随时间变化，即前后不一致。选 TRUE 是把「偏好可能稳定」与「问卷能稳定测出」混为一谈——原文恰恰指出问卷测不出。"
+      },
+      {
+        "n": 5,
+        "stmt": "The 2008 panel stated what evidence it would accept before judging the theory.",
+        "ans": "TRUE",
+        "para": "G",
+        "ev": "set out in advance what would count as acceptable proof: … The claims did not hold.",
+        "syn": "stated … before judging ↔ set out in advance",
+        "why": "in advance 与 before judging 同义，后半句说明结论是「不成立」。这是雅思里典型的「程序句」，两个动作有先后顺序，不能颠倒成「先否定再找标准」。"
+      },
+      {
+        "n": 6,
+        "stmt": "The senior leader gave the second teacher a lower rating than the first.",
+        "ans": "NOT GIVEN",
+        "para": "A",
+        "ev": "第一间教室：a senior leader who looks in awards the lesson top marks；第二间教室只描述教学过程，未提听课与评分",
+        "syn": "lower rating ↔ 原文对第二节课的评分完全没有提及",
+        "why": "原文只给出了第一节课的评分，第二节是否有评分、评了多少，都没写，因此无法判断真伪。误选 FALSE 是把「作者认为第二节更好」当成了「督导也这么评」——作者的评价与督导的评分是两件事。"
+      }
+    ],
+    "mcq": [
+      {
+        "n": 7,
+        "q": "According to paragraph D, why has learning styles theory proved so durable?",
+        "opts": [
+          "Its predictions have been confirmed by large-scale classroom trials.",
+          "The field is too young for reliable evidence to have accumulated.",
+          "Many people earn their living from it, so there is little incentive to question it.",
+          "Teachers are legally required to assess every student's style."
+        ],
+        "ans": 2,
+        "para": "D",
+        "ev": "the theory had become an industry … it is hard to make someone understand something when his salary depends on his not understanding it",
+        "syn": "little incentive to question it ↔ his salary depends on his not understanding it",
+        "why": "C 是辛克莱那句引语的直译式改写，并对应「成了一门产业」。A 与原文相反（无大规模试验支持）；B 与「五十年、71 种模型」矛盾；D 原文从未提到法律要求，属自造细节。"
+      },
+      {
+        "n": 8,
+        "q": "What did the 2016 experiment described in paragraph E show?",
+        "opts": [
+          "Learners perform best when material matches the style they were assigned.",
+          "Learners' confidence rose in their preferred format while their results did not.",
+          "Visual learners understood pictures better than verbal learners did.",
+          "Questionnaires could not classify students as visual or verbal at all."
+        ],
+        "ans": 1,
+        "para": "E",
+        "ev": "felt more confident with pictures … yet neither group actually performed better in the format that supposedly suited it",
+        "syn": "confidence rose while results did not ↔ felt more confident … yet … performed better",
+        "why": "B 抓住了「信心升、成绩不升」这一反差。A 与结论相反；C 原文说两组成绩没有差别；D 说过头了——原文只说分类不可靠，没说完全无法分类。"
+      },
+      {
+        "n": 9,
+        "q": "Which statement best summarises the writer's recommendation in the final paragraph?",
+        "opts": [
+          "Lessons should be designed around each student's preferred sense.",
+          "Students should be allowed to choose how they study each topic.",
+          "Teachers should treat students as individuals while teaching in ways that suit all learners.",
+          "Tests should be abandoned because they measure performance rather than learning."
+        ],
+        "ans": 2,
+        "para": "H",
+        "ev": "treat each student as an individual, but build the teaching on what all learners share",
+        "syn": "in ways that suit all learners ↔ build the teaching on what all learners share",
+        "why": "C 保留了原文的两半：个体对待 + 共通规律，这正是作者所说的「悖论」。A 是他反对的做法；B 把「尊重个体」误读成「让学生自选方法」；D 与原文相反，原文主张把测验当作学习手段，而非取消。"
+      }
+    ],
+    "summary": {
+      "intro": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "parts": [
+        "Research has repeatedly failed to support the theory. In 2008 a panel chaired by Harold Pashler first set out in advance what would count as acceptable [[10]], and the claims then failed to survive that test. Two years earlier, Krätzig and Arbuthnott had found no significant [[11]] between matching instruction to a learner's preference and scores on standardised tests. Questionnaires are unreliable as well: because the answers are self-reported, a student's stated style may [[12]] from one month to the next. What matters more than any preference, the writer argues, is the [[13]] of the material being studied."
+      ],
+      "items": [
+        {
+          "n": 10,
+          "ans": "proof",
+          "para": "G",
+          "ev": "set out in advance what would count as acceptable proof",
+          "syn": "acceptable ___ ↔ acceptable proof",
+          "note": "填 evidence 意思上说得通，但原文这个位置用的名词是 proof（evidence 出现在别处），ONE WORD ONLY 且要求「从原文选词」，因此以 proof 为准。",
+          "ctx": "acceptable ______"
+        },
+        {
+          "n": 11,
+          "ans": "correlation",
+          "para": "G",
+          "ev": "found no significant correlation between matching instruction to preference and scores on standardised tests",
+          "syn": "no significant ___ between A and B ↔ no significant correlation between A and B",
+          "note": "不要填 relationship 或 connection：原文的固定搭配是 significant correlation，统计语境下只有这个词与 no significant 搭配。拼写注意 -rre-。",
+          "ctx": "no significant ______"
+        },
+        {
+          "n": 12,
+          "ans": "vary",
+          "para": "F",
+          "ev": "a student's stated style may vary from one month to the next",
+          "syn": "may ___ from one month to the next ↔ may vary from one month to the next",
+          "note": "不能填 change：change 要与 from…to… 搭配需加 into，原文用的是 vary from A to B。词性上 may 后须接动词原形。",
+          "ctx": "may ______ from one month to the next"
+        },
+        {
+          "n": 13,
+          "ans": "nature",
+          "para": "E",
+          "ev": "The nature of the material matters far more than the learner's taste",
+          "syn": "the ___ of the material ↔ the nature of the material",
+          "note": "不要填 content 或 type：原文的对比结构是 the nature of the material vs the learner's taste，空格后已有 of the material，只有 nature 同时满足搭配与原文用词。",
+          "ctx": "the ______ of the material"
+        }
+      ]
+    }
+  },
+  "vocab": [
+    {
+      "w": "meshing hypothesis",
+      "ipa": "/ˈmeʃɪŋ haɪˈpɒθəsɪs/",
+      "pos": "n.",
+      "cn": "匹配假说（认为教学方式应与学习者偏好的通道相吻合）",
+      "ex": "The meshing hypothesis assumes that a lesson works best when it is delivered in a student's preferred mode.",
+      "ex_cn": "匹配假说认为，当课程以学生偏好的方式呈现时效果最好。"
+    },
+    {
+      "w": "relic",
+      "ipa": "/ˈrelɪk/",
+      "pos": "n.",
+      "cn": "遗物；过时的东西",
+      "ex": "To many young teachers, a lecture without slides looks like a relic of another era.",
+      "ex_cn": "在许多年轻教师眼里，没有幻灯片的讲授像是另一个时代的遗物。"
+    },
+    {
+      "w": "temperament",
+      "ipa": "/ˈtemprəmənt/",
+      "pos": "n.",
+      "cn": "气质；性情",
+      "ex": "Hippocrates believed that each person's temperament was determined by bodily fluids.",
+      "ex_cn": "希波克拉底认为，每个人的气质由体内的液体决定。"
+    },
+    {
+      "w": "peer-reviewed",
+      "ipa": "/ˌpɪə rɪˈvjuːd/",
+      "pos": "adj.",
+      "cn": "经同行评审的",
+      "ex": "Only a small share of the papers cited by the industry had been peer-reviewed.",
+      "ex_cn": "该行业引用的论文中，只有一小部分经过同行评审。"
+    },
+    {
+      "w": "perceptual",
+      "ipa": "/pəˈseptʃuəl/",
+      "pos": "adj.",
+      "cn": "感知的；知觉的",
+      "ex": "The institute claims to identify seven perceptual styles, including one based on smell.",
+      "ex_cn": "该机构声称能识别七种感知风格，其中一种以嗅觉为基础。"
+    },
+    {
+      "w": "validity",
+      "ipa": "/vəˈlɪdəti/",
+      "pos": "n.",
+      "cn": "效度；有效性（是否真的测到了它声称要测的东西）",
+      "ex": "The first objection concerns validity: the tests may measure taste rather than ability.",
+      "ex_cn": "第一条反对意见关乎效度：这些测试测到的可能是口味而不是能力。"
+    },
+    {
+      "w": "reliability",
+      "ipa": "/rɪˌlaɪəˈbɪləti/",
+      "pos": "n.",
+      "cn": "信度；可靠性（多次测量结果是否一致）",
+      "ex": "Low reliability means the same student can be given a different label a month later.",
+      "ex_cn": "信度低意味着同一个学生一个月后可能被贴上另一个标签。"
+    },
+    {
+      "w": "self-report",
+      "ipa": "/ˌself rɪˈpɔːt/",
+      "pos": "n./adj.",
+      "cn": "自我报告（由受测者自己陈述）",
+      "ex": "Self-report data are convenient but often unstable over time.",
+      "ex_cn": "自我报告的数据收集方便，但往往随时间而不稳定。"
+    },
+    {
+      "w": "apt",
+      "ipa": "/æpt/",
+      "pos": "adj.",
+      "cn": "恰当的；贴切的",
+      "ex": "His comparison with junk food is apt: popularity is not the same as benefit.",
+      "ex_cn": "他拿垃圾食品作比很贴切：受欢迎并不等于有益。"
+    },
+    {
+      "w": "interleave",
+      "ipa": "/ˌɪntəˈliːv/",
+      "pos": "v.",
+      "cn": "交错安排；穿插",
+      "ex": "Better to interleave two topics than to drill one for three hours.",
+      "ex_cn": "把两个主题交错着练，比把一个主题连钻三小时更好。"
+    },
+    {
+      "w": "spacing",
+      "ipa": "/ˈspeɪsɪŋ/",
+      "pos": "n.",
+      "cn": "间隔（把练习分散到一段时间里）",
+      "ex": "Spacing the same number of practice sessions over weeks beats cramming them into one evening.",
+      "ex_cn": "把同样次数的练习分散到几周里，胜过挤在一个晚上。"
+    },
+    {
+      "w": "durable",
+      "ipa": "/ˈdjʊərəbl/",
+      "pos": "adj.",
+      "cn": "持久的；牢固的",
+      "ex": "Re-reading feels smooth but rarely produces durable memory.",
+      "ex_cn": "重读让人感觉顺畅，却很少形成牢固的记忆。"
+    },
+    {
+      "w": "expertise",
+      "ipa": "/ˌekspɜːˈtiːz/",
+      "pos": "n.",
+      "cn": "专长；专业知识与技能",
+      "ex": "Long-term memory, not working memory, is where expertise is stored.",
+      "ex_cn": "专长储存在长时记忆里，而不是工作记忆里。"
+    },
+    {
+      "w": "paradox",
+      "ipa": "/ˈpærədɒks/",
+      "pos": "n.",
+      "cn": "悖论；看似矛盾却可能成立的说法",
+      "ex": "The paradox is that difficult practice often produces the easiest long-term recall.",
+      "ex_cn": "这个悖论在于：困难的练习往往带来最轻松的长期回忆。"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "It looks modern, considerate and informed by evidence, whereas the second looks like a relic — 'chalk and talk', a hangover from the nineteenth century.",
+      "struct": "并列句：分句一 It looks + 三个并列表语（modern / considerate / informed by evidence）＋ whereas 引导对比分句＋破折号插入语作同位解释",
+      "main": "主干是 It looks modern …, whereas the second looks like a relic。informed by evidence 是过去分词短语作表语，不是谓语；破折号后的 chalk and talk 与 a hangover 都是对 relic 的补充说明，可先跳过。",
+      "zh": "它显得现代、体贴，而且似乎有证据支持；第二间则像个老古董——「粉笔加讲授」，十九世纪留下来的东西。"
+    },
+    {
+      "en": "A 2012 study found that more than nine in ten teachers believed students learn best when material arrives in their preferred style; a systematic review in 2020 reported that 95.4 per cent of trainee teachers agreed.",
+      "struct": "分号连接的两个并列主句，各带一个 that 宾语从句；第一个宾语从句内再套 when 引导的时间状语从句",
+      "main": "两个主干：A 2012 study found …；a systematic review … reported …。抓主干时把 that 从句整块当地址读，先记住「2012 九成以上、2020 95.4%」两组数字即可。",
+      "zh": "2012 年的一项研究发现，九成以上的教师相信，当材料以学生偏好的风格呈现时学习效果最好；2020 年的一项系统综述则报告，95.4% 的师范生持同样看法。"
+    },
+    {
+      "en": "Because the evidence comes from self-report, a student's stated style may vary from one month to the next; and if the label itself is unstable, teaching to it becomes meaningless.",
+      "struct": "原因状语从句 Because … ＋ 主句；分号后再接 if 条件从句＋主句，构成递进",
+      "main": "两个主干：style may vary；teaching becomes meaningless。关键是把 stated 看作形容词（「自述的」）而不是谓语动词，主语中心词是 style。",
+      "zh": "由于证据来自自我报告，学生自述的风格可能这个月和下个月就不一样；而如果标签本身就不稳定，按它来教学也就失去了意义。"
+    },
+    {
+      "en": "Their 'desirable difficulties' — retrieving knowledge from memory, interleaving topics, spacing practice out over weeks, treating tests as a way of learning rather than only of measuring — feel harder and work better.",
+      "struct": "主语 + 破折号插入的四个并列动名词短语（同位解释）+ 谓语 feel harder and work better",
+      "main": "主干极短：Their 'desirable difficulties' feel harder and work better。两个破折号之间的四个 -ing 短语是并列同位语，读的时候先整块括起来，不要误把 feel 当成某个动名词的谓语。",
+      "zh": "他们所说的「合意困难」——从记忆中提取知识、交错安排不同主题、把练习分散到数周、把测验当作学习手段而不只是测量手段——做起来更难，效果却更好。"
+    },
+    {
+      "en": "When Frank Coffield reviewed the literature in 2004, his team counted 71 different models of learning style, supported by a mass of articles, websites and conference papers, few of them peer-reviewed or based on well-designed studies.",
+      "struct": "时间状语从句 When … ＋ 主句＋过去分词短语 supported by … 作后置定语＋独立主格 few of them peer-reviewed …",
+      "main": "主干 his team counted 71 models。后面 supported by 修饰 models；few of them … 是独立主格（them 指那些文章与会议论文），对前文作补充评价，是本题 FALSE 的依据所在。",
+      "zh": "2004 年弗兰克·科菲尔德梳理相关文献时，团队数出 71 种不同的学习风格模型，背后是一大批论文、网站和会议论文，其中很少有经过同行评审、或建立在设计良好的研究之上的。"
+    }
+  ],
+  "synonyms": [
+    {
+      "src": "Most teachers and parents would prefer the first room",
+      "q": "the first approach strikes most people as better",
+      "cn": "多数人觉得第一种做法更好"
+    },
+    {
+      "src": "more than nine in ten teachers believed",
+      "q": "over 90 per cent of teachers accepted",
+      "cn": "九成以上教师认可"
+    },
+    {
+      "src": "the judgement is exactly backwards",
+      "q": "the writer takes the opposite view",
+      "cn": "判断恰好相反"
+    },
+    {
+      "src": "entered the literature in the 1950s",
+      "q": "was already used by scholars before the 1970s",
+      "cn": "1950 年代已进入学术文献"
+    },
+    {
+      "src": "few of them peer-reviewed or based on well-designed studies",
+      "q": "most had not been properly tested",
+      "cn": "多数未经同行评审、研究设计不佳"
+    },
+    {
+      "src": "became an industry … his salary depends on his not understanding it",
+      "q": "people earn a living from it, so few question it",
+      "cn": "靠它吃饭，故少有人质疑"
+    },
+    {
+      "src": "measure a preference, not a style",
+      "q": "record a taste rather than an ability",
+      "cn": "测的是偏好而非风格"
+    },
+    {
+      "src": "felt more confident … yet neither group performed better",
+      "q": "confidence rose while results did not",
+      "cn": "信心上升而成绩未变"
+    },
+    {
+      "src": "the nature of the material matters far more than the learner's taste",
+      "q": "what is being studied counts for more than personal preference",
+      "cn": "材料本身比个人偏好更重要"
+    },
+    {
+      "src": "may vary from one month to the next",
+      "q": "does not stay the same over time",
+      "cn": "随时间并不稳定"
+    },
+    {
+      "src": "set out in advance what would count as acceptable proof",
+      "q": "stated in advance what evidence it would accept",
+      "cn": "事先界定可接受的证据"
+    },
+    {
+      "src": "found no significant correlation",
+      "q": "could not link the two",
+      "cn": "未发现显著相关"
+    },
+    {
+      "src": "brings no benefit to learning",
+      "q": "has no measurable effect on how much is learned",
+      "cn": "对学习没有可测的益处"
+    },
+    {
+      "src": "visible engagement is such a poor guide",
+      "q": "looking busy says little about learning",
+      "cn": "看起来投入并不能说明学得好"
+    },
+    {
+      "src": "spacing practice out over weeks",
+      "q": "spreading the same practice across several weeks",
+      "cn": "把练习分散到数周"
+    },
+    {
+      "src": "build the teaching on what all learners share",
+      "q": "base instruction on features common to every student",
+      "cn": "以所有学习者共有的特征为教学基础"
+    }
+  ],
+  "checklist": [
+    "先用 20 分钟做完 13 题，不查词、不看译文；时间到就停笔，把没把握的题号圈出来。",
+    "对答案只看对错，先别展开解析；把错题标成 T/F/N 三类，判断错在「信息没找到」还是「逻辑读反了」。",
+    "逐题读解析的重点是同义替换那一行：这一期的替换集中在「偏好 vs 风格」「数量多 vs 质量好」，认不出替换就会连续错三题。",
+    "打开译文对照重读 A、D、G 三段——这三段分别是「场景」「产业」「证据」，是全场信息密度最高的部分。",
+    "把 14 个词汇的例句各读一遍，挑 5 个（validity、reliability、durable、expertise、interleave）自己造一句关于学习的句子。",
+    "最后 5 分钟遮住同义替换表右栏，只看原文表达，试着说出题目是怎么换的；说不出来的那几行抄进错题本。"
+  ]
+}
