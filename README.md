@@ -49,3 +49,10 @@ ielts-reading/
 
 环境 → 科技 → 社会 → 教育 → 心理 → 商业 → 历史 → 环境 …
 主题由 `state.json` 的 `next_topic` 决定，`build.py` 会自动推算下一期；不要跳题材、不要重复已用来源（见 `sources_used`）。
+
+## 两个定时任务
+
+- **雅思阅读**（`bb0563cabf18`）：`30 10 */3 * *`，每 3 天 10:30 生成并发布，按时段自动出题。
+- **雅思阅读兜底**（`65fa25189cda`）：每天 12:00 / 20:00 各查一次——距 `last_date` 不足 3 天就回 `[SILENT]`；到了 3 天却没上线（生成中途被打断、只写了 json 没 build、或根本没写）就补做并发布。
+  上次就踩过：模型调用被中断 → `issues/YYYY-MM-DD-*.json` 写完了，但没执行 build/publish，网站少一期。
+  排查顺序：`state.json` 的 `last_date` → `issues/` 有没有当天 json → `curl` 公开页是否 200。
