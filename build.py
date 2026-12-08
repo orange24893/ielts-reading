@@ -560,7 +560,14 @@ def render(issue: dict, siblings: list[dict] | None = None) -> str:
         panels.append(("blank", "摘要填空", qd["summary"]["intro"],
                        render_summary(qd["summary"]), len(qd["summary"]["items"])))
     total_q = sum(pn[4] for pn in panels)
-    qv = hashlib.md5(json.dumps(qd, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:8]
+    fp = []
+    for k in ("tfng", "mcq"):
+        for it in qd.get(k) or []:
+            fp.append(f"{k}:{it['n']}:{it.get('ans')}")
+    for k in ("gapfill", "summary"):
+        for it in (qd.get(k) or {}).get("items", []):
+            fp.append(f"{k}:{it['n']}:{it.get('ans')}")
+    qv = hashlib.md5("|".join(fp).encode()).hexdigest()[:8]
     types_label = " · ".join(pn[1] for pn in panels)
     tabs_html = "".join(
         f'<button type="button" class="qtab-btn{" active" if i == 0 else ""}" data-tab="{k}" role="tab">{label} · {n}</button>'
