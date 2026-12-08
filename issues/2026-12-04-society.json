@@ -84,7 +84,7 @@
         "para": "B",
         "ev": "fewer than one in ten companies in the S&P 500 had a female chief executive",
         "syn": "fewer than 10 per cent ↔ fewer than one in ten; were run by a woman ↔ had a female chief executive",
-        "why": "one in ten 就是 10%，fewer than 保留方向，数字与对象都吻合。注意不要把财富 500 强的 11% 混进来——那是另一组数据，且 11% 高于 10%。"
+        "why": "fewer than one in ten 就是「不到十分之一」，方向与数字都吻合；run a company 指日常经营，等同于 have a chief executive——同段上文正是把「掌权者」列成 the chief, the president, the chief executive。两个边界要注意：① 若题干换成 owned by / founded by / chaired by（董事长），那就不是 run，不能算 TRUE；② 11 per cent 是财富 500 强的数据，不是标普 500，且 11% 高于 10%，两组混用会误判 FALSE。"
       },
       {
         "n": 4,
