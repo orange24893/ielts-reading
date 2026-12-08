@@ -206,7 +206,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 }
 </style>
 </head>
-<body data-date="2026-12-04">
+<body data-date="2026-12-04" data-qv="fa0b8d87">
 <div class="shell">
   <aside class="side" id="side">
     <div class="side-head">
@@ -564,7 +564,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 <script>
 (function(){
   var date = document.body.getAttribute('data-date') || 'x';
-  var KEY = 'ielts-answers-' + date;
+  var KEY = 'ielts-answers-' + date + '-' + (document.body.getAttribute('data-qv') || 'x');
   var GKEY = KEY + '-graded';
   var SNAPKEY = KEY + '-snap';
   var state = {};

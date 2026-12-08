@@ -12,6 +12,7 @@ State file: state.json  (topic rotation, used sources, last issue date)
 """
 from __future__ import annotations
 
+import hashlib
 import html
 import json
 import re
@@ -231,7 +232,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 JS = """
 (function(){
   var date = document.body.getAttribute('data-date') || 'x';
-  var KEY = 'ielts-answers-' + date;
+  var KEY = 'ielts-answers-' + date + '-' + (document.body.getAttribute('data-qv') || 'x');
   var GKEY = KEY + '-graded';
   var SNAPKEY = KEY + '-snap';
   var state = {};
@@ -559,6 +560,7 @@ def render(issue: dict, siblings: list[dict] | None = None) -> str:
         panels.append(("blank", "摘要填空", qd["summary"]["intro"],
                        render_summary(qd["summary"]), len(qd["summary"]["items"])))
     total_q = sum(pn[4] for pn in panels)
+    qv = hashlib.md5(json.dumps(qd, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:8]
     types_label = " · ".join(pn[1] for pn in panels)
     tabs_html = "".join(
         f'<button type="button" class="qtab-btn{" active" if i == 0 else ""}" data-tab="{k}" role="tab">{label} · {n}</button>'
@@ -629,7 +631,7 @@ def render(issue: dict, siblings: list[dict] | None = None) -> str:
 <meta name="description" content="{esc(issue['topic'])}类雅思阅读练习：13 题 + 逐题解析 + 逐段翻译 + 词汇与长难句。">
 <style>{CSS}</style>
 </head>
-<body data-date="{esc(issue['date'])}">
+<body data-date="{esc(issue['date'])}" data-qv="{qv}">
 <div class="shell">{side_html}
 <div class="wrap">
 <header class="top">
