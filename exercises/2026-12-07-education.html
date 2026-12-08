@@ -245,7 +245,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     <span class="tag plain">IELTS Academic 6.5–7.5</span>
     <span class="tag plain">938 词</span>
     <span class="tag plain">13 题 · 建议 20 分钟</span>
-    <span class="tag plain">TRUE/FALSE/NOT GIVEN · 单选 · 摘要填空</span>
+    <span class="tag plain">判断题 · 单选 · 完成句子 · 摘要填空</span>
   </div>
   <div class="srcbox">
     <b>来源：</b><a href="https://aeon.co/essays/the-evidence-is-clear-learning-styles-theory-doesnt-work" target="_blank" rel="noopener">Aeon — “The evidence is clear: learning styles theory doesn’t work”</a>
@@ -271,9 +271,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     <div class="collabel">题目 · 13 道</div>
     <div class="qpanel">
       <div class="qtabbar" role="tablist">
-        <button type="button" class="qtab-btn active" data-tab="tfng" role="tab">判断题 · 6</button>
-        <button type="button" class="qtab-btn" data-tab="mcq" role="tab">单选 · 3</button>
-        <button type="button" class="qtab-btn" data-tab="blank" role="tab">填空 · 4</button>
+        <button type="button" class="qtab-btn active" data-tab="tfng" role="tab">判断题 · 4</button><button type="button" class="qtab-btn" data-tab="mcq" role="tab">单选 · 3</button><button type="button" class="qtab-btn" data-tab="gapfill" role="tab">完成句子 · 2</button><button type="button" class="qtab-btn" data-tab="blank" role="tab">摘要填空 · 4</button>
         <span class="qprog" id="qprog">0 / 13</span>
       </div>
       
@@ -285,9 +283,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     </div>
     <div class="score"></div>
 
-      <div class="qtab-panel active" data-panel="tfng">
-        <div class="instruction">Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.</div>
-        
+      <div class="qtab-panel active" data-panel="tfng"><div class="instruction">Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.</div>
     <div class="q" id="q1" data-q="1" data-kind="tfng" data-ans="FALSE">
       <div class="qtext"><span class="qn">Q1</span>The writer believes that teachers should copy the approach taken in the first classroom.</div>
       <div class="tfng" data-q="1">
@@ -313,20 +309,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       </div></details>
     </div>
     <div class="q" id="q3" data-q="3" data-kind="tfng" data-ans="FALSE">
-      <div class="qtext"><span class="qn">Q3</span>Most of the 71 models counted in 2004 had been tested in carefully controlled studies.</div>
+      <div class="qtext"><span class="qn">Q3</span>A student who fills in a learning style questionnaire twice usually receives the same classification.</div>
       <div class="tfng" data-q="3">
-        <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
-      </div>
-      <details class="ans locked"><summary>答案与解析</summary><div class="body">
-        <div class="ansline"><span class="pill ok">FALSE</span><span class="lbl">定位</span> 段落 D</div>
-        <p><span class="lbl">原文依据：</span>“few of them peer-reviewed or based on well-designed studies”</p>
-        <p><span class="lbl">同义替换：</span>most … had been tested in carefully controlled studies ↔ few … based on well-designed studies</p>
-        <p><span class="lbl">干扰项分析：</span>few 与 most 直接对立，且「同行评审」这一条也未满足。绝对数量（71 种）容易让人误以为研究充分，其实数量多恰恰说明缺乏统一标准。</p>
-      </div></details>
-    </div>
-    <div class="q" id="q4" data-q="4" data-kind="tfng" data-ans="FALSE">
-      <div class="qtext"><span class="qn">Q4</span>A student who fills in a learning style questionnaire twice usually receives the same classification.</div>
-      <div class="tfng" data-q="4">
         <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
       </div>
       <details class="ans locked"><summary>答案与解析</summary><div class="body">
@@ -336,21 +320,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
         <p><span class="lbl">干扰项分析：</span>原文说自述风格会随时间变化，即前后不一致。选 TRUE 是把「偏好可能稳定」与「问卷能稳定测出」混为一谈——原文恰恰指出问卷测不出。</p>
       </div></details>
     </div>
-    <div class="q" id="q5" data-q="5" data-kind="tfng" data-ans="TRUE">
-      <div class="qtext"><span class="qn">Q5</span>The 2008 panel stated what evidence it would accept before judging the theory.</div>
-      <div class="tfng" data-q="5">
-        <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
-      </div>
-      <details class="ans locked"><summary>答案与解析</summary><div class="body">
-        <div class="ansline"><span class="pill ok">TRUE</span><span class="lbl">定位</span> 段落 G</div>
-        <p><span class="lbl">原文依据：</span>“set out in advance what would count as acceptable proof: … The claims did not hold.”</p>
-        <p><span class="lbl">同义替换：</span>stated … before judging ↔ set out in advance</p>
-        <p><span class="lbl">干扰项分析：</span>in advance 与 before judging 同义，后半句说明结论是「不成立」。这是雅思里典型的「程序句」，两个动作有先后顺序，不能颠倒成「先否定再找标准」。</p>
-      </div></details>
-    </div>
-    <div class="q" id="q6" data-q="6" data-kind="tfng" data-ans="NOT GIVEN">
-      <div class="qtext"><span class="qn">Q6</span>The senior leader gave the second teacher a lower rating than the first.</div>
-      <div class="tfng" data-q="6">
+    <div class="q" id="q4" data-q="4" data-kind="tfng" data-ans="NOT GIVEN">
+      <div class="qtext"><span class="qn">Q4</span>The senior leader gave the second teacher a lower rating than the first.</div>
+      <div class="tfng" data-q="4">
         <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
       </div>
       <details class="ans locked"><summary>答案与解析</summary><div class="body">
@@ -359,13 +331,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
         <p><span class="lbl">同义替换：</span>lower rating ↔ 原文对第二节课的评分完全没有提及</p>
         <p><span class="lbl">干扰项分析：</span>原文只给出了第一节课的评分，第二节是否有评分、评了多少，都没写，因此无法判断真伪。误选 FALSE 是把「作者认为第二节更好」当成了「督导也这么评」——作者的评价与督导的评分是两件事。</p>
       </div></details>
-    </div>
-      </div>
-      <div class="qtab-panel" data-panel="mcq">
-        <div class="instruction">Choose the best answer, A, B, C or D.</div>
-        
-    <div class="q" id="q7" data-q="7" data-kind="mcq" data-ans="C">
-      <div class="qtext"><span class="qn">Q7</span>According to paragraph D, why has learning styles theory proved so durable?</div>
+    </div></div><div class="qtab-panel" data-panel="mcq"><div class="instruction">Choose the best answer, A, B, C or D.</div>
+    <div class="q" id="q5" data-q="5" data-kind="mcq" data-ans="C">
+      <div class="qtext"><span class="qn">Q5</span>According to paragraph D, why has learning styles theory proved so durable?</div>
       <ul class="opts"><li data-k="A"><span class="k">A</span>Its predictions have been confirmed by large-scale classroom trials.</li><li data-k="B"><span class="k">B</span>The field is too young for reliable evidence to have accumulated.</li><li data-k="C"><span class="k">C</span>Many people earn their living from it, so there is little incentive to question it.</li><li data-k="D"><span class="k">D</span>Teachers are legally required to assess every student's style.</li></ul>
       <details class="ans locked"><summary>答案与解析</summary><div class="body">
         <div class="ansline"><span class="pill ok">C</span><span class="lbl">定位</span> 段落 D</div>
@@ -374,8 +342,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
         <p><span class="lbl">干扰项分析：</span>C 是辛克莱那句引语的直译式改写，并对应「成了一门产业」。A 与原文相反（无大规模试验支持）；B 与「五十年、71 种模型」矛盾；D 原文从未提到法律要求，属自造细节。</p>
       </div></details>
     </div>
-    <div class="q" id="q8" data-q="8" data-kind="mcq" data-ans="B">
-      <div class="qtext"><span class="qn">Q8</span>What did the 2016 experiment described in paragraph E show?</div>
+    <div class="q" id="q6" data-q="6" data-kind="mcq" data-ans="B">
+      <div class="qtext"><span class="qn">Q6</span>What did the 2016 experiment described in paragraph E show?</div>
       <ul class="opts"><li data-k="A"><span class="k">A</span>Learners perform best when material matches the style they were assigned.</li><li data-k="B"><span class="k">B</span>Learners' confidence rose in their preferred format while their results did not.</li><li data-k="C"><span class="k">C</span>Visual learners understood pictures better than verbal learners did.</li><li data-k="D"><span class="k">D</span>Questionnaires could not classify students as visual or verbal at all.</li></ul>
       <details class="ans locked"><summary>答案与解析</summary><div class="body">
         <div class="ansline"><span class="pill ok">B</span><span class="lbl">定位</span> 段落 E</div>
@@ -384,8 +352,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
         <p><span class="lbl">干扰项分析：</span>B 抓住了「信心升、成绩不升」这一反差。A 与结论相反；C 原文说两组成绩没有差别；D 说过头了——原文只说分类不可靠，没说完全无法分类。</p>
       </div></details>
     </div>
-    <div class="q" id="q9" data-q="9" data-kind="mcq" data-ans="C">
-      <div class="qtext"><span class="qn">Q9</span>Which statement best summarises the writer's recommendation in the final paragraph?</div>
+    <div class="q" id="q7" data-q="7" data-kind="mcq" data-ans="C">
+      <div class="qtext"><span class="qn">Q7</span>Which statement best summarises the writer's recommendation in the final paragraph?</div>
       <ul class="opts"><li data-k="A"><span class="k">A</span>Lessons should be designed around each student's preferred sense.</li><li data-k="B"><span class="k">B</span>Students should be allowed to choose how they study each topic.</li><li data-k="C"><span class="k">C</span>Teachers should treat students as individuals while teaching in ways that suit all learners.</li><li data-k="D"><span class="k">D</span>Tests should be abandoned because they measure performance rather than learning.</li></ul>
       <details class="ans locked"><summary>答案与解析</summary><div class="body">
         <div class="ansline"><span class="pill ok">C</span><span class="lbl">定位</span> 段落 H</div>
@@ -393,14 +361,25 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
         <p><span class="lbl">同义替换：</span>in ways that suit all learners ↔ build the teaching on what all learners share</p>
         <p><span class="lbl">干扰项分析：</span>C 保留了原文的两半：个体对待 + 共通规律，这正是作者所说的「悖论」。A 是他反对的做法；B 把「尊重个体」误读成「让学生自选方法」；D 与原文相反，原文主张把测验当作学习手段，而非取消。</p>
       </div></details>
-    </div>
+    </div></div><div class="qtab-panel" data-panel="gapfill"><div class="instruction">Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.</div>
+      <div class="q" id="q8" data-q="8" data-kind="blank" data-ans="models">
+        <div class="qtext"><span class="qn">Q8</span>Coffield's team counted 71 different <input class="blank" id="b8" data-q="8" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q8" data-ans="models"> of learning style, few of them supported by well-designed research.</div>
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">models</span><span class="lbl">定位</span> 段落 D</div>
+          <p><span class="lbl">原文依据：</span>“his team counted 71 different models of learning style”</p>
+          <p><span class="lbl">同义替换：</span>counted 71 different ___ ↔ 71 different models of learning style</p>
+          <p><span class="lbl">失分提醒：</span>空前是 different，填复数 models；别填 styles——原文说的是 models of learning style。</p>
+        </div></details>
       </div>
-      <div class="qtab-panel" data-panel="blank">
-        
-    <h3>Q10–Q13 摘要填空</h3>
-    <div class="instruction">Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.</div>
-    <div class="summarytext"><p>Research has repeatedly failed to support the theory. In 2008 a panel chaired by Harold Pashler first set out in advance what would count as acceptable <input class="blank" id="b10" data-q="10" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q10" data-ans="proof">, and the claims then failed to survive that test. Two years earlier, Krätzig and Arbuthnott had found no significant <input class="blank" id="b11" data-q="11" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q11" data-ans="correlation"> between matching instruction to a learner's preference and scores on standardised tests. Questionnaires are unreliable as well: because the answers are self-reported, a student's stated style may <input class="blank" id="b12" data-q="12" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q12" data-ans="vary"> from one month to the next. What matters more than any preference, the writer argues, is the <input class="blank" id="b13" data-q="13" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q13" data-ans="nature"> of the material being studied.</p></div>
-    
+      <div class="q" id="q9" data-q="9" data-kind="blank" data-ans="diet">
+        <div class="qtext"><span class="qn">Q9</span>Kirschner argues that liking certain foods says nothing about whether they make a good <input class="blank" id="b9" data-q="9" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q9" data-ans="diet">.</div>
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">diet</span><span class="lbl">定位</span> 段落 G</div>
+          <p><span class="lbl">原文依据：</span>“many people prefer sweet and salty food, but that is no reason to call it a good diet”</p>
+          <p><span class="lbl">同义替换：</span>make a good ___ ↔ call it a good diet</p>
+          <p><span class="lbl">失分提醒：</span>只填名词 diet；写 good diet 会因超词数被判错。</p>
+        </div></details>
+      </div></div><div class="qtab-panel" data-panel="blank"><div class="instruction">Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.</div><div class="summarytext"><p>Research has repeatedly failed to support the theory. In 2008 a panel chaired by Harold Pashler first set out in advance what would count as acceptable <input class="blank" id="b10" data-q="10" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q10" data-ans="proof">, and the claims then failed to survive that test. Two years earlier, Krätzig and Arbuthnott had found no significant <input class="blank" id="b11" data-q="11" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q11" data-ans="correlation"> between matching instruction to a learner's preference and scores on standardised tests. Questionnaires are unreliable as well: because the answers are self-reported, a student's stated style may <input class="blank" id="b12" data-q="12" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q12" data-ans="vary"> from one month to the next. What matters more than any preference, the writer argues, is the <input class="blank" id="b13" data-q="13" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q13" data-ans="nature"> of the material being studied.</p></div>
       <div class="q" id="q10" data-q="10" data-kind="blank" data-ans="proof">
         <div class="qtext"><span class="qn">Q10</span><span class="ctx">acceptable ______</span></div>
         <details class="ans locked"><summary>答案与解析</summary><div class="body">
@@ -436,8 +415,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
           <p><span class="lbl">同义替换：</span>the ___ of the material ↔ the nature of the material</p>
           <p><span class="lbl">失分提醒：</span>不要填 content 或 type：原文的对比结构是 the nature of the material vs the learner's taste，空格后已有 of the material，只有 nature 同时满足搭配与原文用词。</p>
         </div></details>
-      </div>
-      </div>
+      </div></div>
     </div>
   </aside>
   </div>

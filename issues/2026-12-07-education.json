@@ -79,15 +79,6 @@
       },
       {
         "n": 3,
-        "stmt": "Most of the 71 models counted in 2004 had been tested in carefully controlled studies.",
-        "ans": "FALSE",
-        "para": "D",
-        "ev": "few of them peer-reviewed or based on well-designed studies",
-        "syn": "most … had been tested in carefully controlled studies ↔ few … based on well-designed studies",
-        "why": "few 与 most 直接对立，且「同行评审」这一条也未满足。绝对数量（71 种）容易让人误以为研究充分，其实数量多恰恰说明缺乏统一标准。"
-      },
-      {
-        "n": 4,
         "stmt": "A student who fills in a learning style questionnaire twice usually receives the same classification.",
         "ans": "FALSE",
         "para": "F",
@@ -96,16 +87,7 @@
         "why": "原文说自述风格会随时间变化，即前后不一致。选 TRUE 是把「偏好可能稳定」与「问卷能稳定测出」混为一谈——原文恰恰指出问卷测不出。"
       },
       {
-        "n": 5,
-        "stmt": "The 2008 panel stated what evidence it would accept before judging the theory.",
-        "ans": "TRUE",
-        "para": "G",
-        "ev": "set out in advance what would count as acceptable proof: … The claims did not hold.",
-        "syn": "stated … before judging ↔ set out in advance",
-        "why": "in advance 与 before judging 同义，后半句说明结论是「不成立」。这是雅思里典型的「程序句」，两个动作有先后顺序，不能颠倒成「先否定再找标准」。"
-      },
-      {
-        "n": 6,
+        "n": 4,
         "stmt": "The senior leader gave the second teacher a lower rating than the first.",
         "ans": "NOT GIVEN",
         "para": "A",
@@ -116,7 +98,7 @@
     ],
     "mcq": [
       {
-        "n": 7,
+        "n": 5,
         "q": "According to paragraph D, why has learning styles theory proved so durable?",
         "opts": [
           "Its predictions have been confirmed by large-scale classroom trials.",
@@ -131,7 +113,7 @@
         "why": "C 是辛克莱那句引语的直译式改写，并对应「成了一门产业」。A 与原文相反（无大规模试验支持）；B 与「五十年、71 种模型」矛盾；D 原文从未提到法律要求，属自造细节。"
       },
       {
-        "n": 8,
+        "n": 6,
         "q": "What did the 2016 experiment described in paragraph E show?",
         "opts": [
           "Learners perform best when material matches the style they were assigned.",
@@ -146,7 +128,7 @@
         "why": "B 抓住了「信心升、成绩不升」这一反差。A 与结论相反；C 原文说两组成绩没有差别；D 说过头了——原文只说分类不可靠，没说完全无法分类。"
       },
       {
-        "n": 9,
+        "n": 7,
         "q": "Which statement best summarises the writer's recommendation in the final paragraph?",
         "opts": [
           "Lessons should be designed around each student's preferred sense.",
@@ -202,6 +184,29 @@
           "syn": "the ___ of the material ↔ the nature of the material",
           "note": "不要填 content 或 type：原文的对比结构是 the nature of the material vs the learner's taste，空格后已有 of the material，只有 nature 同时满足搭配与原文用词。",
           "ctx": "the ______ of the material"
+        }
+      ]
+    },
+    "gapfill": {
+      "intro": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+        {
+          "n": 8,
+          "stem": "Coffield's team counted 71 different [[8]] of learning style, few of them supported by well-designed research.",
+          "ans": "models",
+          "para": "D",
+          "ev": "his team counted 71 different models of learning style",
+          "syn": "counted 71 different ___ ↔ 71 different models of learning style",
+          "note": "空前是 different，填复数 models；别填 styles——原文说的是 models of learning style。"
+        },
+        {
+          "n": 9,
+          "stem": "Kirschner argues that liking certain foods says nothing about whether they make a good [[9]].",
+          "ans": "diet",
+          "para": "G",
+          "ev": "many people prefer sweet and salty food, but that is no reason to call it a good diet",
+          "syn": "make a good ___ ↔ call it a good diet",
+          "note": "只填名词 diet；写 good diet 会因超词数被判错。"
         }
       ]
     }

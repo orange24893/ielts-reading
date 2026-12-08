@@ -24,9 +24,10 @@ ISSUES = ROOT / "issues"
 EXERCISES = ROOT / "exercises"
 STATE = ROOT / "state.json"
 
-TOPICS = ["环境", "科技", "社会", "教育", "心理", "商业", "历史"]
+TOPICS = ["环境", "科技", "社会", "教育", "心理", "商业", "历史", "健康", "文化", "城市"]
 SLUG = {"环境": "environment", "科技": "technology", "社会": "society", "教育": "education",
-        "心理": "psychology", "商业": "business", "历史": "history"}
+        "心理": "psychology", "商业": "business", "历史": "history",
+        "健康": "health", "文化": "culture", "城市": "city"}
 
 CSS = """
 :root{
@@ -513,20 +514,59 @@ def render_summary(summary: dict) -> str:
           <p><span class="lbl">失分提醒：</span>{esc(it['note'])}</p>
         </div></details>
       </div>""" for it in summary["items"])
-    return f"""
-    <h3>Q{summary['items'][0]['n']}–Q{summary['items'][-1]['n']} 摘要填空</h3>
-    <div class="instruction">{esc(summary['intro'])}</div>
-    <div class="summarytext">{body}</div>
-    {blocks}"""
+    return f'<div class="summarytext">{body}</div>{blocks}'
 
+
+
+def render_gapfill(group: dict) -> str:
+    """句子完成：每条一个句子 + 一个空，空里填原文词。"""
+    out = []
+    for it in group["items"]:
+        n = it["n"]
+        stem = esc(it["stem"]).replace("[[%d]]" % n,
+            f'<input class="blank" id="b{n}" data-q="{n}" inputmode="text" '
+            f'autocomplete="off" spellcheck="false" aria-label="Q{n}" '
+            f'data-ans="{esc(it["ans"])}">')
+        out.append(f"""
+      <div class="q" id="q{n}" data-q="{n}" data-kind="blank" data-ans="{esc(it['ans'])}">
+        <div class="qtext"><span class="qn">Q{n}</span>{stem}</div>
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">{esc(it['ans'])}</span><span class="lbl">定位</span> 段落 {esc(it['para'])}</div>
+          <p><span class="lbl">原文依据：</span>“{esc(it['ev'])}”</p>
+          <p><span class="lbl">同义替换：</span>{esc(it['syn'])}</p>
+          <p><span class="lbl">失分提醒：</span>{esc(it['note'])}</p>
+        </div></details>
+      </div>""")
+    return "".join(out)
 
 
 def render(issue: dict, siblings: list[dict] | None = None) -> str:
     src = issue["source"]
     wc = word_count(issue)
-    tfng = "".join(render_question_block(q) for q in issue["questions"]["tfng"])
-    mcq = "".join(render_mcq(q) for q in issue["questions"]["mcq"])
-    summary = render_summary(issue["questions"]["summary"])
+    qd = issue["questions"]
+    panels = []
+    if qd.get("tfng"):
+        panels.append(("tfng", "判断题",
+                       "Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.",
+                       "".join(render_question_block(q) for q in qd["tfng"]), len(qd["tfng"])))
+    if qd.get("mcq"):
+        panels.append(("mcq", "单选", "Choose the best answer, A, B, C or D.",
+                       "".join(render_mcq(q) for q in qd["mcq"]), len(qd["mcq"])))
+    if qd.get("gapfill"):
+        panels.append(("gapfill", "完成句子", qd["gapfill"]["intro"],
+                       render_gapfill(qd["gapfill"]), len(qd["gapfill"]["items"])))
+    if qd.get("summary"):
+        panels.append(("blank", "摘要填空", qd["summary"]["intro"],
+                       render_summary(qd["summary"]), len(qd["summary"]["items"])))
+    total_q = sum(pn[4] for pn in panels)
+    types_label = " · ".join(pn[1] for pn in panels)
+    tabs_html = "".join(
+        f'<button type="button" class="qtab-btn{" active" if i == 0 else ""}" data-tab="{k}" role="tab">{label} · {n}</button>'
+        for i, (k, label, _inst, _html, n) in enumerate(panels))
+    panels_html = "".join(
+        f'<div class="qtab-panel{" active" if i == 0 else ""}" data-panel="{k}">'
+        f'<div class="instruction">{esc(inst)}</div>{html}</div>'
+        for i, (k, _label, inst, html, _n) in enumerate(panels))
 
     passage = "".join(
         f'<p data-id="{p["id"]}">{esc(p["en"])}</p>'
@@ -600,8 +640,8 @@ def render(issue: dict, siblings: list[dict] | None = None) -> str:
     <span class="tag">{esc(issue['topic'])}</span>
     <span class="tag plain">{esc(issue['difficulty'])}</span>
     <span class="tag plain">{wc} 词</span>
-    <span class="tag plain">13 题 · 建议 {issue.get('minutes', 20)} 分钟</span>
-    <span class="tag plain">TRUE/FALSE/NOT GIVEN · 单选 · 摘要填空</span>
+    <span class="tag plain">{total_q} 题 · 建议 {issue.get('minutes', 20)} 分钟</span>
+    <span class="tag plain">{types_label}</span>
   </div>
   <div class="srcbox">
     <b>来源：</b><a href="{esc(src['url'])}" target="_blank" rel="noopener">{esc(src['outlet'])} — “{esc(src['headline'])}”</a>
@@ -627,23 +667,11 @@ def render(issue: dict, siblings: list[dict] | None = None) -> str:
     <div class="collabel">题目 · 13 道</div>
     <div class="qpanel">
       <div class="qtabbar" role="tablist">
-        <button type="button" class="qtab-btn active" data-tab="tfng" role="tab">判断题 · 6</button>
-        <button type="button" class="qtab-btn" data-tab="mcq" role="tab">单选 · 3</button>
-        <button type="button" class="qtab-btn" data-tab="blank" role="tab">填空 · 4</button>
-        <span class="qprog" id="qprog">0 / 13</span>
+        {tabs_html}
+        <span class="qprog" id="qprog">0 / {total_q}</span>
       </div>
       {QUIZBAR}
-      <div class="qtab-panel active" data-panel="tfng">
-        <div class="instruction">Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.</div>
-        {tfng}
-      </div>
-      <div class="qtab-panel" data-panel="mcq">
-        <div class="instruction">Choose the best answer, A, B, C or D.</div>
-        {mcq}
-      </div>
-      <div class="qtab-panel" data-panel="blank">
-        {summary}
-      </div>
+      {panels_html}
     </div>
   </aside>
   </div>
