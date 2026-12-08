@@ -159,6 +159,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 .savedhint.on{opacity:1}
 .qtab-panel{display:none}
 .qtab-panel.active{display:block}
+.legacybar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:#fff8e8;border:1px solid #f0dfb8;
+ color:#8a6a1f;border-radius:9px;padding:9px 11px;margin:0 0 12px;font:500 12.5px/1.5 -apple-system,"Microsoft YaHei",sans-serif}
+.legacybar button{font:600 12px/1 -apple-system,"Microsoft YaHei",sans-serif;border:1px solid #e3cf9c;background:#fff;
+ color:#8a6a1f;border-radius:7px;padding:6px 10px;cursor:pointer}
+.legacybar button:hover{background:#fffdf6;border-color:#d9c07f}
 @media (min-width:1000px){
   .work-grid{display:grid;grid-template-columns:minmax(0,1fr) 396px;gap:26px;align-items:start}
   .col-q{position:sticky;top:54px;max-height:calc(100vh - 76px);overflow-y:auto;overscroll-behavior:contain;padding-bottom:8px}
@@ -286,6 +291,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     </div>
     <div class="score"></div>
 
+      <div class="legacybar" id="legacybar" hidden></div>
       <div class="qtab-panel active" data-panel="tfng"><div class="instruction">Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.</div>
     <div class="q" id="q1" data-q="1" data-kind="tfng" data-ans="FALSE">
       <div class="qtext"><span class="qn">Q1</span>Hatshepsut's sculptors showed her as a man because she had taken power by force.</div>
@@ -760,6 +766,61 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     });
   });
 
+  // 旧版存储键的作答（我用过两版键名），能捞就捞
+  function legacyCandidates(){
+    var found = [];
+    try {
+      for (var i = 0; i < localStorage.length; i++){
+        var k = localStorage.key(i);
+        var base = 'ielts-answers-' + date;
+        if (!k || (k !== base && k.indexOf(base + '-') !== 0)) continue;
+        if (k === KEY || /-(graded|snap|tab)$/.test(k)) continue;
+        var raw = localStorage.getItem(k);
+        if (!raw || raw === '{}') continue;
+        var obj = null;
+        try { obj = JSON.parse(raw); } catch(e){ continue; }
+        if (!obj) continue;
+        var valid = {};
+        qBlocks.forEach(function(q){
+          var v = obj[q.dataset.q];
+          var vb = obj['b' + q.dataset.q];
+          if (v != null && String(v).trim() !== '') valid[q.dataset.q] = v;
+          if (vb != null && String(vb).trim() !== '') valid['b' + q.dataset.q] = vb;
+        });
+        if (Object.keys(valid).length) found.push({ key: k, vals: valid });
+      }
+    } catch(e){}
+    return found;
+  }
+
+  function offerLegacy(){
+    var bar = document.getElementById('legacybar');
+    if (!bar) return;
+    var found = legacyCandidates();
+    if (!found.length) return;
+    var merged = {}, n = 0;
+    found.sort(function(a, b){ return a.key.length - b.key.length; });
+    found.forEach(function(f){
+      Object.keys(f.vals).forEach(function(k){ if (!(k in merged)){ merged[k] = f.vals[k]; } });
+    });
+    n = Object.keys(merged).length;
+    if (!n) return;
+    bar.hidden = false;
+    bar.innerHTML = '<span>找到一份旧版作答记录（' + n + ' 条），要恢复吗？恢复后仍需重新点「交卷批改」。</span>' +
+      '<button type="button" data-legacy="restore">恢复</button>' +
+      '<button type="button" data-legacy="dismiss">忽略</button>';
+    bar._merged = merged;
+    bar.addEventListener('click', function(ev){
+      var b = ev.target.closest('[data-legacy]');
+      if (!b) return;
+      if (b.dataset.legacy === 'dismiss'){ bar.hidden = true; return; }
+      var m = bar._merged || {};
+      Object.keys(m).forEach(function(k){ state[k] = m[k]; });
+      save(); apply(); bar.hidden = true;
+      flashHint('已恢复 ' + Object.keys(m).length + ' 条');
+    });
+  }
+
   // 侧边目录开合（窄屏）
   var tgl = document.getElementById('sidetoggle'), ovl = document.getElementById('overlay'), scl = document.getElementById('sideclose');
   if (tgl) tgl.addEventListener('click', function(){ document.body.classList.toggle('side-open'); });
@@ -786,6 +847,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       if (v != null && String(v).trim() !== '') n++;
     });
     if (n > 0) flashHint('已恢复 ' + n + ' 条作答');
+    else offerLegacy();
   })();
   // 刷新后恢复「已批改」状态
   try { if (localStorage.getItem(GKEY) === '1') grade(true); } catch(e){}
