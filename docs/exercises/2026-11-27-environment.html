@@ -155,6 +155,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 .qtab-btn:hover{border-color:var(--accent);color:var(--accent)}
 .qtab-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
 .qprog{margin-left:auto;font:600 12px/1 -apple-system,sans-serif;color:var(--muted)}
+.savedhint{font:600 11.5px/1 -apple-system,"Microsoft YaHei",sans-serif;color:var(--ok);opacity:0;transition:opacity .2s}
+.savedhint.on{opacity:1}
 .qtab-panel{display:none}
 .qtab-panel.active{display:block}
 @media (min-width:1000px){
@@ -272,6 +274,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     <div class="qpanel">
       <div class="qtabbar" role="tablist">
         <button type="button" class="qtab-btn active" data-tab="tfng" role="tab">判断题 · 6</button><button type="button" class="qtab-btn" data-tab="mcq" role="tab">单选 · 3</button><button type="button" class="qtab-btn" data-tab="blank" role="tab">摘要填空 · 4</button>
+        <span class="savedhint" id="savedhint"></span>
         <span class="qprog" id="qprog">0 / 13</span>
       </div>
       
@@ -577,7 +580,17 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   try { state = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e){ state = {}; }
   var qBlocks = Array.prototype.slice.call(document.querySelectorAll('.q[data-q]'));
 
-  function save(){ try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e){} }
+  function save(){
+    try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e){}
+    flashHint('已保存 ✓');
+  }
+  function flashHint(text){
+    var el = document.getElementById('savedhint');
+    if (!el) return;
+    el.textContent = text; el.classList.add('on');
+    clearTimeout(el._t);
+    el._t = setTimeout(function(){ el.classList.remove('on'); }, 1800);
+  }
   function norm(s){ return String(s || '').toLowerCase().replace(/\s+/g,' ').replace(/[.,;:!?"'\u2019()]/g,'').trim(); }
 
   function isGraded(){ try { return localStorage.getItem(GKEY) === '1'; } catch(e){ return false; } }
@@ -772,6 +785,14 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   try { var savedTab = localStorage.getItem(KEY + '-tab'); if (savedTab) showTab(savedTab); } catch(e){}
 
   apply();
+  (function(){
+    var cur = answersNow(), n = 0;
+    qBlocks.forEach(function(q){
+      var v = q.dataset.kind === 'blank' ? cur['b' + q.dataset.q] : cur[q.dataset.q];
+      if (v != null && String(v).trim() !== '') n++;
+    });
+    if (n > 0) flashHint('已恢复 ' + n + ' 条作答');
+  })();
   // 刷新后恢复「已批改」状态
   try { if (localStorage.getItem(GKEY) === '1') grade(true); } catch(e){}
 })();
