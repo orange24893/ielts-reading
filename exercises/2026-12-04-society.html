@@ -12,7 +12,7 @@
   color-scheme: only light;
   --bg:#ffffff; --card:#ffffff; --ink:#17202b; --muted:#5d6b7c; --line:#e3e8ee;
   --accent:#2f6f8f; --accent-soft:#eaf3f8; --warn:#b4562f; --ok:#2e7d5b; --bad:#b3453b;
-  --radius:14px; --maxw:820px;
+  --radius:14px; --maxw:1240px;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;background:#ffffff}
@@ -142,6 +142,27 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   .passage p[data-id]::before{width:20px;margin-left:-26px;font-size:13px}
   .card{padding:16px 15px}
 }
+/* ---------- 原文 + 题目 双栏 ---------- */
+.work-grid{display:block}
+.collabel{font:700 12px/1.4 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ letter-spacing:.1em;text-transform:uppercase;color:#8b98a8;margin:0 0 8px}
+.qpanel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px 16px;
+ box-shadow:0 1px 2px rgba(16,24,40,.04),0 1px 3px rgba(16,24,40,.05)}
+.qtabbar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding-bottom:10px;margin:0 0 12px;
+ border-bottom:1px solid var(--line)}
+.qtab-btn{font:600 12.5px/1 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;padding:7px 11px;
+ border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);cursor:pointer}
+.qtab-btn:hover{border-color:var(--accent);color:var(--accent)}
+.qtab-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.qprog{margin-left:auto;font:600 12px/1 -apple-system,sans-serif;color:var(--muted)}
+.qtab-panel{display:none}
+.qtab-panel.active{display:block}
+@media (min-width:1000px){
+  .work-grid{display:grid;grid-template-columns:minmax(0,1fr) 396px;gap:26px;align-items:start}
+  .col-q{position:sticky;top:54px;max-height:calc(100vh - 76px);overflow-y:auto;overscroll-behavior:contain;padding-bottom:8px}
+}
+@media print{ .col-q{position:static;max-height:none;overflow:visible} .qtab-panel{display:block!important} }
+
 /* ---------- 侧边目录 ---------- */
 .shell{display:block}
 .side{background:#fff;border-right:1px solid var(--line);padding:18px 14px 20px;
@@ -161,14 +182,14 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  font-size:12.5px;color:var(--muted);text-decoration:none}
 .side-foot:hover{color:var(--accent)}
 .overlay{display:none}
-.sidetoggle{display:none;border:1px solid var(--line);background:#fff;color:var(--muted);
+.sidetoggle{display:none;white-space:nowrap;flex:0 0 auto;border:1px solid var(--line);background:#fff;color:var(--muted);
  font:600 12.5px/1 -apple-system,"Segoe UI",sans-serif;border-radius:999px;padding:5px 11px;cursor:pointer;margin-right:4px}
-@media (min-width:1100px){
-  .shell{display:grid;grid-template-columns:252px minmax(0,1fr);align-items:start}
+@media (min-width:1440px){
+  .shell{display:grid;grid-template-columns:240px minmax(0,1fr);align-items:start}
   .side{position:sticky;top:0;height:100vh}
   .wrap{margin:0 auto}
 }
-@media (max-width:1099px){
+@media (max-width:1439px){
   .sidetoggle{display:inline-block}
   .side{position:fixed;left:0;top:0;bottom:0;width:80vw;max-width:310px;z-index:60;
    transform:translateX(-102%);transition:transform .22s ease;box-shadow:0 0 30px rgba(18,28,40,.12)}
@@ -235,20 +256,27 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 
 <nav class="toc"><div class="inner">
   <button class="sidetoggle" id="sidetoggle" type="button" aria-label="打开目录">☰ 目录</button>
-  <a href="#passage">原文</a><a href="#questions">题目</a><a href="#vocab">重点词汇</a>
+  <a href="#work">原文 · 题目</a><a href="#vocab">重点词汇</a>
   <a href="#sentences">长难句</a><a href="#synonyms">同义替换表</a><a href="#plan">今日流程</a>
 </div></nav>
 
-<section id="passage">
-  <h2>一 · 英文原文（段落 A–H，译文可展开）</h2>
-  <div class="card passage"><p data-id="A">In the fifteenth century BCE, Hatshepsut took the Egyptian throne and ruled as a woman in a king's regalia. Within a few years her sculptors were carving her as a male pharaoh, false beard included. The pressure came from the throne itself: because kingship admitted no female form, she could be accepted only if she were represented as a man. For some fifteen years she governed alongside her stepson, Thutmose III, in an office that men had occupied almost exclusively. After her death he set about unmaking her reign: her name was chiselled from temple walls, her statues broken and buried in pits or reused as building material. For more than three thousand years she was almost absent from the record, until nineteenth-century scholars learned to read her cartouches. The damage was selective, falling only on images and inscriptions in which she appeared as king.</p><details class="zh"><summary>译文 · 段落 A</summary><div class="body">公元前十五世纪，哈特谢普苏特登上埃及王位，以女性之身穿着法老的礼服统治。几年之内，她的雕刻师就把她刻成了男性法老，还加上了假胡须。压力来自王位本身：因为王权不容许女性形象，她只有被表现为男人才能被接受。她与继子图特摩斯三世共同执政约十五年，占据着一个几乎只由男性担任的位置。她死后，他开始抹去她的统治：她的名字被从神庙墙壁上凿掉，雕像被砸毁、埋进坑里或当作建筑材料再利用。三千多年里，她几乎从记载中消失，直到十九世纪的学者学会解读她的象形文字名圈。破坏是有选择的，只针对她以国王身份出现的图像和铭文。</div></details><p data-id="B">This should not surprise us. Wherever societies have kept records, and wherever anthropologists have worked, those who hold formal authority have been overwhelmingly male: the chief, the president, the chief executive. The pattern persists. At the start of 2026, women were head of state or government in only 28 of the world's roughly 195 countries, and more than a hundred of those countries had never had a woman in either role. In the same year, fewer than one in ten companies in the S&amp;P 500 had a female chief executive, and women ran just 11 per cent of Fortune 500 companies.</p><details class="zh"><summary>译文 · 段落 B</summary><div class="body">这样的对待并不令人意外。凡是社会留下记录的地方，凡是人类学家做过田野的地方，掌握正式权威的人绝大多数是男性：酋长、总统、首席执行官。这一模式延续至今。2026 年初，在全球约 195 个国家中，只有 28 个国家的元首或政府首脑是女性，而其中一百多个国家从未有过女性担任这两种职务中的任何一种。同年，标普 500 公司中由女性担任首席执行官的不及十分之一，女性只掌管财富 500 强企业的 11%。</div></details><p data-id="C">One familiar explanation is aptitude. Philosophers from Aristotle to Schopenhauer argued that women could not rule, and the argument has not died. In 2005 Lawrence Summers, then president of Harvard, blamed 'issues of intrinsic aptitude' for the shortage of women in senior science posts. In 2017 the Google engineer James Damore made a similar case, claiming that women were underrepresented in technical leadership because their psychological traits differed. Such arguments treat women's absence as a fact about women, and so obscure a simpler possibility: leadership has been defined in ways that reward qualities coded as male. That is why the few women who reach the top of politics — Hillary Clinton, Ellen Johnson Sirleaf, Margaret Thatcher, Jacinda Ardern — are scrutinised so intensely.</p><details class="zh"><summary>译文 · 段落 C</summary><div class="body">一种常见的解释是天资。从亚里士多德到叔本华，哲学家们主张女性缺乏统治能力，这一论调至今未消。2005 年，时任哈佛大学校长的劳伦斯·萨默斯把女性在科学高级职位上的稀少归咎于所谓的「内在天资问题」。2017 年，谷歌工程师詹姆斯·达莫尔提出类似说法，称女性在技术领导层中占比偏低是因为心理特质不同。这类论证把女性的缺席当成关于女性的事实，因而掩盖了一个更简单的可能：领导力本身被定义成偏袒那些被归为男性的品质。正因如此，少数登上政治顶端的女性——希拉里·克林顿、埃伦·约翰逊·瑟利夫、玛格丽特·撒切尔、杰辛达·阿德恩——才会受到如此密集的审视。</div></details><p data-id="D">Centuries of male rule have shaped what people expect. Disproportionate weight is given to the commanding, solitary figure: the conquering general, the successful chief executive, the 'broad-shouldered' statesman. When people feel threatened, voters reliably prefer candidates who display 'masculine' traits such as dominance and assertiveness, qualities that long structured human status hierarchies. In some settings a dominant style has served groups well and come to be treated as the default. The question is whether it still serves us, and what happens when a crisis cannot be settled by command or coercion.</p><details class="zh"><summary>译文 · 段落 D</summary><div class="body">几个世纪的男性统治塑造了人们的期待。那种发号施令、独自担当的形象被赋予过重的分量：征服者的将军、成功的首席执行官、「宽肩膀」的政治家。当人们感到受威胁时，选民总是更青睐表现出「男性化」特质——如支配性与强势——的候选人，而这些特质长期塑造着人类的社会等级。在某些情境下，支配型风格确实对群体有益，因而被视为默认。问题在于，它是否仍然适用于我们；当一场危机无法靠命令或强制解决时，又会发生什么。</div></details><p data-id="E">Leadership takes far more forms than this fixation suggests. Searching ethnographic archives, the author assembled a database of more than a thousand descriptions of leaders from 59 non-industrial societies, ranging from politically leaderless bands to chiefdoms and early states. The comparison is risky, yet it is revealing: every society faces the same problem of how a group should organise itself to meet the demands it faces. The answers vary with ecology, group size, how much wealth can be stored or defended, and how members are related to one another.</p><details class="zh"><summary>译文 · 段落 E</summary><div class="body">事实上，领导的形式远比这种执念所暗示的丰富。作者检索民族志档案，建立了一个包含 59 个非工业社会、一千多条领导者描述的数据库，范围从政治上没有首领的群体，一直到酋邦和早期国家。这种比较有风险，却很能说明问题：每个社会都面对同一个问题——一个群体应当如何组织起来，去应对它所面临的要求？答案则随生态、群体规模、可储存或可守卫的财富多少，以及成员之间的亲属关系而变化。</div></details><p data-id="F">In 2001 the anthropologist Joseph Henrich and the psychologist Francisco Gil-White proposed two routes to influence. Dominance works through coercion and intimidation; it is ancient, shared with other social mammals, and rests on fear. Prestige works through respect for valued skills and prosocial behaviour; it is more distinctly human, leading by example and expertise. Either route can be taken by anyone. Yet in the author's data, male leaders relied on prestige more often than on dominance. Men's prestige tends to rest on conspicuous skills, such as securing scarce resources or defending territory, while women's is usually earned behind the scenes, through care, mediation and holding communities together. Women's authority commonly appears in health, conflict resolution and family management; it often builds late in life, over decades, and is sustained by social position and expertise rather than force.</p><details class="zh"><summary>译文 · 段落 F</summary><div class="body">2001 年，人类学家约瑟夫·亨里奇与心理学家弗朗西斯科·吉尔-怀特提出两条获得影响力的路径。支配依靠强制与恐吓，是一种古老的策略，与其他社会性哺乳动物共有，建立在恐惧之上。声望则依靠人们对其珍视的技能与亲社会行为的尊重，更具人类特色，通过以身作则和专业能力来引领。两条路径任何人都可以走。然而在作者的数据中，男性领导者依靠声望多于依靠支配。男性的声望往往建立在显眼的技能上，比如获取稀缺资源或保卫领地；女性的声望则通常在幕后赢得，靠照料、调解以及把社群维系在一起的工作。女性的权威常见于健康、冲突调解和家族事务；它往往在人生较晚阶段、历经数十年才建立起来，靠社会位置与专业能力而非武力维持。</div></details><p data-id="G">Dominant leadership works by making people fall in line; it punishes those who take more than their share. Our most serious problems now offer nobody to punish. Climate change, pandemics and declining trust cross borders and occur at scales no authority can monitor. Compliance has to be given, not coerced: a government cannot force millions of people to stay at home during an epidemic, it can only persuade. A study of 177 countries covering the first 21 months of COVID-19 found that trust in government and in other people was more closely associated with lower infection rates than healthcare capacity or pandemic preparation. The authors estimated that global infections would have been 40 per cent lower if every country had matched Denmark's level of interpersonal trust. Building trust and explaining complex risk are precisely the skills the ethnographic record credits to women. Some studies also report better public health outcomes in countries and US states led by women, though critics ask whether such correlations are spurious.</p><details class="zh"><summary>译文 · 段落 G</summary><div class="body">支配型领导的运作方式是让人服从，惩罚那些多占便宜的人。而我们眼下最严重的问题，找不到可以惩罚的对象。气候变化、流行病与信任衰退，跨越国界，其规模之大没有任何权威能够监控。服从必须是被给予的，而不能被强制：政府无法强迫数百万人居家，只能说服。一项覆盖 177 个国家、横跨新冠疫情前 21 个月的研究发现，对政府和对他人信任程度较高的地方，感染率更低，其关联比医疗能力或防疫准备更强。作者估计，如果所有国家都达到丹麦那样高的人际信任水平，全球感染会减少 40%。建立信任、解释复杂风险，正是民族志记录归于女性的技能。也有研究显示，由女性领导的国家和美国一些州公共卫生结果更好，尽管批评者质疑这类相关性是否只是虚假相关。</div></details><p data-id="H">History offers examples. Lillian Wald, born in 1867, trained as a nurse, moved into a New York tenement district to treat patients at home, and coined the phrase 'public health nurse'. During the influenza pandemic of 1918 she coordinated a citywide response from the Henry Street Settlement, mapping cases, dividing the city into nursing districts, deploying nurses and volunteers, and pressing donors for money. The historian Nancy Bristow argues that the disaster raised the standing of women through nursing while male-dominated medicine struggled. In the 1950s Annie Dodge Wauneka chaired the health committee of the Navajo Tribal Council, broadcasting in Navajo and building trust in hospitals. In September 1918 President Wilson urged the Senate to pass the suffrage amendment, citing women's wartime service. In each case leadership arrived by an unconventional route — public health, caregiving, community work — and widened what the word could mean.</p><details class="zh"><summary>译文 · 段落 H</summary><div class="body">历史提供了例证。莉莲·沃尔德 1867 年出生，受训成为护士后搬进纽约的廉租公寓区，到病人家中诊治，并创造了「公共卫生护士」这一说法。1918 年流感大流行期间，她以亨利街社区中心为基地协调全市应对：标绘病例，把城市划分为护理片区，调配护士与志愿者，并向捐款人筹钱。历史学家南希·布里斯托认为，这场灾难经由护理行业提升了女性的地位，而当时以男性为主的医学界正陷入困境。1950 年代，安妮·道奇·沃尼卡主持纳瓦霍部落委员会的健康委员会，用纳瓦霍语广播，并在医院中建立信任。1918 年 9 月，威尔逊总统敦促参议院通过赋予女性投票权的修正案，理由正是女性在战时的服务。每一次，领导力都是经由非常规路径——公共卫生、照护、社区工作——到来的，并因此拓宽了「领导」一词的含义。</div></details></div>
-</section>
-
-<section id="questions">
-  <h2>二 · 题目 13 道</h2>
-  <div class="card">
-    <div class="instruction">选完 13 题后点「交卷批改」：当场判分，错题的解析会自动展开。答案记在本机，刷新不会丢。</div>
-    
+<section id="work">
+  <h2>一 · 原文与题目（左边读、右边做）</h2>
+  <div class="work-grid">
+  <div class="col-passage">
+    <div class="collabel">原文 · 段落 A–H</div>
+    <div class="card passage"><p data-id="A">In the fifteenth century BCE, Hatshepsut took the Egyptian throne and ruled as a woman in a king's regalia. Within a few years her sculptors were carving her as a male pharaoh, false beard included. The pressure came from the throne itself: because kingship admitted no female form, she could be accepted only if she were represented as a man. For some fifteen years she governed alongside her stepson, Thutmose III, in an office that men had occupied almost exclusively. After her death he set about unmaking her reign: her name was chiselled from temple walls, her statues broken and buried in pits or reused as building material. For more than three thousand years she was almost absent from the record, until nineteenth-century scholars learned to read her cartouches. The damage was selective, falling only on images and inscriptions in which she appeared as king.</p><details class="zh"><summary>译文 · 段落 A</summary><div class="body">公元前十五世纪，哈特谢普苏特登上埃及王位，以女性之身穿着法老的礼服统治。几年之内，她的雕刻师就把她刻成了男性法老，还加上了假胡须。压力来自王位本身：因为王权不容许女性形象，她只有被表现为男人才能被接受。她与继子图特摩斯三世共同执政约十五年，占据着一个几乎只由男性担任的位置。她死后，他开始抹去她的统治：她的名字被从神庙墙壁上凿掉，雕像被砸毁、埋进坑里或当作建筑材料再利用。三千多年里，她几乎从记载中消失，直到十九世纪的学者学会解读她的象形文字名圈。破坏是有选择的，只针对她以国王身份出现的图像和铭文。</div></details><p data-id="B">This should not surprise us. Wherever societies have kept records, and wherever anthropologists have worked, those who hold formal authority have been overwhelmingly male: the chief, the president, the chief executive. The pattern persists. At the start of 2026, women were head of state or government in only 28 of the world's roughly 195 countries, and more than a hundred of those countries had never had a woman in either role. In the same year, fewer than one in ten companies in the S&amp;P 500 had a female chief executive, and women ran just 11 per cent of Fortune 500 companies.</p><details class="zh"><summary>译文 · 段落 B</summary><div class="body">这样的对待并不令人意外。凡是社会留下记录的地方，凡是人类学家做过田野的地方，掌握正式权威的人绝大多数是男性：酋长、总统、首席执行官。这一模式延续至今。2026 年初，在全球约 195 个国家中，只有 28 个国家的元首或政府首脑是女性，而其中一百多个国家从未有过女性担任这两种职务中的任何一种。同年，标普 500 公司中由女性担任首席执行官的不及十分之一，女性只掌管财富 500 强企业的 11%。</div></details><p data-id="C">One familiar explanation is aptitude. Philosophers from Aristotle to Schopenhauer argued that women could not rule, and the argument has not died. In 2005 Lawrence Summers, then president of Harvard, blamed 'issues of intrinsic aptitude' for the shortage of women in senior science posts. In 2017 the Google engineer James Damore made a similar case, claiming that women were underrepresented in technical leadership because their psychological traits differed. Such arguments treat women's absence as a fact about women, and so obscure a simpler possibility: leadership has been defined in ways that reward qualities coded as male. That is why the few women who reach the top of politics — Hillary Clinton, Ellen Johnson Sirleaf, Margaret Thatcher, Jacinda Ardern — are scrutinised so intensely.</p><details class="zh"><summary>译文 · 段落 C</summary><div class="body">一种常见的解释是天资。从亚里士多德到叔本华，哲学家们主张女性缺乏统治能力，这一论调至今未消。2005 年，时任哈佛大学校长的劳伦斯·萨默斯把女性在科学高级职位上的稀少归咎于所谓的「内在天资问题」。2017 年，谷歌工程师詹姆斯·达莫尔提出类似说法，称女性在技术领导层中占比偏低是因为心理特质不同。这类论证把女性的缺席当成关于女性的事实，因而掩盖了一个更简单的可能：领导力本身被定义成偏袒那些被归为男性的品质。正因如此，少数登上政治顶端的女性——希拉里·克林顿、埃伦·约翰逊·瑟利夫、玛格丽特·撒切尔、杰辛达·阿德恩——才会受到如此密集的审视。</div></details><p data-id="D">Centuries of male rule have shaped what people expect. Disproportionate weight is given to the commanding, solitary figure: the conquering general, the successful chief executive, the 'broad-shouldered' statesman. When people feel threatened, voters reliably prefer candidates who display 'masculine' traits such as dominance and assertiveness, qualities that long structured human status hierarchies. In some settings a dominant style has served groups well and come to be treated as the default. The question is whether it still serves us, and what happens when a crisis cannot be settled by command or coercion.</p><details class="zh"><summary>译文 · 段落 D</summary><div class="body">几个世纪的男性统治塑造了人们的期待。那种发号施令、独自担当的形象被赋予过重的分量：征服者的将军、成功的首席执行官、「宽肩膀」的政治家。当人们感到受威胁时，选民总是更青睐表现出「男性化」特质——如支配性与强势——的候选人，而这些特质长期塑造着人类的社会等级。在某些情境下，支配型风格确实对群体有益，因而被视为默认。问题在于，它是否仍然适用于我们；当一场危机无法靠命令或强制解决时，又会发生什么。</div></details><p data-id="E">Leadership takes far more forms than this fixation suggests. Searching ethnographic archives, the author assembled a database of more than a thousand descriptions of leaders from 59 non-industrial societies, ranging from politically leaderless bands to chiefdoms and early states. The comparison is risky, yet it is revealing: every society faces the same problem of how a group should organise itself to meet the demands it faces. The answers vary with ecology, group size, how much wealth can be stored or defended, and how members are related to one another.</p><details class="zh"><summary>译文 · 段落 E</summary><div class="body">事实上，领导的形式远比这种执念所暗示的丰富。作者检索民族志档案，建立了一个包含 59 个非工业社会、一千多条领导者描述的数据库，范围从政治上没有首领的群体，一直到酋邦和早期国家。这种比较有风险，却很能说明问题：每个社会都面对同一个问题——一个群体应当如何组织起来，去应对它所面临的要求？答案则随生态、群体规模、可储存或可守卫的财富多少，以及成员之间的亲属关系而变化。</div></details><p data-id="F">In 2001 the anthropologist Joseph Henrich and the psychologist Francisco Gil-White proposed two routes to influence. Dominance works through coercion and intimidation; it is ancient, shared with other social mammals, and rests on fear. Prestige works through respect for valued skills and prosocial behaviour; it is more distinctly human, leading by example and expertise. Either route can be taken by anyone. Yet in the author's data, male leaders relied on prestige more often than on dominance. Men's prestige tends to rest on conspicuous skills, such as securing scarce resources or defending territory, while women's is usually earned behind the scenes, through care, mediation and holding communities together. Women's authority commonly appears in health, conflict resolution and family management; it often builds late in life, over decades, and is sustained by social position and expertise rather than force.</p><details class="zh"><summary>译文 · 段落 F</summary><div class="body">2001 年，人类学家约瑟夫·亨里奇与心理学家弗朗西斯科·吉尔-怀特提出两条获得影响力的路径。支配依靠强制与恐吓，是一种古老的策略，与其他社会性哺乳动物共有，建立在恐惧之上。声望则依靠人们对其珍视的技能与亲社会行为的尊重，更具人类特色，通过以身作则和专业能力来引领。两条路径任何人都可以走。然而在作者的数据中，男性领导者依靠声望多于依靠支配。男性的声望往往建立在显眼的技能上，比如获取稀缺资源或保卫领地；女性的声望则通常在幕后赢得，靠照料、调解以及把社群维系在一起的工作。女性的权威常见于健康、冲突调解和家族事务；它往往在人生较晚阶段、历经数十年才建立起来，靠社会位置与专业能力而非武力维持。</div></details><p data-id="G">Dominant leadership works by making people fall in line; it punishes those who take more than their share. Our most serious problems now offer nobody to punish. Climate change, pandemics and declining trust cross borders and occur at scales no authority can monitor. Compliance has to be given, not coerced: a government cannot force millions of people to stay at home during an epidemic, it can only persuade. A study of 177 countries covering the first 21 months of COVID-19 found that trust in government and in other people was more closely associated with lower infection rates than healthcare capacity or pandemic preparation. The authors estimated that global infections would have been 40 per cent lower if every country had matched Denmark's level of interpersonal trust. Building trust and explaining complex risk are precisely the skills the ethnographic record credits to women. Some studies also report better public health outcomes in countries and US states led by women, though critics ask whether such correlations are spurious.</p><details class="zh"><summary>译文 · 段落 G</summary><div class="body">支配型领导的运作方式是让人服从，惩罚那些多占便宜的人。而我们眼下最严重的问题，找不到可以惩罚的对象。气候变化、流行病与信任衰退，跨越国界，其规模之大没有任何权威能够监控。服从必须是被给予的，而不能被强制：政府无法强迫数百万人居家，只能说服。一项覆盖 177 个国家、横跨新冠疫情前 21 个月的研究发现，对政府和对他人信任程度较高的地方，感染率更低，其关联比医疗能力或防疫准备更强。作者估计，如果所有国家都达到丹麦那样高的人际信任水平，全球感染会减少 40%。建立信任、解释复杂风险，正是民族志记录归于女性的技能。也有研究显示，由女性领导的国家和美国一些州公共卫生结果更好，尽管批评者质疑这类相关性是否只是虚假相关。</div></details><p data-id="H">History offers examples. Lillian Wald, born in 1867, trained as a nurse, moved into a New York tenement district to treat patients at home, and coined the phrase 'public health nurse'. During the influenza pandemic of 1918 she coordinated a citywide response from the Henry Street Settlement, mapping cases, dividing the city into nursing districts, deploying nurses and volunteers, and pressing donors for money. The historian Nancy Bristow argues that the disaster raised the standing of women through nursing while male-dominated medicine struggled. In the 1950s Annie Dodge Wauneka chaired the health committee of the Navajo Tribal Council, broadcasting in Navajo and building trust in hospitals. In September 1918 President Wilson urged the Senate to pass the suffrage amendment, citing women's wartime service. In each case leadership arrived by an unconventional route — public health, caregiving, community work — and widened what the word could mean.</p><details class="zh"><summary>译文 · 段落 H</summary><div class="body">历史提供了例证。莉莲·沃尔德 1867 年出生，受训成为护士后搬进纽约的廉租公寓区，到病人家中诊治，并创造了「公共卫生护士」这一说法。1918 年流感大流行期间，她以亨利街社区中心为基地协调全市应对：标绘病例，把城市划分为护理片区，调配护士与志愿者，并向捐款人筹钱。历史学家南希·布里斯托认为，这场灾难经由护理行业提升了女性的地位，而当时以男性为主的医学界正陷入困境。1950 年代，安妮·道奇·沃尼卡主持纳瓦霍部落委员会的健康委员会，用纳瓦霍语广播，并在医院中建立信任。1918 年 9 月，威尔逊总统敦促参议院通过赋予女性投票权的修正案，理由正是女性在战时的服务。每一次，领导力都是经由非常规路径——公共卫生、照护、社区工作——到来的，并因此拓宽了「领导」一词的含义。</div></details></div>
+  </div>
+  <aside class="col-q" id="questions">
+    <div class="collabel">题目 · 13 道</div>
+    <div class="qpanel">
+      <div class="qtabbar" role="tablist">
+        <button type="button" class="qtab-btn active" data-tab="tfng" role="tab">判断题 · 6</button>
+        <button type="button" class="qtab-btn" data-tab="mcq" role="tab">单选 · 3</button>
+        <button type="button" class="qtab-btn" data-tab="blank" role="tab">填空 · 4</button>
+        <span class="qprog" id="qprog">0 / 13</span>
+      </div>
+      
     <div class="quizbar">
       <button type="button" class="primary" data-action="grade">交卷批改</button>
       <button type="button" class="ghost" data-action="reset">重做</button>
@@ -257,9 +285,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     </div>
     <div class="score"></div>
 
-    <h3>Q1–Q6 判断题</h3>
-    <div class="instruction">Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.</div>
-    
+      <div class="qtab-panel active" data-panel="tfng">
+        <div class="instruction">Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.</div>
+        
     <div class="q" id="q1" data-q="1" data-kind="tfng" data-ans="FALSE">
       <div class="qtext"><span class="qn">Q1</span>Hatshepsut's sculptors showed her as a man because she had taken power by force.</div>
       <div class="tfng" data-q="1">
@@ -332,9 +360,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
         <p><span class="lbl">干扰项分析：</span>原文说的是「有研究报告」「相关性」，并明确提到批评者质疑是否虚假相关，因此「毫无疑问地证明」与原文冲突。若只看到前半句就选 TRUE，正是被绝对化措辞骗了。</p>
       </div></details>
     </div>
-    <h3>Q7–Q9 单项选择</h3>
-    <div class="instruction">Choose the best answer, A, B, C or D.</div>
-    
+      </div>
+      <div class="qtab-panel" data-panel="mcq">
+        <div class="instruction">Choose the best answer, A, B, C or D.</div>
+        
     <div class="q" id="q7" data-q="7" data-kind="mcq" data-ans="A">
       <div class="qtext"><span class="qn">Q7</span>Why does the writer consider the aptitude explanation weak?</div>
       <ul class="opts"><li data-k="A"><span class="k">A</span>It mistakes a pattern created by how leadership is defined for a quality of women themselves.</li><li data-k="B"><span class="k">B</span>It depends on philosophers whose views are no longer taken seriously by anyone.</li><li data-k="C"><span class="k">C</span>Summers and Damore offered no evidence at all for the claims they made.</li><li data-k="D"><span class="k">D</span>Women are now as well qualified as men for senior posts in science and engineering.</li></ul>
@@ -365,7 +394,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
         <p><span class="lbl">干扰项分析：</span>C 对应「没有人可以惩罚，所以只能靠自愿服从」。A 原文未比较权力大小；B 与「跨越任何单一国家的边界」相反；D 与「古老的策略、与其他社会性哺乳动物共有」相反。</p>
       </div></details>
     </div>
-    
+      </div>
+      <div class="qtab-panel" data-panel="blank">
+        
     <h3>Q10–Q13 摘要填空</h3>
     <div class="instruction">Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.</div>
     <div class="summarytext"><p>In the societies the author examined, women's influence was generally based on social position and <input class="blank" id="b10" data-q="10" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q10" data-ans="expertise"> rather than on physical force. The dominance route, by contrast, depends on coercion and <input class="blank" id="b11" data-q="11" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q11" data-ans="intimidation"> and is very old in evolutionary terms. Because present-day threats cannot be contained by punishment, governments must rely on public trust: in one study of 177 countries, trust was more closely linked to lower infection rates than healthcare <input class="blank" id="b12" data-q="12" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q12" data-ans="capacity"> was. History shows a similar pattern. Women gained authority through caregiving and public health, and in 1918 Woodrow Wilson cited women's wartime <input class="blank" id="b13" data-q="13" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q13" data-ans="service"> when he asked the Senate to approve votes for women.</p></div>
@@ -406,20 +437,14 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
           <p><span class="lbl">失分提醒：</span>原文 wartime service 是名词短语，空格在 wartime 之后，只填 service。不要填 suffrage——那是修正案的名字，不是威尔逊引用的理由。</p>
         </div></details>
       </div>
-    
-    <div class="quizbar">
-      <button type="button" class="primary" data-action="grade">交卷批改</button>
-      <button type="button" class="ghost" data-action="reset">重做</button>
-      <button type="button" class="ghost" data-action="unlock">直接看全部解析</button>
-      <button type="button" class="ghost" data-action="copy">复制答案记录</button>
+      </div>
     </div>
-    <div class="score"></div>
-
+  </aside>
   </div>
 </section>
 
 <section id="vocab">
-  <h2>三 · 重点词汇 14 个</h2>
+  <h2>二 · 重点词汇 14 个</h2>
   <div class="vgrid">
       <div class="v">
         <div><span class="w">regalia</span><span class="ipa">/rɪˈɡeɪliə/</span></div>
@@ -508,7 +533,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 </section>
 
 <section id="sentences">
-  <h2>四 · 长难句解析</h2>
+  <h2>三 · 长难句解析</h2>
   <div class="card">
       <div class="sent">
         <div class="en">Because kingship admitted no female form, she could be accepted only if she were represented as a man.</div>
@@ -537,7 +562,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 </section>
 
 <section id="synonyms">
-  <h2>五 · 同义替换表</h2>
+  <h2>四 · 同义替换表</h2>
   <div class="card" style="overflow-x:auto">
     <table><thead><tr><th>原文表达</th><th>题目常见替换</th><th>中文释义</th></tr></thead>
     <tbody><tr><td>could be accepted only if she were represented as a man</td><td>her sculptors showed her as a man because the office allowed no female form</td><td>因制度不容女性形象而被表现为男性</td></tr><tr><td>the damage was selective, falling only on images … in which she appeared as king</td><td>only images presenting her as pharaoh were destroyed</td><td>只破坏她以国王身份出现的图像</td></tr><tr><td>fewer than one in ten … had a female chief executive</td><td>fewer than 10 per cent were run by a woman</td><td>不到十分之一由女性执掌</td></tr><tr><td>more than a hundred of those countries had never had a woman in either role</td><td>over 100 countries have never been led by a woman</td><td>一百多个国家从未有女性担任元首或政府首脑</td></tr><tr><td>ranging from politically leaderless bands to chiefdoms and early states</td><td>societies without chiefs as well as those with them</td><td>范围从无首领群体到酋邦</td></tr><tr><td>treat women's absence as a fact about women</td><td>mistake a pattern for a quality of women themselves</td><td>把模式当成女性自身的属性</td></tr><tr><td>leadership has been defined in ways that reward qualities coded as male</td><td>the very idea of leadership favours male-coded traits</td><td>领导力的定义偏袒男性化特质</td></tr><tr><td>two routes to influence</td><td>two different ways of coming to influence others</td><td>获得影响力的两条路径</td></tr><tr><td>Dominance works through coercion and intimidation</td><td>the dominance route depends on coercion and intimidation</td><td>支配依靠强制与恐吓</td></tr><tr><td>is sustained by social position and expertise rather than force</td><td>was based on social position and expertise, not physical force</td><td>靠社会位置与专业能力而非武力</td></tr><tr><td>offer nobody to punish … Compliance has to be given, not coerced</td><td>cannot be solved by punishment, so cooperation must be voluntary</td><td>无可惩罚对象，只能靠自愿合作</td></tr><tr><td>more closely associated with lower infection rates than healthcare capacity</td><td>trust mattered more than healthcare capacity</td><td>信任比医疗能力更关键</td></tr><tr><td>critics ask whether such correlations are spurious</td><td>research has not established the link beyond doubt</td><td>相关性是否虚假仍受质疑</td></tr><tr><td>citing women's wartime service</td><td>on the grounds of women's wartime service</td><td>以女性战时服务为由</td></tr></tbody></table>
@@ -545,7 +570,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 </section>
 
 <section id="plan">
-  <h2>六 · 今日学习流程</h2>
+  <h2>五 · 今日学习流程</h2>
   <div class="card"><ol class="check"><li>先用 20 分钟做完 13 题，不查词、不看译文；判断题写完把依据段落标在题号旁。</li><li>对答案只记对错，不给错题找理由；把错题分成「定位错」「替换没认出」「逻辑判反」三类。</li><li>逐题读解析，重点看「同义替换」一行：这一期的高频替换是 appeared as king ↔ presented her as pharaoh、be given ↔ voluntary、associated with ↔ linked to。</li><li>展开 A–H 译文对照重读，只精读你定位错的那一段，把该段的转折词（however / yet / while / though）圈出来。</li><li>过一遍 14 个词汇，每个词跟读例句一遍，再用 dominance / prestige / compliance 各造一句和文章主题相关的句子。</li><li>最后 5 分钟遮住同义替换表右栏，只看原文表达回忆题目说法；回忆不出的那三行抄进生词本。</li></ol></div>
 </section>
 
@@ -602,6 +627,17 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       var v = cur['b' + inp.dataset.q];
       if (v != null && inp.value !== v) inp.value = v;
     });
+    updateProg();
+  }
+
+  function updateProg(){
+    var cur = answersNow(), n = 0;
+    qBlocks.forEach(function(q){
+      var v = q.dataset.kind === 'blank' ? cur['b' + q.dataset.q] : cur[q.dataset.q];
+      if (v != null && String(v).trim() !== '') n++;
+    });
+    var el = document.getElementById('qprog');
+    if (el) el.textContent = n + ' / ' + qBlocks.length;
   }
 
   function mark(q, ok, got, ans){
@@ -647,7 +683,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     });
     try { localStorage.setItem(GKEY, '1'); } catch(e){}
     lockUI(true);
-    if (!silent) window.scrollTo({ top: document.getElementById('questions').offsetTop - 40, behavior: 'smooth' });
+    if (!silent && window.innerWidth < 1000) window.scrollTo({ top: document.getElementById('questions').offsetTop - 40, behavior: 'smooth' });
   }
 
   function reset(){
@@ -713,7 +749,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     if (e.target.matches && e.target.matches('input.blank')){
       state['b' + e.target.dataset.q] = e.target.value;
       e.target.classList.remove('ok','bad');
-      save();
+      save(); updateProg();
     }
   });
 
@@ -732,6 +768,18 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   if (tgl) tgl.addEventListener('click', function(){ document.body.classList.toggle('side-open'); });
   if (ovl) ovl.addEventListener('click', function(){ document.body.classList.remove('side-open'); });
   if (scl) scl.addEventListener('click', function(){ document.body.classList.remove('side-open'); });
+
+  // 题型标签页
+  var tabBtns = Array.prototype.slice.call(document.querySelectorAll('.qtab-btn'));
+  function showTab(name){
+    tabBtns.forEach(function(b){ b.classList.toggle('active', b.dataset.tab === name); });
+    Array.prototype.forEach.call(document.querySelectorAll('.qtab-panel'), function(pn){
+      pn.classList.toggle('active', pn.dataset.panel === name);
+    });
+    try { localStorage.setItem(KEY + '-tab', name); } catch(e){}
+  }
+  tabBtns.forEach(function(b){ b.addEventListener('click', function(){ showTab(b.dataset.tab); }); });
+  try { var savedTab = localStorage.getItem(KEY + '-tab'); if (savedTab) showTab(savedTab); } catch(e){}
 
   apply();
   // 刷新后恢复「已批改」状态

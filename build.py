@@ -33,7 +33,7 @@ CSS = """
   color-scheme: only light;
   --bg:#ffffff; --card:#ffffff; --ink:#17202b; --muted:#5d6b7c; --line:#e3e8ee;
   --accent:#2f6f8f; --accent-soft:#eaf3f8; --warn:#b4562f; --ok:#2e7d5b; --bad:#b3453b;
-  --radius:14px; --maxw:820px;
+  --radius:14px; --maxw:1240px;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;background:#ffffff}
@@ -163,6 +163,27 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   .passage p[data-id]::before{width:20px;margin-left:-26px;font-size:13px}
   .card{padding:16px 15px}
 }
+/* ---------- 原文 + 题目 双栏 ---------- */
+.work-grid{display:block}
+.collabel{font:700 12px/1.4 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ letter-spacing:.1em;text-transform:uppercase;color:#8b98a8;margin:0 0 8px}
+.qpanel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px 16px;
+ box-shadow:0 1px 2px rgba(16,24,40,.04),0 1px 3px rgba(16,24,40,.05)}
+.qtabbar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding-bottom:10px;margin:0 0 12px;
+ border-bottom:1px solid var(--line)}
+.qtab-btn{font:600 12.5px/1 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;padding:7px 11px;
+ border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);cursor:pointer}
+.qtab-btn:hover{border-color:var(--accent);color:var(--accent)}
+.qtab-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.qprog{margin-left:auto;font:600 12px/1 -apple-system,sans-serif;color:var(--muted)}
+.qtab-panel{display:none}
+.qtab-panel.active{display:block}
+@media (min-width:1000px){
+  .work-grid{display:grid;grid-template-columns:minmax(0,1fr) 396px;gap:26px;align-items:start}
+  .col-q{position:sticky;top:54px;max-height:calc(100vh - 76px);overflow-y:auto;overscroll-behavior:contain;padding-bottom:8px}
+}
+@media print{ .col-q{position:static;max-height:none;overflow:visible} .qtab-panel{display:block!important} }
+
 /* ---------- 侧边目录 ---------- */
 .shell{display:block}
 .side{background:#fff;border-right:1px solid var(--line);padding:18px 14px 20px;
@@ -182,14 +203,14 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  font-size:12.5px;color:var(--muted);text-decoration:none}
 .side-foot:hover{color:var(--accent)}
 .overlay{display:none}
-.sidetoggle{display:none;border:1px solid var(--line);background:#fff;color:var(--muted);
+.sidetoggle{display:none;white-space:nowrap;flex:0 0 auto;border:1px solid var(--line);background:#fff;color:var(--muted);
  font:600 12.5px/1 -apple-system,"Segoe UI",sans-serif;border-radius:999px;padding:5px 11px;cursor:pointer;margin-right:4px}
-@media (min-width:1100px){
-  .shell{display:grid;grid-template-columns:252px minmax(0,1fr);align-items:start}
+@media (min-width:1440px){
+  .shell{display:grid;grid-template-columns:240px minmax(0,1fr);align-items:start}
   .side{position:sticky;top:0;height:100vh}
   .wrap{margin:0 auto}
 }
-@media (max-width:1099px){
+@media (max-width:1439px){
   .sidetoggle{display:inline-block}
   .side{position:fixed;left:0;top:0;bottom:0;width:80vw;max-width:310px;z-index:60;
    transform:translateX(-102%);transition:transform .22s ease;box-shadow:0 0 30px rgba(18,28,40,.12)}
@@ -256,6 +277,17 @@ JS = """
       var v = cur['b' + inp.dataset.q];
       if (v != null && inp.value !== v) inp.value = v;
     });
+    updateProg();
+  }
+
+  function updateProg(){
+    var cur = answersNow(), n = 0;
+    qBlocks.forEach(function(q){
+      var v = q.dataset.kind === 'blank' ? cur['b' + q.dataset.q] : cur[q.dataset.q];
+      if (v != null && String(v).trim() !== '') n++;
+    });
+    var el = document.getElementById('qprog');
+    if (el) el.textContent = n + ' / ' + qBlocks.length;
   }
 
   function mark(q, ok, got, ans){
@@ -301,7 +333,7 @@ JS = """
     });
     try { localStorage.setItem(GKEY, '1'); } catch(e){}
     lockUI(true);
-    if (!silent) window.scrollTo({ top: document.getElementById('questions').offsetTop - 40, behavior: 'smooth' });
+    if (!silent && window.innerWidth < 1000) window.scrollTo({ top: document.getElementById('questions').offsetTop - 40, behavior: 'smooth' });
   }
 
   function reset(){
@@ -367,7 +399,7 @@ JS = """
     if (e.target.matches && e.target.matches('input.blank')){
       state['b' + e.target.dataset.q] = e.target.value;
       e.target.classList.remove('ok','bad');
-      save();
+      save(); updateProg();
     }
   });
 
@@ -386,6 +418,18 @@ JS = """
   if (tgl) tgl.addEventListener('click', function(){ document.body.classList.toggle('side-open'); });
   if (ovl) ovl.addEventListener('click', function(){ document.body.classList.remove('side-open'); });
   if (scl) scl.addEventListener('click', function(){ document.body.classList.remove('side-open'); });
+
+  // 题型标签页
+  var tabBtns = Array.prototype.slice.call(document.querySelectorAll('.qtab-btn'));
+  function showTab(name){
+    tabBtns.forEach(function(b){ b.classList.toggle('active', b.dataset.tab === name); });
+    Array.prototype.forEach.call(document.querySelectorAll('.qtab-panel'), function(pn){
+      pn.classList.toggle('active', pn.dataset.panel === name);
+    });
+    try { localStorage.setItem(KEY + '-tab', name); } catch(e){}
+  }
+  tabBtns.forEach(function(b){ b.addEventListener('click', function(){ showTab(b.dataset.tab); }); });
+  try { var savedTab = localStorage.getItem(KEY + '-tab'); if (savedTab) showTab(savedTab); } catch(e){}
 
   apply();
   // 刷新后恢复「已批改」状态
@@ -568,43 +612,55 @@ def render(issue: dict, siblings: list[dict] | None = None) -> str:
 
 <nav class="toc"><div class="inner">
   <button class="sidetoggle" id="sidetoggle" type="button" aria-label="打开目录">☰ 目录</button>
-  <a href="#passage">原文</a><a href="#questions">题目</a><a href="#vocab">重点词汇</a>
+  <a href="#work">原文 · 题目</a><a href="#vocab">重点词汇</a>
   <a href="#sentences">长难句</a><a href="#synonyms">同义替换表</a><a href="#plan">今日流程</a>
 </div></nav>
 
-<section id="passage">
-  <h2>一 · 英文原文（段落 A–H，译文可展开）</h2>
-  <div class="card passage">{passage}</div>
-</section>
-
-<section id="questions">
-  <h2>二 · 题目 13 道</h2>
-  <div class="card">
-    <div class="instruction">选完 13 题后点「交卷批改」：当场判分，错题的解析会自动展开。答案记在本机，刷新不会丢。</div>
-    {QUIZBAR}
-    <h3>Q1–Q6 判断题</h3>
-    <div class="instruction">Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.</div>
-    {tfng}
-    <h3>Q7–Q9 单项选择</h3>
-    <div class="instruction">Choose the best answer, A, B, C or D.</div>
-    {mcq}
-    {summary}
-    {QUIZBAR}
+<section id="work">
+  <h2>一 · 原文与题目（左边读、右边做）</h2>
+  <div class="work-grid">
+  <div class="col-passage">
+    <div class="collabel">原文 · 段落 A–H</div>
+    <div class="card passage">{passage}</div>
+  </div>
+  <aside class="col-q" id="questions">
+    <div class="collabel">题目 · 13 道</div>
+    <div class="qpanel">
+      <div class="qtabbar" role="tablist">
+        <button type="button" class="qtab-btn active" data-tab="tfng" role="tab">判断题 · 6</button>
+        <button type="button" class="qtab-btn" data-tab="mcq" role="tab">单选 · 3</button>
+        <button type="button" class="qtab-btn" data-tab="blank" role="tab">填空 · 4</button>
+        <span class="qprog" id="qprog">0 / 13</span>
+      </div>
+      {QUIZBAR}
+      <div class="qtab-panel active" data-panel="tfng">
+        <div class="instruction">Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.</div>
+        {tfng}
+      </div>
+      <div class="qtab-panel" data-panel="mcq">
+        <div class="instruction">Choose the best answer, A, B, C or D.</div>
+        {mcq}
+      </div>
+      <div class="qtab-panel" data-panel="blank">
+        {summary}
+      </div>
+    </div>
+  </aside>
   </div>
 </section>
 
 <section id="vocab">
-  <h2>三 · 重点词汇 {len(issue['vocab'])} 个</h2>
+  <h2>二 · 重点词汇 {len(issue['vocab'])} 个</h2>
   <div class="vgrid">{vocab}</div>
 </section>
 
 <section id="sentences">
-  <h2>四 · 长难句解析</h2>
+  <h2>三 · 长难句解析</h2>
   <div class="card">{sents}</div>
 </section>
 
 <section id="synonyms">
-  <h2>五 · 同义替换表</h2>
+  <h2>四 · 同义替换表</h2>
   <div class="card" style="overflow-x:auto">
     <table><thead><tr><th>原文表达</th><th>题目常见替换</th><th>中文释义</th></tr></thead>
     <tbody>{synrows}</tbody></table>
@@ -612,7 +668,7 @@ def render(issue: dict, siblings: list[dict] | None = None) -> str:
 </section>
 
 <section id="plan">
-  <h2>六 · 今日学习流程</h2>
+  <h2>五 · 今日学习流程</h2>
   <div class="card"><ol class="check">{checklist}</ol></div>
 </section>
 

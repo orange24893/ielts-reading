@@ -12,7 +12,7 @@
   color-scheme: only light;
   --bg:#ffffff; --card:#ffffff; --ink:#17202b; --muted:#5d6b7c; --line:#e3e8ee;
   --accent:#2f6f8f; --accent-soft:#eaf3f8; --warn:#b4562f; --ok:#2e7d5b; --bad:#b3453b;
-  --radius:14px; --maxw:820px;
+  --radius:14px; --maxw:1240px;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;background:#ffffff}
@@ -142,6 +142,27 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   .passage p[data-id]::before{width:20px;margin-left:-26px;font-size:13px}
   .card{padding:16px 15px}
 }
+/* ---------- 原文 + 题目 双栏 ---------- */
+.work-grid{display:block}
+.collabel{font:700 12px/1.4 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ letter-spacing:.1em;text-transform:uppercase;color:#8b98a8;margin:0 0 8px}
+.qpanel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px 16px;
+ box-shadow:0 1px 2px rgba(16,24,40,.04),0 1px 3px rgba(16,24,40,.05)}
+.qtabbar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding-bottom:10px;margin:0 0 12px;
+ border-bottom:1px solid var(--line)}
+.qtab-btn{font:600 12.5px/1 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;padding:7px 11px;
+ border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);cursor:pointer}
+.qtab-btn:hover{border-color:var(--accent);color:var(--accent)}
+.qtab-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.qprog{margin-left:auto;font:600 12px/1 -apple-system,sans-serif;color:var(--muted)}
+.qtab-panel{display:none}
+.qtab-panel.active{display:block}
+@media (min-width:1000px){
+  .work-grid{display:grid;grid-template-columns:minmax(0,1fr) 396px;gap:26px;align-items:start}
+  .col-q{position:sticky;top:54px;max-height:calc(100vh - 76px);overflow-y:auto;overscroll-behavior:contain;padding-bottom:8px}
+}
+@media print{ .col-q{position:static;max-height:none;overflow:visible} .qtab-panel{display:block!important} }
+
 /* ---------- 侧边目录 ---------- */
 .shell{display:block}
 .side{background:#fff;border-right:1px solid var(--line);padding:18px 14px 20px;
@@ -161,14 +182,14 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  font-size:12.5px;color:var(--muted);text-decoration:none}
 .side-foot:hover{color:var(--accent)}
 .overlay{display:none}
-.sidetoggle{display:none;border:1px solid var(--line);background:#fff;color:var(--muted);
+.sidetoggle{display:none;white-space:nowrap;flex:0 0 auto;border:1px solid var(--line);background:#fff;color:var(--muted);
  font:600 12.5px/1 -apple-system,"Segoe UI",sans-serif;border-radius:999px;padding:5px 11px;cursor:pointer;margin-right:4px}
-@media (min-width:1100px){
-  .shell{display:grid;grid-template-columns:252px minmax(0,1fr);align-items:start}
+@media (min-width:1440px){
+  .shell{display:grid;grid-template-columns:240px minmax(0,1fr);align-items:start}
   .side{position:sticky;top:0;height:100vh}
   .wrap{margin:0 auto}
 }
-@media (max-width:1099px){
+@media (max-width:1439px){
   .sidetoggle{display:inline-block}
   .side{position:fixed;left:0;top:0;bottom:0;width:80vw;max-width:310px;z-index:60;
    transform:translateX(-102%);transition:transform .22s ease;box-shadow:0 0 30px rgba(18,28,40,.12)}
@@ -235,20 +256,27 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 
 <nav class="toc"><div class="inner">
   <button class="sidetoggle" id="sidetoggle" type="button" aria-label="打开目录">☰ 目录</button>
-  <a href="#passage">原文</a><a href="#questions">题目</a><a href="#vocab">重点词汇</a>
+  <a href="#work">原文 · 题目</a><a href="#vocab">重点词汇</a>
   <a href="#sentences">长难句</a><a href="#synonyms">同义替换表</a><a href="#plan">今日流程</a>
 </div></nav>
 
-<section id="passage">
-  <h2>一 · 英文原文（段落 A–H，译文可展开）</h2>
-  <div class="card passage"><p data-id="A">Picture two English classrooms. In the first, the teacher has planned a lesson on Macbeth around her students' individual learning styles. The class has been tested and sits in three groups: the visual learners work from a character diagram and a map of the play's locations on tablets, the auditory learners listen to a recorded production with sound effects, and the kinaesthetic learners act out the battles with props. Everyone is busy, the room hums, and a senior leader who looks in awards the lesson top marks. In the second room the desks face the front and there are no devices. The teacher simply explains a scene while the class reads it, asks probing questions, quizzes the class on last week's material, models an answer, and then has everyone write a paragraph in silence.</p><details class="zh"><summary>译文 · 段落 A</summary><div class="body">设想两间英语教室。第一间里，老师围绕学生各自的学习风格设计了一堂《麦克白》。全班先做过测试，然后分成三组：视觉型学习者用平板看人物关系图和剧中的地点地图，听觉型学习者听一段带音效的广播剧录音，动觉型学习者拿着道具把几场战斗演出来。人人都在忙，教室里一片嗡嗡声，一位推门进来的教研组长当场给这堂课打了最高分。第二间教室里，课桌一律朝前，没有任何电子设备。老师只是一边带全班读，一边讲解某一场戏，提出需要思考的问题，就上周的内容做一次小测验，示范一个答案，然后让所有人安静地写一段话。</div></details><p data-id="B">Most teachers and parents would prefer the first room. It looks modern, considerate and informed by evidence, whereas the second looks like a relic — 'chalk and talk', a hangover from the nineteenth century. The judgement is exactly backwards. Learning styles theory holds that people take in information mainly through a visual, auditory or kinaesthetic channel, and that teaching should therefore be matched to each student's channel, an assumption researchers call the meshing hypothesis. Its grip on the profession is extraordinary. A 2012 study found that more than nine in ten teachers believed students learn best when material arrives in their preferred style; a systematic review in 2020 reported that 95.4 per cent of trainee teachers agreed.</p><details class="zh"><summary>译文 · 段落 B</summary><div class="body">多数教师和家长会更喜欢第一间教室。它显得现代、体贴，而且似乎有证据支持；第二间则像个老古董——「粉笔加讲授」，十九世纪留下来的东西。这个判断恰好反了。学习风格理论认为，人主要通过视觉、听觉或动觉通道接收信息，因此教学应当与每个学生的通道相匹配，研究者把这一假设称为「匹配假说」。它在教育界的影响非同寻常。2012 年的一项研究发现，九成以上的教师相信，当材料以学生偏好的风格呈现时学习效果最好；2020 年的一项系统综述则报告，95.4% 的师范生持同样看法。</div></details><p data-id="C">The idea has deep roots. Hippocrates sorted people into four temperaments, and Rousseau argued in Émile (1762) that education should begin from the child's own interests rather than from books, a view carried forward by Pestalozzi and Montessori. In the twentieth century, personality psychology supplied the vocabulary of 'styles': Jung's types, Allport's 'cognitive style', Thorndike's attempt to treat the mind as a measurable mechanism. The phrase 'learning styles' entered the literature in the 1950s through Herbert Thelen; David Kolb's inventory divided learners into four types in the 1970s; Walter Barbe's VAK model, later popularised by Neil Fleming as VARK, supplied the version that reached classrooms; and Howard Gardner's theory of multiple intelligences lent the whole enterprise further scientific colour.</p><details class="zh"><summary>译文 · 段落 C</summary><div class="body">这一观念根子很深。希波克拉底把人分成四种气质，卢梭在《爱弥儿》（1762）中主张教育应从儿童自己的兴趣出发，而不是从书本出发，这一看法由裴斯泰洛齐和蒙台梭利继承下来。到二十世纪，人格心理学提供了「风格」这套词汇：荣格的类型说、奥尔波特的「认知风格」、桑代克把心智当作可测量机制的努力。「学习风格」这个说法在 1950 年代经由赫伯特·塞伦进入文献；1970 年代科尔布的量表把学习者分成四类；沃尔特·巴布的 VAK 模型后来被尼尔·弗莱明以 VARK 之名推广，成为真正进入课堂的版本；霍华德·加德纳的多元智能理论又给这整套东西添了一层科学色彩。</div></details><p data-id="D">By the end of the century the theory had become an industry. When Frank Coffield reviewed the literature in 2004, his team counted 71 different models of learning style, supported by a mass of articles, websites and conference papers, few of them peer-reviewed or based on well-designed studies. One American institute will certify you as a practitioner of its own instrument for $1,895 and recognises seven perceptual styles, including the olfactory learner, who is said to learn best through smell and taste. The persistence is easier to explain than the science. As Upton Sinclair observed in 1934, it is hard to make someone understand something when his salary depends on his not understanding it.</p><details class="zh"><summary>译文 · 段落 D</summary><div class="body">到二十世纪末，这套理论已经成了一门产业。2004 年弗兰克·科菲尔德梳理相关文献时，团队数出 71 种不同的学习风格模型，背后是一大批论文、网站和会议论文，其中很少有经过同行评审、或建立在设计良好的研究之上的。美国有一家机构只要交 1895 美元，就能把你认证为该机构自有量表的施测者，它还承认七种「感知风格」，包括据称「靠嗅觉和味觉学得最好」的嗅觉型学习者。它的延续比它的科学更容易解释。正如厄普顿·辛克莱 1934 年所说：要让一个人理解某件事是很难的，如果他的薪水正取决于他不理解它。</div></details><p data-id="E">The first serious problem is validity. At best these instruments measure a preference, not a style, and a preference does not predict understanding. In a 2016 experiment, students classed as visual learners studied material presented as pictures or as words, and students classed as verbal learners did the same. The visual group felt more confident with pictures and the verbal group felt more confident with words, yet neither group actually performed better in the format that supposedly suited it. The nature of the material matters far more than the learner's taste: a map teaches the geography of Africa better than a recording does, and hearing Spanish spoken teaches pronunciation better than any hands-on game.</p><details class="zh"><summary>译文 · 段落 E</summary><div class="body">第一个严重问题是效度。这些工具充其量测到的是一种偏好，而不是一种风格，而偏好并不能预测理解。2016 年的一项实验里，被归为视觉型的学习者分别以图片和文字形式学习材料，被归为言语型的学习者也做同样的处理。视觉组用图片时更有信心，言语组用文字时更有信心，可两组在「 supposedly 适合自己的」形式下，实际成绩都没有更好。材料的性质远比学习者的口味重要：讲非洲地理，一张地图胜过一段录音；学西班牙语发音，听人说出来胜过任何动手游戏。</div></details><p data-id="F">The second problem is that the categories cannot be measured consistently. Steven Stahl compared learning style questionnaires to fortune-telling: the statements are specific enough to sound meaningful and vague enough to be read in several ways. Most respondents pick the same option, and a tool that almost everyone answers identically cannot separate individuals. Reliability is poor too. Because the evidence comes from self-report, a student's stated style may vary from one month to the next; and if the label itself is unstable, teaching to it becomes meaningless.</p><details class="zh"><summary>译文 · 段落 F</summary><div class="body">第二个问题是这些类别无法被稳定地测量。史蒂文·斯塔尔把学习风格问卷比作算命：那些陈述具体到听起来有分量，又含糊到可以有多种解读。多数受访者会勾选同一个选项，而一个几乎所有人都答得一样的工具，根本无法区分个体。信度同样很差。由于证据来自自我报告，学生自述的风格可能这个月和下个月就不一样；而如果标签本身就不稳定，按它来教学也就失去了意义。</div></details><p data-id="G">The decisive question is whether matching teaching to style improves results, and the answer is no. In 2008 a panel convened by the Association for Psychological Science and chaired by Harold Pashler set out in advance what would count as acceptable proof: those classified as visual learners should do better with visual material, auditory learners with sound, and so on. The claims did not hold. Krätzig and Arbuthnott (2006) found no significant correlation between matching instruction to preference and scores on standardised tests, and a 2015 review by Joshua Cuevas concluded that the approach, though widely accepted, brings no benefit to learning. Paul Kirschner's comparison is apt: many people prefer sweet and salty food, but that is no reason to call it a good diet.</p><details class="zh"><summary>译文 · 段落 G</summary><div class="body">决定性的问题在于，让教学匹配风格究竟能不能提高成绩，答案是不能。2008 年，美国心理科学协会召集了一个由哈罗德·帕什勒主持的专家组，事先说明什么样的结果才算可接受的证据：被归为视觉型的人应当在视觉材料上表现更好，听觉型的人在声音材料上表现更好，以此类推。结果这些主张并不成立。克雷齐希与阿巴斯诺特（2006）发现，让教学匹配偏好与标准化测验成绩之间没有显著相关；约书亚·奎瓦斯 2015 年的综述则得出结论：这种方法虽被广泛接受，却对学习毫无益处。柯尔施纳的比喻很贴切：很多人偏爱甜咸食物，但这不构成称其为良好饮食的理由。</div></details><p data-id="H">What should replace it? Cognitive science offers a better foundation. Working memory is limited, while long-term memory is effectively unlimited and is the basis of expertise. Robert and Elizabeth Bjork distinguish performance from learning: students can look engaged while learning little, and can look passive while learning a great deal, which is why visible engagement is such a poor guide. Their 'desirable difficulties' — retrieving knowledge from memory, interleaving topics, spacing practice out over weeks, treating tests as a way of learning rather than only of measuring — feel harder and work better. Willingham and Daniel add that every student needs facts, durable memory and feedback. The conclusion is a paradox worth keeping: treat each student as an individual, but build the teaching on what all learners share.</p><details class="zh"><summary>译文 · 段落 H</summary><div class="body">那应该用什么替代它？认知科学提供了更好的基础。工作记忆容量有限，而长时记忆实际上没有上限，并且是专长的根基。罗伯特·比约克与伊丽莎白·比约克区分了「表现」与「学习」：学生可以看起来很投入却学得很少，也可以看起来被动却学到很多——正因如此，看得见的投入是非常糟糕的判断依据。他们所说的「合意困难」——从记忆中提取知识、交错安排不同主题、把练习分散到数周、把测验当作学习手段而不只是测量手段——做起来更难，效果却更好。威林厄姆与丹尼尔补充说，每个学生都需要事实性知识、牢固的记忆和反馈。结论是一个值得记住的悖论：把每个学生当作个体来对待，但把教学建立在所有学习者共通的东西上。</div></details></div>
-</section>
-
-<section id="questions">
-  <h2>二 · 题目 13 道</h2>
-  <div class="card">
-    <div class="instruction">选完 13 题后点「交卷批改」：当场判分，错题的解析会自动展开。答案记在本机，刷新不会丢。</div>
-    
+<section id="work">
+  <h2>一 · 原文与题目（左边读、右边做）</h2>
+  <div class="work-grid">
+  <div class="col-passage">
+    <div class="collabel">原文 · 段落 A–H</div>
+    <div class="card passage"><p data-id="A">Picture two English classrooms. In the first, the teacher has planned a lesson on Macbeth around her students' individual learning styles. The class has been tested and sits in three groups: the visual learners work from a character diagram and a map of the play's locations on tablets, the auditory learners listen to a recorded production with sound effects, and the kinaesthetic learners act out the battles with props. Everyone is busy, the room hums, and a senior leader who looks in awards the lesson top marks. In the second room the desks face the front and there are no devices. The teacher simply explains a scene while the class reads it, asks probing questions, quizzes the class on last week's material, models an answer, and then has everyone write a paragraph in silence.</p><details class="zh"><summary>译文 · 段落 A</summary><div class="body">设想两间英语教室。第一间里，老师围绕学生各自的学习风格设计了一堂《麦克白》。全班先做过测试，然后分成三组：视觉型学习者用平板看人物关系图和剧中的地点地图，听觉型学习者听一段带音效的广播剧录音，动觉型学习者拿着道具把几场战斗演出来。人人都在忙，教室里一片嗡嗡声，一位推门进来的教研组长当场给这堂课打了最高分。第二间教室里，课桌一律朝前，没有任何电子设备。老师只是一边带全班读，一边讲解某一场戏，提出需要思考的问题，就上周的内容做一次小测验，示范一个答案，然后让所有人安静地写一段话。</div></details><p data-id="B">Most teachers and parents would prefer the first room. It looks modern, considerate and informed by evidence, whereas the second looks like a relic — 'chalk and talk', a hangover from the nineteenth century. The judgement is exactly backwards. Learning styles theory holds that people take in information mainly through a visual, auditory or kinaesthetic channel, and that teaching should therefore be matched to each student's channel, an assumption researchers call the meshing hypothesis. Its grip on the profession is extraordinary. A 2012 study found that more than nine in ten teachers believed students learn best when material arrives in their preferred style; a systematic review in 2020 reported that 95.4 per cent of trainee teachers agreed.</p><details class="zh"><summary>译文 · 段落 B</summary><div class="body">多数教师和家长会更喜欢第一间教室。它显得现代、体贴，而且似乎有证据支持；第二间则像个老古董——「粉笔加讲授」，十九世纪留下来的东西。这个判断恰好反了。学习风格理论认为，人主要通过视觉、听觉或动觉通道接收信息，因此教学应当与每个学生的通道相匹配，研究者把这一假设称为「匹配假说」。它在教育界的影响非同寻常。2012 年的一项研究发现，九成以上的教师相信，当材料以学生偏好的风格呈现时学习效果最好；2020 年的一项系统综述则报告，95.4% 的师范生持同样看法。</div></details><p data-id="C">The idea has deep roots. Hippocrates sorted people into four temperaments, and Rousseau argued in Émile (1762) that education should begin from the child's own interests rather than from books, a view carried forward by Pestalozzi and Montessori. In the twentieth century, personality psychology supplied the vocabulary of 'styles': Jung's types, Allport's 'cognitive style', Thorndike's attempt to treat the mind as a measurable mechanism. The phrase 'learning styles' entered the literature in the 1950s through Herbert Thelen; David Kolb's inventory divided learners into four types in the 1970s; Walter Barbe's VAK model, later popularised by Neil Fleming as VARK, supplied the version that reached classrooms; and Howard Gardner's theory of multiple intelligences lent the whole enterprise further scientific colour.</p><details class="zh"><summary>译文 · 段落 C</summary><div class="body">这一观念根子很深。希波克拉底把人分成四种气质，卢梭在《爱弥儿》（1762）中主张教育应从儿童自己的兴趣出发，而不是从书本出发，这一看法由裴斯泰洛齐和蒙台梭利继承下来。到二十世纪，人格心理学提供了「风格」这套词汇：荣格的类型说、奥尔波特的「认知风格」、桑代克把心智当作可测量机制的努力。「学习风格」这个说法在 1950 年代经由赫伯特·塞伦进入文献；1970 年代科尔布的量表把学习者分成四类；沃尔特·巴布的 VAK 模型后来被尼尔·弗莱明以 VARK 之名推广，成为真正进入课堂的版本；霍华德·加德纳的多元智能理论又给这整套东西添了一层科学色彩。</div></details><p data-id="D">By the end of the century the theory had become an industry. When Frank Coffield reviewed the literature in 2004, his team counted 71 different models of learning style, supported by a mass of articles, websites and conference papers, few of them peer-reviewed or based on well-designed studies. One American institute will certify you as a practitioner of its own instrument for $1,895 and recognises seven perceptual styles, including the olfactory learner, who is said to learn best through smell and taste. The persistence is easier to explain than the science. As Upton Sinclair observed in 1934, it is hard to make someone understand something when his salary depends on his not understanding it.</p><details class="zh"><summary>译文 · 段落 D</summary><div class="body">到二十世纪末，这套理论已经成了一门产业。2004 年弗兰克·科菲尔德梳理相关文献时，团队数出 71 种不同的学习风格模型，背后是一大批论文、网站和会议论文，其中很少有经过同行评审、或建立在设计良好的研究之上的。美国有一家机构只要交 1895 美元，就能把你认证为该机构自有量表的施测者，它还承认七种「感知风格」，包括据称「靠嗅觉和味觉学得最好」的嗅觉型学习者。它的延续比它的科学更容易解释。正如厄普顿·辛克莱 1934 年所说：要让一个人理解某件事是很难的，如果他的薪水正取决于他不理解它。</div></details><p data-id="E">The first serious problem is validity. At best these instruments measure a preference, not a style, and a preference does not predict understanding. In a 2016 experiment, students classed as visual learners studied material presented as pictures or as words, and students classed as verbal learners did the same. The visual group felt more confident with pictures and the verbal group felt more confident with words, yet neither group actually performed better in the format that supposedly suited it. The nature of the material matters far more than the learner's taste: a map teaches the geography of Africa better than a recording does, and hearing Spanish spoken teaches pronunciation better than any hands-on game.</p><details class="zh"><summary>译文 · 段落 E</summary><div class="body">第一个严重问题是效度。这些工具充其量测到的是一种偏好，而不是一种风格，而偏好并不能预测理解。2016 年的一项实验里，被归为视觉型的学习者分别以图片和文字形式学习材料，被归为言语型的学习者也做同样的处理。视觉组用图片时更有信心，言语组用文字时更有信心，可两组在「 supposedly 适合自己的」形式下，实际成绩都没有更好。材料的性质远比学习者的口味重要：讲非洲地理，一张地图胜过一段录音；学西班牙语发音，听人说出来胜过任何动手游戏。</div></details><p data-id="F">The second problem is that the categories cannot be measured consistently. Steven Stahl compared learning style questionnaires to fortune-telling: the statements are specific enough to sound meaningful and vague enough to be read in several ways. Most respondents pick the same option, and a tool that almost everyone answers identically cannot separate individuals. Reliability is poor too. Because the evidence comes from self-report, a student's stated style may vary from one month to the next; and if the label itself is unstable, teaching to it becomes meaningless.</p><details class="zh"><summary>译文 · 段落 F</summary><div class="body">第二个问题是这些类别无法被稳定地测量。史蒂文·斯塔尔把学习风格问卷比作算命：那些陈述具体到听起来有分量，又含糊到可以有多种解读。多数受访者会勾选同一个选项，而一个几乎所有人都答得一样的工具，根本无法区分个体。信度同样很差。由于证据来自自我报告，学生自述的风格可能这个月和下个月就不一样；而如果标签本身就不稳定，按它来教学也就失去了意义。</div></details><p data-id="G">The decisive question is whether matching teaching to style improves results, and the answer is no. In 2008 a panel convened by the Association for Psychological Science and chaired by Harold Pashler set out in advance what would count as acceptable proof: those classified as visual learners should do better with visual material, auditory learners with sound, and so on. The claims did not hold. Krätzig and Arbuthnott (2006) found no significant correlation between matching instruction to preference and scores on standardised tests, and a 2015 review by Joshua Cuevas concluded that the approach, though widely accepted, brings no benefit to learning. Paul Kirschner's comparison is apt: many people prefer sweet and salty food, but that is no reason to call it a good diet.</p><details class="zh"><summary>译文 · 段落 G</summary><div class="body">决定性的问题在于，让教学匹配风格究竟能不能提高成绩，答案是不能。2008 年，美国心理科学协会召集了一个由哈罗德·帕什勒主持的专家组，事先说明什么样的结果才算可接受的证据：被归为视觉型的人应当在视觉材料上表现更好，听觉型的人在声音材料上表现更好，以此类推。结果这些主张并不成立。克雷齐希与阿巴斯诺特（2006）发现，让教学匹配偏好与标准化测验成绩之间没有显著相关；约书亚·奎瓦斯 2015 年的综述则得出结论：这种方法虽被广泛接受，却对学习毫无益处。柯尔施纳的比喻很贴切：很多人偏爱甜咸食物，但这不构成称其为良好饮食的理由。</div></details><p data-id="H">What should replace it? Cognitive science offers a better foundation. Working memory is limited, while long-term memory is effectively unlimited and is the basis of expertise. Robert and Elizabeth Bjork distinguish performance from learning: students can look engaged while learning little, and can look passive while learning a great deal, which is why visible engagement is such a poor guide. Their 'desirable difficulties' — retrieving knowledge from memory, interleaving topics, spacing practice out over weeks, treating tests as a way of learning rather than only of measuring — feel harder and work better. Willingham and Daniel add that every student needs facts, durable memory and feedback. The conclusion is a paradox worth keeping: treat each student as an individual, but build the teaching on what all learners share.</p><details class="zh"><summary>译文 · 段落 H</summary><div class="body">那应该用什么替代它？认知科学提供了更好的基础。工作记忆容量有限，而长时记忆实际上没有上限，并且是专长的根基。罗伯特·比约克与伊丽莎白·比约克区分了「表现」与「学习」：学生可以看起来很投入却学得很少，也可以看起来被动却学到很多——正因如此，看得见的投入是非常糟糕的判断依据。他们所说的「合意困难」——从记忆中提取知识、交错安排不同主题、把练习分散到数周、把测验当作学习手段而不只是测量手段——做起来更难，效果却更好。威林厄姆与丹尼尔补充说，每个学生都需要事实性知识、牢固的记忆和反馈。结论是一个值得记住的悖论：把每个学生当作个体来对待，但把教学建立在所有学习者共通的东西上。</div></details></div>
+  </div>
+  <aside class="col-q" id="questions">
+    <div class="collabel">题目 · 13 道</div>
+    <div class="qpanel">
+      <div class="qtabbar" role="tablist">
+        <button type="button" class="qtab-btn active" data-tab="tfng" role="tab">判断题 · 6</button>
+        <button type="button" class="qtab-btn" data-tab="mcq" role="tab">单选 · 3</button>
+        <button type="button" class="qtab-btn" data-tab="blank" role="tab">填空 · 4</button>
+        <span class="qprog" id="qprog">0 / 13</span>
+      </div>
+      
     <div class="quizbar">
       <button type="button" class="primary" data-action="grade">交卷批改</button>
       <button type="button" class="ghost" data-action="reset">重做</button>
@@ -257,9 +285,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     </div>
     <div class="score"></div>
 
-    <h3>Q1–Q6 判断题</h3>
-    <div class="instruction">Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.</div>
-    
+      <div class="qtab-panel active" data-panel="tfng">
+        <div class="instruction">Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.</div>
+        
     <div class="q" id="q1" data-q="1" data-kind="tfng" data-ans="FALSE">
       <div class="qtext"><span class="qn">Q1</span>The writer believes that teachers should copy the approach taken in the first classroom.</div>
       <div class="tfng" data-q="1">
@@ -332,9 +360,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
         <p><span class="lbl">干扰项分析：</span>原文只给出了第一节课的评分，第二节是否有评分、评了多少，都没写，因此无法判断真伪。误选 FALSE 是把「作者认为第二节更好」当成了「督导也这么评」——作者的评价与督导的评分是两件事。</p>
       </div></details>
     </div>
-    <h3>Q7–Q9 单项选择</h3>
-    <div class="instruction">Choose the best answer, A, B, C or D.</div>
-    
+      </div>
+      <div class="qtab-panel" data-panel="mcq">
+        <div class="instruction">Choose the best answer, A, B, C or D.</div>
+        
     <div class="q" id="q7" data-q="7" data-kind="mcq" data-ans="C">
       <div class="qtext"><span class="qn">Q7</span>According to paragraph D, why has learning styles theory proved so durable?</div>
       <ul class="opts"><li data-k="A"><span class="k">A</span>Its predictions have been confirmed by large-scale classroom trials.</li><li data-k="B"><span class="k">B</span>The field is too young for reliable evidence to have accumulated.</li><li data-k="C"><span class="k">C</span>Many people earn their living from it, so there is little incentive to question it.</li><li data-k="D"><span class="k">D</span>Teachers are legally required to assess every student's style.</li></ul>
@@ -365,7 +394,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
         <p><span class="lbl">干扰项分析：</span>C 保留了原文的两半：个体对待 + 共通规律，这正是作者所说的「悖论」。A 是他反对的做法；B 把「尊重个体」误读成「让学生自选方法」；D 与原文相反，原文主张把测验当作学习手段，而非取消。</p>
       </div></details>
     </div>
-    
+      </div>
+      <div class="qtab-panel" data-panel="blank">
+        
     <h3>Q10–Q13 摘要填空</h3>
     <div class="instruction">Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.</div>
     <div class="summarytext"><p>Research has repeatedly failed to support the theory. In 2008 a panel chaired by Harold Pashler first set out in advance what would count as acceptable <input class="blank" id="b10" data-q="10" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q10" data-ans="proof">, and the claims then failed to survive that test. Two years earlier, Krätzig and Arbuthnott had found no significant <input class="blank" id="b11" data-q="11" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q11" data-ans="correlation"> between matching instruction to a learner's preference and scores on standardised tests. Questionnaires are unreliable as well: because the answers are self-reported, a student's stated style may <input class="blank" id="b12" data-q="12" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q12" data-ans="vary"> from one month to the next. What matters more than any preference, the writer argues, is the <input class="blank" id="b13" data-q="13" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q13" data-ans="nature"> of the material being studied.</p></div>
@@ -406,20 +437,14 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
           <p><span class="lbl">失分提醒：</span>不要填 content 或 type：原文的对比结构是 the nature of the material vs the learner's taste，空格后已有 of the material，只有 nature 同时满足搭配与原文用词。</p>
         </div></details>
       </div>
-    
-    <div class="quizbar">
-      <button type="button" class="primary" data-action="grade">交卷批改</button>
-      <button type="button" class="ghost" data-action="reset">重做</button>
-      <button type="button" class="ghost" data-action="unlock">直接看全部解析</button>
-      <button type="button" class="ghost" data-action="copy">复制答案记录</button>
+      </div>
     </div>
-    <div class="score"></div>
-
+  </aside>
   </div>
 </section>
 
 <section id="vocab">
-  <h2>三 · 重点词汇 14 个</h2>
+  <h2>二 · 重点词汇 14 个</h2>
   <div class="vgrid">
       <div class="v">
         <div><span class="w">meshing hypothesis</span><span class="ipa">/ˈmeʃɪŋ haɪˈpɒθəsɪs/</span></div>
@@ -508,7 +533,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 </section>
 
 <section id="sentences">
-  <h2>四 · 长难句解析</h2>
+  <h2>三 · 长难句解析</h2>
   <div class="card">
       <div class="sent">
         <div class="en">It looks modern, considerate and informed by evidence, whereas the second looks like a relic — 'chalk and talk', a hangover from the nineteenth century.</div>
@@ -543,7 +568,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 </section>
 
 <section id="synonyms">
-  <h2>五 · 同义替换表</h2>
+  <h2>四 · 同义替换表</h2>
   <div class="card" style="overflow-x:auto">
     <table><thead><tr><th>原文表达</th><th>题目常见替换</th><th>中文释义</th></tr></thead>
     <tbody><tr><td>Most teachers and parents would prefer the first room</td><td>the first approach strikes most people as better</td><td>多数人觉得第一种做法更好</td></tr><tr><td>more than nine in ten teachers believed</td><td>over 90 per cent of teachers accepted</td><td>九成以上教师认可</td></tr><tr><td>the judgement is exactly backwards</td><td>the writer takes the opposite view</td><td>判断恰好相反</td></tr><tr><td>entered the literature in the 1950s</td><td>was already used by scholars before the 1970s</td><td>1950 年代已进入学术文献</td></tr><tr><td>few of them peer-reviewed or based on well-designed studies</td><td>most had not been properly tested</td><td>多数未经同行评审、研究设计不佳</td></tr><tr><td>became an industry … his salary depends on his not understanding it</td><td>people earn a living from it, so few question it</td><td>靠它吃饭，故少有人质疑</td></tr><tr><td>measure a preference, not a style</td><td>record a taste rather than an ability</td><td>测的是偏好而非风格</td></tr><tr><td>felt more confident … yet neither group performed better</td><td>confidence rose while results did not</td><td>信心上升而成绩未变</td></tr><tr><td>the nature of the material matters far more than the learner's taste</td><td>what is being studied counts for more than personal preference</td><td>材料本身比个人偏好更重要</td></tr><tr><td>may vary from one month to the next</td><td>does not stay the same over time</td><td>随时间并不稳定</td></tr><tr><td>set out in advance what would count as acceptable proof</td><td>stated in advance what evidence it would accept</td><td>事先界定可接受的证据</td></tr><tr><td>found no significant correlation</td><td>could not link the two</td><td>未发现显著相关</td></tr><tr><td>brings no benefit to learning</td><td>has no measurable effect on how much is learned</td><td>对学习没有可测的益处</td></tr><tr><td>visible engagement is such a poor guide</td><td>looking busy says little about learning</td><td>看起来投入并不能说明学得好</td></tr><tr><td>spacing practice out over weeks</td><td>spreading the same practice across several weeks</td><td>把练习分散到数周</td></tr><tr><td>build the teaching on what all learners share</td><td>base instruction on features common to every student</td><td>以所有学习者共有的特征为教学基础</td></tr></tbody></table>
@@ -551,7 +576,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 </section>
 
 <section id="plan">
-  <h2>六 · 今日学习流程</h2>
+  <h2>五 · 今日学习流程</h2>
   <div class="card"><ol class="check"><li>先用 20 分钟做完 13 题，不查词、不看译文；时间到就停笔，把没把握的题号圈出来。</li><li>对答案只看对错，先别展开解析；把错题标成 T/F/N 三类，判断错在「信息没找到」还是「逻辑读反了」。</li><li>逐题读解析的重点是同义替换那一行：这一期的替换集中在「偏好 vs 风格」「数量多 vs 质量好」，认不出替换就会连续错三题。</li><li>打开译文对照重读 A、D、G 三段——这三段分别是「场景」「产业」「证据」，是全场信息密度最高的部分。</li><li>把 14 个词汇的例句各读一遍，挑 5 个（validity、reliability、durable、expertise、interleave）自己造一句关于学习的句子。</li><li>最后 5 分钟遮住同义替换表右栏，只看原文表达，试着说出题目是怎么换的；说不出来的那几行抄进错题本。</li></ol></div>
 </section>
 
@@ -608,6 +633,17 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       var v = cur['b' + inp.dataset.q];
       if (v != null && inp.value !== v) inp.value = v;
     });
+    updateProg();
+  }
+
+  function updateProg(){
+    var cur = answersNow(), n = 0;
+    qBlocks.forEach(function(q){
+      var v = q.dataset.kind === 'blank' ? cur['b' + q.dataset.q] : cur[q.dataset.q];
+      if (v != null && String(v).trim() !== '') n++;
+    });
+    var el = document.getElementById('qprog');
+    if (el) el.textContent = n + ' / ' + qBlocks.length;
   }
 
   function mark(q, ok, got, ans){
@@ -653,7 +689,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     });
     try { localStorage.setItem(GKEY, '1'); } catch(e){}
     lockUI(true);
-    if (!silent) window.scrollTo({ top: document.getElementById('questions').offsetTop - 40, behavior: 'smooth' });
+    if (!silent && window.innerWidth < 1000) window.scrollTo({ top: document.getElementById('questions').offsetTop - 40, behavior: 'smooth' });
   }
 
   function reset(){
@@ -719,7 +755,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     if (e.target.matches && e.target.matches('input.blank')){
       state['b' + e.target.dataset.q] = e.target.value;
       e.target.classList.remove('ok','bad');
-      save();
+      save(); updateProg();
     }
   });
 
@@ -738,6 +774,18 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   if (tgl) tgl.addEventListener('click', function(){ document.body.classList.toggle('side-open'); });
   if (ovl) ovl.addEventListener('click', function(){ document.body.classList.remove('side-open'); });
   if (scl) scl.addEventListener('click', function(){ document.body.classList.remove('side-open'); });
+
+  // 题型标签页
+  var tabBtns = Array.prototype.slice.call(document.querySelectorAll('.qtab-btn'));
+  function showTab(name){
+    tabBtns.forEach(function(b){ b.classList.toggle('active', b.dataset.tab === name); });
+    Array.prototype.forEach.call(document.querySelectorAll('.qtab-panel'), function(pn){
+      pn.classList.toggle('active', pn.dataset.panel === name);
+    });
+    try { localStorage.setItem(KEY + '-tab', name); } catch(e){}
+  }
+  tabBtns.forEach(function(b){ b.addEventListener('click', function(){ showTab(b.dataset.tab); }); });
+  try { var savedTab = localStorage.getItem(KEY + '-tab'); if (savedTab) showTab(savedTab); } catch(e){}
 
   apply();
   // 刷新后恢复「已批改」状态

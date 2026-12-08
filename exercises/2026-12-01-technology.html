@@ -12,7 +12,7 @@
   color-scheme: only light;
   --bg:#ffffff; --card:#ffffff; --ink:#17202b; --muted:#5d6b7c; --line:#e3e8ee;
   --accent:#2f6f8f; --accent-soft:#eaf3f8; --warn:#b4562f; --ok:#2e7d5b; --bad:#b3453b;
-  --radius:14px; --maxw:820px;
+  --radius:14px; --maxw:1240px;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;background:#ffffff}
@@ -142,6 +142,27 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   .passage p[data-id]::before{width:20px;margin-left:-26px;font-size:13px}
   .card{padding:16px 15px}
 }
+/* ---------- 原文 + 题目 双栏 ---------- */
+.work-grid{display:block}
+.collabel{font:700 12px/1.4 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ letter-spacing:.1em;text-transform:uppercase;color:#8b98a8;margin:0 0 8px}
+.qpanel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px 16px;
+ box-shadow:0 1px 2px rgba(16,24,40,.04),0 1px 3px rgba(16,24,40,.05)}
+.qtabbar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding-bottom:10px;margin:0 0 12px;
+ border-bottom:1px solid var(--line)}
+.qtab-btn{font:600 12.5px/1 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;padding:7px 11px;
+ border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);cursor:pointer}
+.qtab-btn:hover{border-color:var(--accent);color:var(--accent)}
+.qtab-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.qprog{margin-left:auto;font:600 12px/1 -apple-system,sans-serif;color:var(--muted)}
+.qtab-panel{display:none}
+.qtab-panel.active{display:block}
+@media (min-width:1000px){
+  .work-grid{display:grid;grid-template-columns:minmax(0,1fr) 396px;gap:26px;align-items:start}
+  .col-q{position:sticky;top:54px;max-height:calc(100vh - 76px);overflow-y:auto;overscroll-behavior:contain;padding-bottom:8px}
+}
+@media print{ .col-q{position:static;max-height:none;overflow:visible} .qtab-panel{display:block!important} }
+
 /* ---------- 侧边目录 ---------- */
 .shell{display:block}
 .side{background:#fff;border-right:1px solid var(--line);padding:18px 14px 20px;
@@ -161,14 +182,14 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  font-size:12.5px;color:var(--muted);text-decoration:none}
 .side-foot:hover{color:var(--accent)}
 .overlay{display:none}
-.sidetoggle{display:none;border:1px solid var(--line);background:#fff;color:var(--muted);
+.sidetoggle{display:none;white-space:nowrap;flex:0 0 auto;border:1px solid var(--line);background:#fff;color:var(--muted);
  font:600 12.5px/1 -apple-system,"Segoe UI",sans-serif;border-radius:999px;padding:5px 11px;cursor:pointer;margin-right:4px}
-@media (min-width:1100px){
-  .shell{display:grid;grid-template-columns:252px minmax(0,1fr);align-items:start}
+@media (min-width:1440px){
+  .shell{display:grid;grid-template-columns:240px minmax(0,1fr);align-items:start}
   .side{position:sticky;top:0;height:100vh}
   .wrap{margin:0 auto}
 }
-@media (max-width:1099px){
+@media (max-width:1439px){
   .sidetoggle{display:inline-block}
   .side{position:fixed;left:0;top:0;bottom:0;width:80vw;max-width:310px;z-index:60;
    transform:translateX(-102%);transition:transform .22s ease;box-shadow:0 0 30px rgba(18,28,40,.12)}
@@ -235,20 +256,27 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 
 <nav class="toc"><div class="inner">
   <button class="sidetoggle" id="sidetoggle" type="button" aria-label="打开目录">☰ 目录</button>
-  <a href="#passage">原文</a><a href="#questions">题目</a><a href="#vocab">重点词汇</a>
+  <a href="#work">原文 · 题目</a><a href="#vocab">重点词汇</a>
   <a href="#sentences">长难句</a><a href="#synonyms">同义替换表</a><a href="#plan">今日流程</a>
 </div></nav>
 
-<section id="passage">
-  <h2>一 · 英文原文（段落 A–H，译文可展开）</h2>
-  <div class="card passage"><p data-id="A">In the autumn of 1969, a group of researchers tried to send a message from a computer in Los Angeles to another in Menlo Park, California. Only the first two letters of the word LOGIN arrived before the network collapsed. That single link was the beginning of Arpanet, the ancestor of today's internet. Half a century later we ask vastly more of the systems that grew out of it. When you stream a film, the video is chopped into small packets that are forwarded from one router to the next. Connections between those routers fail all the time, and what keeps the picture steady is that each router carries a set of instructions for diverting traffic around a broken link.</p><details class="zh"><summary>译文 · 段落 A</summary><div class="body">1969 年秋，一群研究者试图从洛杉矶的一台计算机向加州门洛帕克的另一台发送一条消息。只有 LOGIN 这个词的头两个字母送达，网络就崩溃了。这条单独的链路正是 Arpanet 的开端，也就是今天互联网的祖先。半个世纪之后，我们对由它生长出来的系统提出了高得多的要求。当你在网上看电影时，视频被切成一个个小「数据包」，从一台路由器转发到下一台。路由器之间的连接随时会失效，而画面之所以能保持稳定，是因为每台路由器都带着一套指令，可以在某条链路断掉时把流量绕开。</div></details><p data-id="B">Some failures, however, are too severe to route around: if every path between two points is cut, no packet can arrive. Researchers therefore ask for something stronger — a network that survives any combination of link failures short of that total disconnection. They call the property perfect resilience, and for more than a decade no one could say exactly which networks possess it. In a paper presented at the Symposium on Theory of Computing in June 2026, Stefan Schmid and Matthias Bentert closed the question. They proved that precisely four small network shapes prevent perfect resilience, and that every network free of them can be given routing rules that never lose a packet.</p><details class="zh"><summary>译文 · 段落 B</summary><div class="body">然而有些故障严重到无法绕开：如果两点之间的所有路径都被切断，任何数据包都送不到。于是研究者想要一种更强的东西——一个能扛住除「彻底断开」之外任何一组链路故障的网络——只要还没到两点之间所有路径全部断掉的地步，它都不该失效。他们把这个性质称为「完美韧性」，而十多年来，没有人能确切说出究竟哪些网络具备它。在 2026 年 6 月计算理论研讨会上发表的一篇论文中，Stefan Schmid 与 Matthias Bentert 终结了这个问题。他们证明了：恰好有四种小的网络形状会妨碍完美韧性，而任何不含这四种形状的网络，都可以配置出一套永不丢包的转发规则。</div></details><p data-id="C">The difficulty lies in what routers are allowed to know. The obvious solution — compute the shortest path for every pair of points, hand each router a copy of the map, and recalculate whenever anything changes — would always work in principle. In practice it is hopeless: shortest paths are a global problem, requiring knowledge of the entire network, and the arithmetic can take seconds. A router has microseconds. It must therefore decide from local evidence only: where the packet is heading, which link it came in on, and whether neighbouring links are still alive. Deprived of a map, routers can easily send packets round in circles for ever.</p><details class="zh"><summary>译文 · 段落 C</summary><div class="body">难点在于路由器被允许知道什么。显而易见的那套办法——为每一对节点算出最短路径，给每台路由器发一份地图，一旦有变化就全部重算——在原理上总是可行的。实践中却毫无希望：最短路径是一个「全局」问题，需要掌握整个网络的情况，而这项运算可能要花上几秒。路由器只有微秒级的时间。因此它只能凭本地信息作决定：数据包要去哪里、它是从哪条链路进来的、相邻的链路是否还活着。一旦没有地图，路由器很容易把数据包送进圈里，永远转下去。</div></details><p data-id="D">That constraint is the heart of a 2012 paper in which Michael Schapira and five co-authors defined perfect resilience and built a model to test it. In their model a router's decision may rest on exactly three things: the destination, the incoming link, and which adjacent links have failed. Rules may not consult the route a packet has already travelled, because routers cannot see it. Brighten Godfrey, a co-author, says the aim was to capture 'something very close to how networks actually operate'. Within that model the authors proved the property is not universal: they exhibited a layout that cannot be made perfectly resilient, since some pattern of failures will always create a loop.</p><details class="zh"><summary>译文 · 段落 D</summary><div class="body">这一限制正是 2012 年一篇论文的核心：Michael Schapira 与五位合作者为完美韧性下了定义，并建立模型来检验它。在他们的模型里，一台路由器的决定只能依据三件事：目的地、数据包进入时所用的链路、以及哪些相邻链路已经失效。规则不得参照数据包已经走过的路径，因为路由器看不到这些。合作者之一 Brighten Godfrey 说，目标是捕捉「非常接近网络实际运作方式」的情形。在这一模型内，作者们证明了该性质并不普遍：他们给出了一个无法做到完美韧性的布局，因为总会有某种故障组合导致环路的产生。</div></details><p data-id="E">The example was intricate, and it left open whether such networks were rare curiosities or commonplace. Progress came from an unexpected direction — graph theory. Networks are studied as graphs, collections of nodes joined by edges, and graphs can be simplified: delete a node, delete an edge, or fuse two connected nodes. Any graph reachable by these steps is called a minor of the original. Crucially, simplifying never creates loops that were not there before, so if a network is perfectly resilient, all its minors are too. Now reverse the logic. A famous result, the Robertson–Seymour theorem, says that the networks lacking perfect resilience all reduce to a finite list of so-called forbidden minors. Identify that list, and you understand the whole problem.</p><details class="zh"><summary>译文 · 段落 E</summary><div class="body">这个例子相当复杂，因此仍无法确定这类网络是罕见的怪例还是普遍存在。进展来自一个意想不到的方向——图论。网络被当作图来研究，即由边连接起来的节点集合；而图可以被简化：删掉一个节点、删掉一条边，或把两个相连的节点合并。任何通过这些步骤得到的图，都叫作原图的「子式」（minor）。关键在于，简化绝不会制造出原本不存在的环路，所以如果一个网络具备完美韧性，它的所有子式也都具备。现在把逻辑反过来用。一个著名的结果——Robertson–Seymour 定理——指出：缺乏完美韧性的那些网络，都能归约到一份有限的「禁用子式」清单上。把这份清单找全，整个问题就弄清楚了。</div></details><p data-id="F">Schmid, working with colleagues, made that connection in 2020 and found two forbidden minors before getting stuck. He needed a graph theorist. He met Bentert at a research retreat in 2023 and invited him to Berlin in 2025, as Bentert was finishing a postdoctoral post in Norway. 'It was a really perfect match,' Schmid recalls. Bentert soon found a third obstruction, then tried the reverse strategy: assume these three are the complete set, and prove that every other network can be made resilient. The proof refused to work. 'I cannot show it, because it's not true,' Bentert says; he had uncovered a fourth obstruction. He ran the same strategy with four, and this time it held. 'I would have stopped if I reached 50,' he says, 'but that it's really only four was a little bit of a surprise.'</p><details class="zh"><summary>译文 · 段落 F</summary><div class="body">Schmid 与同事在 2020 年建立了这一联系，找到了两个禁用子式，然后就卡住了。他需要一位图论专家。2023 年，他在一次研究静修会上遇到 Bentert；2025 年 Bentert 在挪威做完博士后时，Schmid 邀他去了柏林。「这真是非常完美的搭配。」Schmid 回忆道。Bentert 很快找到了第三种障碍，随后尝试反向策略：假定这三种就是全部，然后证明其余所有网络都能被调成有韧性的。这个证明走不通。「我证不出来，因为它不是真的。」Bentert 说；他发现了第四种障碍。他用四个重跑同样的策略，这次成立了。「如果数到 50，我可能就停手了，」他说，「可真就只有四个，我自己也有点意外。」</div></details><p data-id="G">The proof comes with something practical: a fast method for writing the rules. They resemble the trick for escaping a maze — always turn right. Only networks containing one of the four forbidden shapes defeat it, and for those no rules can help. The result is also a warning. Because the four shapes are small, they turn up as minors in many networks, especially dense ones with many connections. Adding links is the most obvious way to make a network robust, yet the more connected a network is, the more subgraphs it contains. 'I wouldn't be surprised if many real-world networks do not have a solution for perfect resilience,' Godfrey says.</p><details class="zh"><summary>译文 · 段落 G</summary><div class="body">这个证明还带来了一样实用的东西：一套快速写出规则的算法。这些规则像走迷宫时的窍门——每到岔路就向右转。只有包含那四种禁用形状之一的网络才会让它们失灵，而这类网络无论如何配置规则都没救。这个结果同时也是一记警钟。因为那四种形状很小，所以它们会以子式的形式出现在许多网络里，尤其是连接很多的稠密网络。增加链路本是让网络更稳健最直白的办法，然而一个网络连通度越高，它包含的子图就越多。「如果现实中的许多网络根本没有完美韧性的解法，我不会感到意外。」Godfrey 说。</div></details><p data-id="H">Engineers need not despair. In some systems, speed and low congestion matter more than survival, and Schmid and Bentert's rules are not designed to optimise either. Where resilience does matter, the pair are now asking whether letting each packet carry a record of the last few nodes it visited would widen the class of networks that can be protected. Bentert is optimistic: a few strange designs may remain out of reach, but 'everything that will ever be designed by a human or a machine will be'. Resilience, in other words, is less a property of wires than of the instructions we choose to put into them.</p><details class="zh"><summary>译文 · 段落 H</summary><div class="body">工程师们不必绝望。在某些系统里，速度与低拥堵比「活下来」更重要，而 Schmid 与 Bentert 的规则并不以优化这两者为目标。而在韧性确实重要的场合，两人现在正在研究：若允许每个数据包携带它最近经过的几个节点的记录，可被保护的网络类别是否会扩大。Bentert 很乐观：少数奇怪的构型也许仍无法覆盖，但「凡是由人或机器设计出来的，都会覆盖得到」。换句话说，韧性与其说是线路的属性，不如说是我们选择写进去的那套指令的属性。</div></details></div>
-</section>
-
-<section id="questions">
-  <h2>二 · 题目 13 道</h2>
-  <div class="card">
-    <div class="instruction">选完 13 题后点「交卷批改」：当场判分，错题的解析会自动展开。答案记在本机，刷新不会丢。</div>
-    
+<section id="work">
+  <h2>一 · 原文与题目（左边读、右边做）</h2>
+  <div class="work-grid">
+  <div class="col-passage">
+    <div class="collabel">原文 · 段落 A–H</div>
+    <div class="card passage"><p data-id="A">In the autumn of 1969, a group of researchers tried to send a message from a computer in Los Angeles to another in Menlo Park, California. Only the first two letters of the word LOGIN arrived before the network collapsed. That single link was the beginning of Arpanet, the ancestor of today's internet. Half a century later we ask vastly more of the systems that grew out of it. When you stream a film, the video is chopped into small packets that are forwarded from one router to the next. Connections between those routers fail all the time, and what keeps the picture steady is that each router carries a set of instructions for diverting traffic around a broken link.</p><details class="zh"><summary>译文 · 段落 A</summary><div class="body">1969 年秋，一群研究者试图从洛杉矶的一台计算机向加州门洛帕克的另一台发送一条消息。只有 LOGIN 这个词的头两个字母送达，网络就崩溃了。这条单独的链路正是 Arpanet 的开端，也就是今天互联网的祖先。半个世纪之后，我们对由它生长出来的系统提出了高得多的要求。当你在网上看电影时，视频被切成一个个小「数据包」，从一台路由器转发到下一台。路由器之间的连接随时会失效，而画面之所以能保持稳定，是因为每台路由器都带着一套指令，可以在某条链路断掉时把流量绕开。</div></details><p data-id="B">Some failures, however, are too severe to route around: if every path between two points is cut, no packet can arrive. Researchers therefore ask for something stronger — a network that survives any combination of link failures short of that total disconnection. They call the property perfect resilience, and for more than a decade no one could say exactly which networks possess it. In a paper presented at the Symposium on Theory of Computing in June 2026, Stefan Schmid and Matthias Bentert closed the question. They proved that precisely four small network shapes prevent perfect resilience, and that every network free of them can be given routing rules that never lose a packet.</p><details class="zh"><summary>译文 · 段落 B</summary><div class="body">然而有些故障严重到无法绕开：如果两点之间的所有路径都被切断，任何数据包都送不到。于是研究者想要一种更强的东西——一个能扛住除「彻底断开」之外任何一组链路故障的网络——只要还没到两点之间所有路径全部断掉的地步，它都不该失效。他们把这个性质称为「完美韧性」，而十多年来，没有人能确切说出究竟哪些网络具备它。在 2026 年 6 月计算理论研讨会上发表的一篇论文中，Stefan Schmid 与 Matthias Bentert 终结了这个问题。他们证明了：恰好有四种小的网络形状会妨碍完美韧性，而任何不含这四种形状的网络，都可以配置出一套永不丢包的转发规则。</div></details><p data-id="C">The difficulty lies in what routers are allowed to know. The obvious solution — compute the shortest path for every pair of points, hand each router a copy of the map, and recalculate whenever anything changes — would always work in principle. In practice it is hopeless: shortest paths are a global problem, requiring knowledge of the entire network, and the arithmetic can take seconds. A router has microseconds. It must therefore decide from local evidence only: where the packet is heading, which link it came in on, and whether neighbouring links are still alive. Deprived of a map, routers can easily send packets round in circles for ever.</p><details class="zh"><summary>译文 · 段落 C</summary><div class="body">难点在于路由器被允许知道什么。显而易见的那套办法——为每一对节点算出最短路径，给每台路由器发一份地图，一旦有变化就全部重算——在原理上总是可行的。实践中却毫无希望：最短路径是一个「全局」问题，需要掌握整个网络的情况，而这项运算可能要花上几秒。路由器只有微秒级的时间。因此它只能凭本地信息作决定：数据包要去哪里、它是从哪条链路进来的、相邻的链路是否还活着。一旦没有地图，路由器很容易把数据包送进圈里，永远转下去。</div></details><p data-id="D">That constraint is the heart of a 2012 paper in which Michael Schapira and five co-authors defined perfect resilience and built a model to test it. In their model a router's decision may rest on exactly three things: the destination, the incoming link, and which adjacent links have failed. Rules may not consult the route a packet has already travelled, because routers cannot see it. Brighten Godfrey, a co-author, says the aim was to capture 'something very close to how networks actually operate'. Within that model the authors proved the property is not universal: they exhibited a layout that cannot be made perfectly resilient, since some pattern of failures will always create a loop.</p><details class="zh"><summary>译文 · 段落 D</summary><div class="body">这一限制正是 2012 年一篇论文的核心：Michael Schapira 与五位合作者为完美韧性下了定义，并建立模型来检验它。在他们的模型里，一台路由器的决定只能依据三件事：目的地、数据包进入时所用的链路、以及哪些相邻链路已经失效。规则不得参照数据包已经走过的路径，因为路由器看不到这些。合作者之一 Brighten Godfrey 说，目标是捕捉「非常接近网络实际运作方式」的情形。在这一模型内，作者们证明了该性质并不普遍：他们给出了一个无法做到完美韧性的布局，因为总会有某种故障组合导致环路的产生。</div></details><p data-id="E">The example was intricate, and it left open whether such networks were rare curiosities or commonplace. Progress came from an unexpected direction — graph theory. Networks are studied as graphs, collections of nodes joined by edges, and graphs can be simplified: delete a node, delete an edge, or fuse two connected nodes. Any graph reachable by these steps is called a minor of the original. Crucially, simplifying never creates loops that were not there before, so if a network is perfectly resilient, all its minors are too. Now reverse the logic. A famous result, the Robertson–Seymour theorem, says that the networks lacking perfect resilience all reduce to a finite list of so-called forbidden minors. Identify that list, and you understand the whole problem.</p><details class="zh"><summary>译文 · 段落 E</summary><div class="body">这个例子相当复杂，因此仍无法确定这类网络是罕见的怪例还是普遍存在。进展来自一个意想不到的方向——图论。网络被当作图来研究，即由边连接起来的节点集合；而图可以被简化：删掉一个节点、删掉一条边，或把两个相连的节点合并。任何通过这些步骤得到的图，都叫作原图的「子式」（minor）。关键在于，简化绝不会制造出原本不存在的环路，所以如果一个网络具备完美韧性，它的所有子式也都具备。现在把逻辑反过来用。一个著名的结果——Robertson–Seymour 定理——指出：缺乏完美韧性的那些网络，都能归约到一份有限的「禁用子式」清单上。把这份清单找全，整个问题就弄清楚了。</div></details><p data-id="F">Schmid, working with colleagues, made that connection in 2020 and found two forbidden minors before getting stuck. He needed a graph theorist. He met Bentert at a research retreat in 2023 and invited him to Berlin in 2025, as Bentert was finishing a postdoctoral post in Norway. 'It was a really perfect match,' Schmid recalls. Bentert soon found a third obstruction, then tried the reverse strategy: assume these three are the complete set, and prove that every other network can be made resilient. The proof refused to work. 'I cannot show it, because it's not true,' Bentert says; he had uncovered a fourth obstruction. He ran the same strategy with four, and this time it held. 'I would have stopped if I reached 50,' he says, 'but that it's really only four was a little bit of a surprise.'</p><details class="zh"><summary>译文 · 段落 F</summary><div class="body">Schmid 与同事在 2020 年建立了这一联系，找到了两个禁用子式，然后就卡住了。他需要一位图论专家。2023 年，他在一次研究静修会上遇到 Bentert；2025 年 Bentert 在挪威做完博士后时，Schmid 邀他去了柏林。「这真是非常完美的搭配。」Schmid 回忆道。Bentert 很快找到了第三种障碍，随后尝试反向策略：假定这三种就是全部，然后证明其余所有网络都能被调成有韧性的。这个证明走不通。「我证不出来，因为它不是真的。」Bentert 说；他发现了第四种障碍。他用四个重跑同样的策略，这次成立了。「如果数到 50，我可能就停手了，」他说，「可真就只有四个，我自己也有点意外。」</div></details><p data-id="G">The proof comes with something practical: a fast method for writing the rules. They resemble the trick for escaping a maze — always turn right. Only networks containing one of the four forbidden shapes defeat it, and for those no rules can help. The result is also a warning. Because the four shapes are small, they turn up as minors in many networks, especially dense ones with many connections. Adding links is the most obvious way to make a network robust, yet the more connected a network is, the more subgraphs it contains. 'I wouldn't be surprised if many real-world networks do not have a solution for perfect resilience,' Godfrey says.</p><details class="zh"><summary>译文 · 段落 G</summary><div class="body">这个证明还带来了一样实用的东西：一套快速写出规则的算法。这些规则像走迷宫时的窍门——每到岔路就向右转。只有包含那四种禁用形状之一的网络才会让它们失灵，而这类网络无论如何配置规则都没救。这个结果同时也是一记警钟。因为那四种形状很小，所以它们会以子式的形式出现在许多网络里，尤其是连接很多的稠密网络。增加链路本是让网络更稳健最直白的办法，然而一个网络连通度越高，它包含的子图就越多。「如果现实中的许多网络根本没有完美韧性的解法，我不会感到意外。」Godfrey 说。</div></details><p data-id="H">Engineers need not despair. In some systems, speed and low congestion matter more than survival, and Schmid and Bentert's rules are not designed to optimise either. Where resilience does matter, the pair are now asking whether letting each packet carry a record of the last few nodes it visited would widen the class of networks that can be protected. Bentert is optimistic: a few strange designs may remain out of reach, but 'everything that will ever be designed by a human or a machine will be'. Resilience, in other words, is less a property of wires than of the instructions we choose to put into them.</p><details class="zh"><summary>译文 · 段落 H</summary><div class="body">工程师们不必绝望。在某些系统里，速度与低拥堵比「活下来」更重要，而 Schmid 与 Bentert 的规则并不以优化这两者为目标。而在韧性确实重要的场合，两人现在正在研究：若允许每个数据包携带它最近经过的几个节点的记录，可被保护的网络类别是否会扩大。Bentert 很乐观：少数奇怪的构型也许仍无法覆盖，但「凡是由人或机器设计出来的，都会覆盖得到」。换句话说，韧性与其说是线路的属性，不如说是我们选择写进去的那套指令的属性。</div></details></div>
+  </div>
+  <aside class="col-q" id="questions">
+    <div class="collabel">题目 · 13 道</div>
+    <div class="qpanel">
+      <div class="qtabbar" role="tablist">
+        <button type="button" class="qtab-btn active" data-tab="tfng" role="tab">判断题 · 6</button>
+        <button type="button" class="qtab-btn" data-tab="mcq" role="tab">单选 · 3</button>
+        <button type="button" class="qtab-btn" data-tab="blank" role="tab">填空 · 4</button>
+        <span class="qprog" id="qprog">0 / 13</span>
+      </div>
+      
     <div class="quizbar">
       <button type="button" class="primary" data-action="grade">交卷批改</button>
       <button type="button" class="ghost" data-action="reset">重做</button>
@@ -257,9 +285,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     </div>
     <div class="score"></div>
 
-    <h3>Q1–Q6 判断题</h3>
-    <div class="instruction">Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.</div>
-    
+      <div class="qtab-panel active" data-panel="tfng">
+        <div class="instruction">Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.</div>
+        
     <div class="q" id="q1" data-q="1" data-kind="tfng" data-ans="TRUE">
       <div class="qtext"><span class="qn">Q1</span>The earliest transmission over Arpanet broke off before the complete word had got through.</div>
       <div class="tfng" data-q="1">
@@ -332,9 +360,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
         <p><span class="lbl">干扰项分析：</span>2020 年只找到两个，第四种是 Bentert 加入后才发现的，全套到 2026 年才证明完整。题干把「找到两个」夸大成「找全」，属时间与范围双重错误。</p>
       </div></details>
     </div>
-    <h3>Q7–Q9 单项选择</h3>
-    <div class="instruction">Choose the best answer, A, B, C or D.</div>
-    
+      </div>
+      <div class="qtab-panel" data-panel="mcq">
+        <div class="instruction">Choose the best answer, A, B, C or D.</div>
+        
     <div class="q" id="q7" data-q="7" data-kind="mcq" data-ans="A">
       <div class="qtext"><span class="qn">Q7</span>Why is it impractical for routers to recalculate shortest paths whenever a link fails?</div>
       <ul class="opts"><li data-k="A"><span class="k">A</span>The calculation depends on information about the whole network and takes far longer than a router can afford to wait.</li><li data-k="B"><span class="k">B</span>It cannot guarantee that a packet will reach the correct destination even when no link has failed.</li><li data-k="C"><span class="k">C</span>It obliges every router to store the full route that each packet has followed so far.</li><li data-k="D"><span class="k">D</span>It only produces workable results in networks that contain no loops at all.</li></ul>
@@ -365,7 +394,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
         <p><span class="lbl">干扰项分析：</span>B 抓住「加固手段反而带来隐患」这层反讽。A 与 F 段事实不符（Bentert 是刚结束博士后、被邀入组）；C 原文未比较新旧规则速度；D「从未被应用过」是原文没有的说法。</p>
       </div></details>
     </div>
-    
+      </div>
+      <div class="qtab-panel" data-panel="blank">
+        
     <h3>Q10–Q13 摘要填空</h3>
     <div class="instruction">Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.</div>
     <div class="summarytext"><p>The proof also yields a quick way of choosing routing rules, which work much like the trick for escaping a <input class="blank" id="b10" data-q="10" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q10" data-ans="maze">: always turn right. Networks that contain one of the four forbidden shapes cannot be rescued at all. Because these shapes are small, they occur as <input class="blank" id="b11" data-q="11" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q11" data-ans="minors"> in a great many networks, and <input class="blank" id="b12" data-q="12" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q12" data-ans="dense"> networks with many connections are the most likely to lack the property. The researchers now want to test whether letting each packet carry a record of the <input class="blank" id="b13" data-q="13" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q13" data-ans="last"> few nodes it has passed through would bring more networks under protection.</p></div>
@@ -406,20 +437,14 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
           <p><span class="lbl">失分提醒：</span>空格后紧跟 few nodes，只能填 last；不要填 previous（原文用 last）。</p>
         </div></details>
       </div>
-    
-    <div class="quizbar">
-      <button type="button" class="primary" data-action="grade">交卷批改</button>
-      <button type="button" class="ghost" data-action="reset">重做</button>
-      <button type="button" class="ghost" data-action="unlock">直接看全部解析</button>
-      <button type="button" class="ghost" data-action="copy">复制答案记录</button>
+      </div>
     </div>
-    <div class="score"></div>
-
+  </aside>
   </div>
 </section>
 
 <section id="vocab">
-  <h2>三 · 重点词汇 16 个</h2>
+  <h2>二 · 重点词汇 16 个</h2>
   <div class="vgrid">
       <div class="v">
         <div><span class="w">resilience</span><span class="ipa">/rɪˈzɪliəns/</span></div>
@@ -520,7 +545,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 </section>
 
 <section id="sentences">
-  <h2>四 · 长难句解析</h2>
+  <h2>三 · 长难句解析</h2>
   <div class="card">
       <div class="sent">
         <div class="en">In a paper presented at the Symposium on Theory of Computing in June 2026, Stefan Schmid and Matthias Bentert closed the question.</div>
@@ -555,7 +580,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 </section>
 
 <section id="synonyms">
-  <h2>五 · 同义替换表</h2>
+  <h2>四 · 同义替换表</h2>
   <div class="card" style="overflow-x:auto">
     <table><thead><tr><th>原文表达</th><th>题目常见替换</th><th>中文释义</th></tr></thead>
     <tbody><tr><td>lasted all of two characters before the network crashed</td><td>broke off before the complete word had got through</td><td>只传出两个字符就中断</td></tr><tr><td>survives any combination of link failures short of total disconnection</td><td>keeps working unless every path is cut</td><td>除彻底断开外都能挺过</td></tr><tr><td>shortest paths are a global problem</td><td>the calculation depends on the whole network</td><td>需要全局信息</td></tr><tr><td>A router has microseconds</td><td>far longer than a router can afford to wait</td><td>路由器等不起</td></tr><tr><td>Rules may not consult the route a packet has already travelled</td><td>is not allowed to take account of which routers it has passed through</td><td>不能参照已走过的路径</td></tr><tr><td>they exhibited a layout that cannot be made perfectly resilient</td><td>demonstrated that at least one network design cannot be made perfectly resilient</td><td>给出一个无法做到的反例</td></tr><tr><td>found two forbidden minors before getting stuck</td><td>had not identified every structure capable of blocking it</td><td>尚未找全</td></tr><tr><td>reduce to a finite list of so-called forbidden minors</td><td>turn an open question into a search for a limited set of shapes</td><td>化为有限清单</td></tr><tr><td>they turn up as minors in many networks</td><td>they occur as minors in a great many networks</td><td>以子式形式普遍出现</td></tr><tr><td>the more connected a network is, the more subgraphs it contains</td><td>adding links is what makes a network likely to contain the obstacles</td><td>越连通越容易中招</td></tr><tr><td>a record of the last few nodes it visited</td><td>a record of the last few nodes it has passed through</td><td>记录最近经过的节点</td></tr><tr><td>are not designed to optimise either</td><td>the rules pay no attention to speed or congestion</td><td>不以速度或拥堵为目标</td></tr></tbody></table>
@@ -563,7 +588,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 </section>
 
 <section id="plan">
-  <h2>六 · 今日学习流程</h2>
+  <h2>五 · 今日学习流程</h2>
   <div class="card"><ol class="check"><li>先用 20 分钟做完 13 题，不查词、不看译文；科技类长文容易在细节题上打转，先保证 13 题全都有答案。</li><li>对答案只看对错，把错题标成 T1/F1/N1，判断错的是「信息」还是「逻辑」。</li><li>逐题读解析，重点看「同义替换」那一行：本篇失分点集中在 global / local、forbidden / not allowed 这类抽象词上。</li><li>打开译文对照重读 A–H 八段，只处理卡住的那一句，尤其 C、E 两段的连锁因果。</li><li>过一遍 15 个词汇，跟读例句一遍，把 resilience、minor、obstruction 各造一个句子。</li><li>最后 5 分钟只看同义替换表，遮住右边，试着回忆题目怎么说。</li></ol></div>
 </section>
 
@@ -620,6 +645,17 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       var v = cur['b' + inp.dataset.q];
       if (v != null && inp.value !== v) inp.value = v;
     });
+    updateProg();
+  }
+
+  function updateProg(){
+    var cur = answersNow(), n = 0;
+    qBlocks.forEach(function(q){
+      var v = q.dataset.kind === 'blank' ? cur['b' + q.dataset.q] : cur[q.dataset.q];
+      if (v != null && String(v).trim() !== '') n++;
+    });
+    var el = document.getElementById('qprog');
+    if (el) el.textContent = n + ' / ' + qBlocks.length;
   }
 
   function mark(q, ok, got, ans){
@@ -665,7 +701,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     });
     try { localStorage.setItem(GKEY, '1'); } catch(e){}
     lockUI(true);
-    if (!silent) window.scrollTo({ top: document.getElementById('questions').offsetTop - 40, behavior: 'smooth' });
+    if (!silent && window.innerWidth < 1000) window.scrollTo({ top: document.getElementById('questions').offsetTop - 40, behavior: 'smooth' });
   }
 
   function reset(){
@@ -731,7 +767,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     if (e.target.matches && e.target.matches('input.blank')){
       state['b' + e.target.dataset.q] = e.target.value;
       e.target.classList.remove('ok','bad');
-      save();
+      save(); updateProg();
     }
   });
 
@@ -750,6 +786,18 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   if (tgl) tgl.addEventListener('click', function(){ document.body.classList.toggle('side-open'); });
   if (ovl) ovl.addEventListener('click', function(){ document.body.classList.remove('side-open'); });
   if (scl) scl.addEventListener('click', function(){ document.body.classList.remove('side-open'); });
+
+  // 题型标签页
+  var tabBtns = Array.prototype.slice.call(document.querySelectorAll('.qtab-btn'));
+  function showTab(name){
+    tabBtns.forEach(function(b){ b.classList.toggle('active', b.dataset.tab === name); });
+    Array.prototype.forEach.call(document.querySelectorAll('.qtab-panel'), function(pn){
+      pn.classList.toggle('active', pn.dataset.panel === name);
+    });
+    try { localStorage.setItem(KEY + '-tab', name); } catch(e){}
+  }
+  tabBtns.forEach(function(b){ b.addEventListener('click', function(){ showTab(b.dataset.tab); }); });
+  try { var savedTab = localStorage.getItem(KEY + '-tab'); if (savedTab) showTab(savedTab); } catch(e){}
 
   apply();
   // 刷新后恢复「已批改」状态
