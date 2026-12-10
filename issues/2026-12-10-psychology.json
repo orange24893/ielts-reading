@@ -2,449 +2,387 @@
   "date": "2026-12-10",
   "slot": 5,
   "topic": "心理",
-  "title": "What the Lab Never Heard",
-  "subtitle": "Two smartphone studies recorded older people talking about their lives — and found none of the memory gap the interview room keeps reporting.",
+  "title": "When a Diagnosis Travels",
+  "subtitle": "Anorexia looked different in Hong Kong before 1994. Are mental disorders universal, or does culture help build them?",
   "difficulty": "IELTS Academic 6.5–7.5",
   "minutes": 20,
   "source": {
-    "outlet": "Science News",
-    "headline": "Neuroscientists left the lab to study memory loss. The results were surprising",
-    "author": "Diana Kwon",
-    "published": "2026-06-11",
-    "url": "https://www.sciencenews.org/article/older-adults-memory-loss-outside-lab",
+    "outlet": "Aeon",
+    "headline": "Are mental illnesses universal, or are they culturally specific?",
+    "author": "Alexander Pereira",
+    "published": "2026-11-24",
+    "url": "https://aeon.co/essays/are-mental-illnesses-universal-or-are-they-culturally-specific",
     "adapted": true,
-    "note": "教学改写：原文为约 700 词的科普报道，本页在保留全部事实（两项研究的样本与年龄跨度、录音与推送方式、研究者姓名与所属机构、直接引语、结论与保留意见）的前提下扩写并分级至约 900 词，只补充背景解释、术语说明与段落过渡，未添加任何新的数据、人物或研究结论。A–H 分段、中文译文与题目均为本页所加。"
+    "note": "教学改写：为阅读教学压缩、改写并分级至约 950 词，删去原文对「神经计算机制」（NCM）的定义细节、哲学文献辩护与结尾方法讨论，保留 A–H 八段结构；所有个案、数字、人名、年份与作者观点均来自上述原文，未虚构任何来源或数据。"
   },
   "passage": [
     {
       "id": "A",
-      "en": "For decades, one of the standard findings in the psychology of ageing has been that older people struggle to recount the details of their own past. The evidence came from the laboratory. In a typical experiment a researcher sat with a volunteer, asked about events the volunteer had lived through, and later counted how much of each event had been recalled. Older adults consistently produced fewer details than younger ones, and the gap was even wider among people with dementia. Because the same pattern appeared in a clinical group, it was read as an early sign of cognitive decline — a shrinking of the record itself.",
-      "zh": "几十年来，老年心理学里一条标准结论是：上了年纪的人越来越难讲清自己过去的细节。证据来自实验室。在典型的实验里，研究者与志愿者坐下，询问志愿者亲历过的事件，随后清点每个事件被回忆起多少内容。老年人给出的细节一贯少于年轻人，而在痴呆症患者中差距更大。由于同样的模式也出现在临床群体身上，这一变化被解读为认知衰退的早期信号——仿佛记忆的记录本身在收缩。"
+      "en": "In November 1994, a fourteen-year-old girl named Charlene Hsu Chi-Ying collapsed on a busy Hong Kong pavement in her school uniform. She had starved herself to death. No doctor had diagnosed anorexia nervosa, because the diagnosis, in its Western form, was then almost unknown in East Asia. Her death changed that overnight. Newspapers called her a walking skeleton, and reporters reached for a template already waiting. Anorexia, readers learned, meant a distorted picture of one's own body and an intense fear of putting on weight, fuelled by a culture that prizes thinness. Public campaigns followed, and the word soon entered ordinary conversation.",
+      "zh": "1994 年 11 月，一个名叫徐子盈的十四岁女孩穿着校服，倒在了香港一条繁忙的人行道上。她把自己饿死了。没有医生诊断过神经性厌食症，因为这个诊断的西方版本当时在东亚几乎无人知晓。她的死一夜之间改变了这一点。报纸称她为「行走的骷髅」，记者们伸手去拿一个早已备好的模板。读者由此得知：厌食症意味着对自身身体的扭曲认知，以及一种对增重的强烈恐惧，其背后是一种崇尚瘦的文化。公众宣传随之而来，很快这个词就进入了日常语汇。"
     },
     {
       "id": "B",
-      "en": "Matthew Grilli, a psychologist at the University of Arizona in Tucson, was not convinced that such experiments measured memory rather than the measuring. Interview studies, he points out, have shaped the textbook account of ageing for decades. What he and his colleagues wanted to know was narrow and practical: would the laboratory result survive outside the laboratory? If part of the deficit is manufactured by the setting, then a good deal of what is said about normal ageing rests on an artefact. Two recent studies, both built around smartphones rather than interview rooms, suggest exactly that.",
-      "zh": "亚利桑那大学图森分校的心理学家马修·格里利并不认为这些实验测到的是记忆，而不是测量方式本身。他指出，几十年来正是访谈式研究塑造了教科书里关于老化的说法。他与同事想弄清的问题既具体又实际：实验室里的结果出了实验室还成立吗？如果这种「缺陷」有一部分是情境造出来的，那么关于正常老化的大量说法就建立在一个假象之上。两项新研究都把手机而不是访谈室当作工具，结论恰恰指向这一点。"
+      "en": "For years before that death, the psychiatrist Sing Lee had been quietly studying a small group of Hong Kong women starving themselves to dangerous weights. Most of them did not obsess over their bodies and did not fear becoming fat. They complained instead of physical troubles: uncomfortable bloating, a complete loss of appetite. The cognitive signature of Western anorexia, a distorted body image, was largely missing. By 2007, more than three-quarters of the anorexic patients Lee treated named a fear of fatness as a central motive, and anorexia in Hong Kong had become common, affecting roughly one schoolgirl in two hundred — a rate comparable with that of the United States.",
+      "zh": "在那次死亡之前的几年里，精神科医生李诚一直在默默研究一小群把自己饿到危险体重的香港女性。她们中的大多数人并不执念于体型，也不害怕变胖。她们抱怨的其实是身体上的不适：难受的腹胀、完全没有食欲。西方厌食症的那块认知标志——扭曲的身体意象——在她们身上基本缺席。到 2007 年，李诚治疗的厌食症病人中超过四分之三把「怕胖」列为核心动机，而厌食症在香港已变得普遍，大约每两百名女学生中就有一人——这一比例与美国相当。"
     },
     {
       "id": "C",
-      "en": "The first, accepted for publication in the Journal of Experimental Psychology: General, recruited 24 young adults aged 18 to 28 and 50 older adults aged 61 to 81. Each downloaded an app that recorded thirty seconds of audio at random, five times an hour, for fourteen hours a day, over ten continuous days. The sample was small by the standards of survey research but unusual in its intimacy: the app captured what people said when nobody had asked them to remember anything. The team then sifted through the recordings for moments when someone shared a memory from their own life and analysed the content of those recollections. Every participant also came into the laboratory for the traditional interview-based assessment, so that the two settings could be compared directly.",
-      "zh": "第一项研究已被《实验心理学杂志：综合》接受发表，招募了 24 名 18 至 28 岁的年轻人和 50 名 61 至 81 岁的年长者。每人下载一款应用，在连续十天里，随机录下三十秒音频，每小时五次，每天十四小时。按调查研究的尺码衡量，这个样本很小，但它的私密程度少见：应用录下的，是没人要求他们回忆任何事情时他们自己说的话。随后团队在这些录音里筛出有人讲述自己亲身经历的时刻，并分析这些回忆的内容。每位参与者还到实验室接受传统的访谈式评估，以便两种情境可以直接对照。"
+      "en": "Anorexia is one entry in a long catalogue of cases in which culture appears to mould mental disorder. Anthropologists have described idioms of distress: socially learned, socially sanctioned ways of communicating unusual mental states. Hallucinations are read as spirit possession in many societies, as with Zār in northeast Africa. Even depression looks different from place to place. In China, patients who meet Western criteria for depression tend to report somatic complaints — fatigue, insomnia, headaches — rather than psychological ones such as low self-esteem. Such variation raises an awkward question. A disorder is normally assumed to be a fault inside a person, with culture shaping only how that fault is expressed. Can culture reach deeper, and reshape the fault itself?",
+      "zh": "厌食症只是「文化似乎在塑造精神障碍」这一长长清单上的一例。人类学家描述过「痛苦习语」：社会习得、社会认可的表达异常心理状态的方式。在许多社会里，幻觉被解读为神灵附体，比如非洲东北部的 Zār。就连抑郁症在不同地方的样子也不一样。在中国，符合西方抑郁症标准的病人往往主诉躯体不适——疲倦、失眠、头痛——而不是自卑这类心理症状。这种差异引出一个棘手的问题。我们通常假定障碍是某个人内部出了毛病，文化只影响这个毛病如何被表达。文化能伸得更深，把这个毛病本身也重塑吗？"
     },
     {
       "id": "D",
-      "en": "The recordings were unscripted, catching memory as it is normally used — in ordinary talk rather than in reply to a researcher's question. And in that everyday conversation the older group recounted their past in as much detail as the younger group: the difference was not statistically significant. The same volunteers, moved into the interview room, showed the familiar gap. For Grilli, the implication is that researchers 'may need to take a step back' from assumptions about how memory changes with age, since laboratory work 'might not be capturing the whole picture'.",
-      "zh": "这些录音没有脚本，捕捉的是记忆被正常使用时的样子——出现在日常闲聊里，而不是在回答研究者的提问时。而在这种日常对话中，年长组讲述往事的细致程度与年轻组相当：差别在统计上并不显著。同一批志愿者一旦坐进访谈室，熟悉的差距又出现了。在格里利看来，这意味着研究者或许「需要退后一步」，重新审视关于记忆随年龄变化的种种假设，因为实验室里的工作「可能并没有捕捉到全貌」。"
+      "en": "Three ways in which culture shapes disorder are widely accepted. The first is through our concepts: psychiatric categories can be quietly bent by social forces, since what counts as normal or pathological is settled by prevailing norms. In 1851, American doctors diagnosed drapetomania in enslaved Black people who ran away, a category that existed only because escape from slavery was taken as proof of illness. The second is by modulating outcomes. Poverty, discrimination, isolation and poor access to care raise the prevalence of disorder; migrants and their children, for instance, develop schizophrenia at about three times the rate of the native-born. The third is by shaping lived experience: HIV is the same disease everywhere, but the experience of AIDS varies enormously.",
+      "zh": "文化塑造障碍的方式中，有三种被广泛接受。第一种是通过我们的概念：精神科分类会被社会力量悄悄掰弯，因为什么算正常、什么算病态由当时的规范决定。1851 年，美国医生给逃跑的、被奴役的黑人诊断出「逃跑狂」——这个类别之所以存在，只是因为「逃跑」被当成了有病的证据。第二种是通过调节结果：贫困、歧视、孤立与就医困难会提高患病率；例如移民及其子女患精神分裂症的比例约为本地出生者的三倍。第三种是通过塑造亲历经验：HIV 在哪儿都是同一种疾病，但艾滋病的体验差别巨大。"
     },
     {
       "id": "E",
-      "en": "A second study, published in January in the Proceedings of the National Academy of Sciences, pushed the method further. Instead of recording sound, the team pinged more than 3,800 adults aged 18 to 89 at intervals through the day and asked what they were thinking about, including thoughts that drifted back to earlier periods of their lives. Here older adults reported their past thoughts with greater specificity and vividness than their younger counterparts — the reverse of the laboratory pattern, and in a sample more than fifty times larger than the first.",
-      "zh": "第二项研究于一月发表在《美国国家科学院院刊》，把方法又推了一步。团队不改录音，而是在一天中分时段向 3800 多名 18 至 89 岁的成年人推送提醒，询问他们此刻在想什么，其中包括飘回早年生活的念头。在这一项里，年长成人讲述过往念头时，比年轻组更具体、更鲜明——与实验室里的模式正好相反，而样本量是前者的五十多倍。"
+      "en": "The Hong Kong case is usually explained as the first two interacting. A Western concept of anorexia arrived, was taken up by clinicians and the public, and encouraged new ways of describing distress, which produced new symptoms. The philosopher Ian Hacking called this a looping effect: concepts and experience continually remake each other. But a loop of that kind still leaves the underlying machinery untouched. The machinery matters, because mental disorders are extraordinarily heterogeneous: one study of 3,703 depressed patients found 1,030 distinct combinations of symptoms. Part of that variety may come from culture. Whether culture can reach the machinery depends on how plastic it is, and on whether cultural factors can get at it.",
+      "zh": "香港这个案例通常被解释为前两种方式相互作用的结果：一个西方的厌食症概念传入，被临床医生和公众接受，催生了描述痛苦的新方式，而这些方式又产生了新的症状。哲学家伊恩·哈金称之为「循环效应」：概念与经验不断互相重塑。但这样的循环仍然没有触动底层机制。而机制很重要，因为精神障碍极其异质：一项针对 3,703 名抑郁症患者的研究发现了 1,030 种不同的症状组合。这种多样性中有一部分可能来自文化。文化能否触到机制，取决于这套机制有多可塑，以及文化因素能否接近它。"
     },
     {
       "id": "F",
-      "en": "Why the difference between the two settings appears only in older participants is not yet explained. Jessica Andrews-Hanna, a cognitive neuroscientist at Arizona and a co-author of both papers, offers two possibilities. The laboratory is less familiar to older volunteers than to younger ones, who are often students on the campus where the work is done; and the experimenters are usually young adults themselves, which may lead older people to supply more background context before they describe what they remember. Neither factor would show up in a recording of an ordinary conversation.",
-      "zh": "为什么两种情境的差异只出现在年长参与者身上，目前还没有解释。亚利桑那大学的认知神经科学家、两篇论文的共同作者杰西卡·安德鲁斯-汉纳提出两种可能。实验室对年长志愿者来说不如对年轻志愿者熟悉，后者常常就是开展研究那座校园里的学生；而实验者本身通常也是年轻人，这可能让年长者觉得，在讲述自己记得的内容之前，得先把背景交代清楚。这两个因素在寻常对话的录音里都不会出现。"
+      "en": "In general medicine the answer is usually no. Antibiotics can push tuberculosis into a drug-resistant form needing new treatment, but the beliefs of the doctor who over-prescribes them make no difference to the bacterium. A crisp line between illness and disease therefore works for cholera or cancer, but psychiatry is different on two counts. First, its defining features are thoughts, feelings and behaviour, precisely what culture shapes. A cardiologist does not consult a patient's beliefs to explain a leaking valve; a psychiatrist diagnoses from signs and from self-reports, such as low self-esteem or a fear of fatness. Second, no mental disorder has an established pathophysiology. There is no chemical imbalance to point to. Yet the American Psychiatric Association defines disorder as a dysfunction in the individual, and the National Institute of Mental Health describes disorders of brain circuits — a bet that deeper internal structures will one day explain why symptoms cluster.",
+      "zh": "在普通医学里，答案通常是否定的。抗生素可以把结核病推向一种需要新诊断、新疗法的耐药形态，但滥开抗生素的医生持什么信念，对细菌毫无影响。因此把「病痛」与「疾病」截然分开，对霍乱或癌症行得通。精神科有两点不同。第一，它的界定性特征是思维、情绪与行为，恰恰是文化所塑造的东西。心脏科医生不会询问病人的信念来解释一个漏了的心脏瓣膜；精神科医生却依据体征与自我报告来诊断，比如自卑或怕胖。第二，没有任何精神障碍有确立的病理生理机制。没有「化学失衡」可指。然而美国精神医学学会把障碍定义为「个体内部的功能失调」，美国国家精神卫生研究所则把它们描述为「大脑回路的障碍」——这是赌更深层的内部结构终能解释症状为何成群出现。"
     },
     {
       "id": "G",
-      "en": "None of this establishes that the recorded memories were accurate. It is still unclear whether participants recalled events as they happened, and the studies did not set out to check. Andrews-Hanna suggests that the question may matter less than it seems: the way people privately experience and share their memories from day to day could be a more sensitive marker of disease-related cognitive decline than the accuracy of their descriptions. Daniel Schacter, a psychologist at Harvard who was not involved in the work, agrees that research on ageing needs to leave the laboratory and examine memory in a more naturalistic context. He adds that a person's narrative style can itself explain some of the differences reported in interview studies.",
-      "zh": "这些都不足以证明被录下的记忆是准确的。参与者是否按事情发生的原样回忆，目前仍不清楚，两项研究也并未打算核查这一点。安德鲁斯-汉纳认为，这个问题或许没有看上去那么要紧：人们在日常生活中私下体验并讲述记忆的方式，可能比描述本身准不准确，更是疾病相关认知衰退的敏感标志。未参与该研究的哈佛大学心理学家丹尼尔·沙克特也认为，老化研究需要走出实验室，在更自然的情境中考察记忆。他补充说，一个人的叙述风格本身，就能解释访谈研究中报告的部分差异。"
+      "en": "Call such structures neurocomputational mechanisms. Universalism holds that they are culturally invariant: a disorder is like a hydrangea, blue in acid soil and pink in chalky soil, yet the same plant underneath. The alternative, which I favour, is deep shaping. For it to work, mechanisms must be plastic — capable of being reconfigured. Close one eye of a kitten during a critical period and its visual cortex rewires, and stays rewired. And they must be coupled to culture. Literacy is the clearest example: reading is only about five thousand years old, too recent for evolution to have installed a specialised module, yet learning to read, even in adulthood, tunes a patch of visual cortex to written words. Emotion may work the same way: constructionists such as Lisa Feldman Barrett argue that the brain builds each emotion from bodily signals, past experience and concepts absorbed from culture.",
+      "zh": "可以把这类结构称为「神经计算机制」。普遍主义认为它们在文化上恒定不变：障碍就像绣球花，在酸性土壤里开蓝花、在白垩土里开粉花，但底下还是同一株植物。我倾向的另一种看法是「深度塑造」。要成立，机制必须可塑——能被重新配置。在关键期把小猫的一只眼遮住，它的视觉皮层会重新布线，而且不再改回来。机制还必须与文化耦合。读写是最清楚的例子：阅读只有大约五千年历史，对进化来说太短，来不及装上专门模块；可即便是成年后学会阅读，也会让一小片视觉皮层专门对书面词形敏感。情绪也许同理：以丽莎·费尔德曼·巴雷特为代表的建构主义者认为，大脑是当场用身体信号、过往经验以及从本文化吸收的概念，把每一种情绪拼装出来的。"
     },
     {
       "id": "H",
-      "en": "Brian Levine, of the Baycrest Academy for Research and Education in Toronto, is careful to keep the finding in proportion. Ageing does affect memory, he says: difficulty in recalling the details of past episodes is one of the most common complaints of growing older. What may differ is the use older adults make of their memories. 'When we bring them into the lab and test them on things that are not optimized to their needs,' he argues, 'then they're going to look more impaired than they really are.' The lesson is less that ageing leaves memory untouched than that a measurement taken in the wrong room can be mistaken for a change in the mind.",
-      "zh": "多伦多贝克莱斯特研究教育学院的布莱恩·莱文则谨慎地把这一发现放回恰当的分量上。他说，老化确实会影响记忆：难以回忆起过往片段的细节，是年长者最常见的抱怨之一。可能不同的是年长者使用记忆的方式。「当我们把他们带进实验室，用并不针对他们需求优化的任务去测他们，」他论证道，「他们看上去就会比实际受损得更严重。」这里要学到的，与其说是老化根本没动记忆，不如说是：在错误的房间里量出来的东西，会被误当成心智的变化。"
+      "en": "If deep shaping is right, the implications are uncomfortable. Disorders may be local: stable within one cultural setting, and not generalisable beyond it — what the philosopher Dominic Murphy calls particularism. The anorexia Lee documented before 1994 and the anorexia he documented afterwards may not be the same condition. This also explains an expensive disappointment. Thomas Insel, then director of the National Institute of Mental Health, spent thirteen years and some twenty billion dollars on the genetics and neuroscience of mental illness; in 2017 he conceded that the work had produced plenty of papers but had not moved the needle for patients. That is not an argument against biology. It is an argument against assuming, without evidence, that psychiatry's categories travel as freely as a diagnosis of diabetes.",
+      "zh": "如果「深度塑造」是对的，后果并不令人舒服。障碍可能是地方性的：在某一文化情境内部稳定，却无法推广到之外——哲学家多米尼克·墨菲称之为「特殊主义」。李诚在 1994 年前记录的那种厌食症，与他在 1994 年后记录的那种，可能根本不是同一种状况。这还解释了一次昂贵的失望。时任美国国家精神卫生研究所所长的托马斯·因塞尔，在精神疾病的遗传学与神经科学上花了十三年、大约两百亿美元；2017 年他承认，这些工作产生了大量论文，却没有为病人「推动指针」。这不是反对生物学的论证，而是反对在没有证据的情况下假定：精神科的分类能像糖尿病的诊断一样自由通行。"
     }
   ],
   "questions": {
     "tfng": [
       {
         "n": 1,
-        "stmt": "In laboratory research on memory for past events, volunteers are normally questioned by a researcher.",
-        "ans": "TRUE",
-        "para": "A",
-        "ev": "In a typical experiment a researcher sat with a volunteer, asked about events the volunteer had lived through",
-        "syn": "are normally questioned by a researcher ↔ in a typical experiment a researcher … asked about events",
-        "why": "原文把「研究者提问、事后清点细节」写成典型做法，并说明这一结论建立在数十年的实验室研究之上，因此命题成立。误选 NOT GIVEN 是把 in a typical experiment 当成「只是举了一例」，忽略了前一句 decades of lab research 已说明这是常规程序。"
+        "stmt": "Most of the women studied by Sing Lee before 1994 were desperate to become thinner.",
+        "ans": "FALSE",
+        "para": "B",
+        "ev": "Most of them did not obsess over their bodies and did not fear becoming fat.",
+        "syn": "were desperate to become thinner ↔ did not fear becoming fat / did not obsess over their bodies",
+        "why": "B 段直接否定了这一点：多数病人不执念体型、不怕变胖，主诉是腹胀和没食欲。选 TRUE 是把「自我饥饿」等同于「想变瘦」；选 NOT GIVEN 是没看到原文其实有明确否定句——信息既然给了，就不是 NG。"
       },
       {
         "n": 2,
-        "stmt": "In the first study, the older participants gave noticeably less detail than the younger ones during ordinary conversation.",
-        "ans": "FALSE",
-        "para": "D",
-        "ev": "the older group recounted their past in as much detail as the younger group: the difference was not statistically significant",
-        "syn": "gave noticeably less detail ↔ in as much detail … not statistically significant",
-        "why": "原文说日常对话中两组细致程度相当、差异不显著，命题正好相反。误选 TRUE 是把 A 段的实验室结果搬到 D 段的日常对话上——本期真正要考的就是这两个场景的落差。"
+        "stmt": "Anorexia among Hong Kong schoolgirls is now at a level similar to that in the United States.",
+        "ans": "TRUE",
+        "para": "B",
+        "ev": "affecting roughly one schoolgirl in two hundred — a rate comparable with that of the United States",
+        "syn": "at a level similar to ↔ a rate comparable with",
+        "why": "原文用 comparable with 直接给出与美国可比。干扰点是「两百分之一」这个数字看起来很小，但作者比较的是比例本身，不是绝对人数。"
       },
       {
         "n": 3,
-        "stmt": "Volunteers in the first study were paid for the days they spent recording.",
-        "ans": "NOT GIVEN",
-        "para": "C",
-        "ev": "C 段只交代了招募人数、年龄段、录音频率与时长、录音内容的筛选方式，以及随后的实验室评估，未提及任何报酬或补偿",
-        "syn": "were paid ↔ 原文对报酬只字未提",
-        "why": "原文没有任何关于报酬的信息，既不能证实也不能否定。误选 TRUE 多半是按「心理学实验一般会给被试付费」的常识推的——常识不能代替原文；误选 FALSE 则是把「未提及」当成「明确没有」。"
+        "stmt": "The writer accepts that cultural beliefs can reshape a bodily disease such as tuberculosis just as they reshape a mental disorder.",
+        "ans": "FALSE",
+        "para": "F",
+        "ev": "the beliefs of the doctor who over-prescribes them make no difference to the bacterium",
+        "syn": "can reshape a bodily disease ↔ make no difference to the bacterium",
+        "why": "原文明确说：普通医学里文化对疾病的答案是「通常不」，医生持什么信念对细菌毫无影响。作者正是用这一点反衬精神科的不同，所以把两者说成同样可塑是反的。"
       },
       {
         "n": 4,
-        "stmt": "Levine accepts that getting older does make some memory tasks harder.",
-        "ans": "TRUE",
-        "para": "H",
-        "ev": "Ageing does affect memory, he says: difficulty in recalling the details of past episodes is one of the most common complaints of growing older.",
-        "syn": "make some memory tasks harder ↔ difficulty in recalling the details of past episodes",
-        "why": "他先承认老化确实影响记忆，再指出实验室任务会夸大受损程度，两句并不矛盾。误选 FALSE 是把「反对夸大」读成「否认老化影响记忆」——他的立场是分寸问题，不是有无问题。"
+        "stmt": "Most psychiatrists today reject the definition of mental disorder used by the American Psychiatric Association.",
+        "ans": "NOT GIVEN",
+        "para": "F",
+        "ev": "the American Psychiatric Association defines disorder as a dysfunction in the individual",
+        "syn": "most psychiatrists reject ↔ （原文只给出该学会的定义，未提同行是否接受）",
+        "why": "原文只陈述了 APA 的定义与 NIMH 更激进的表述，没有关于「多数精神科医生是否接受/反对」的任何信息。被质疑的是「生物学解释能否兑现」，不是定义本身被否定，所以是 NG 而不是 FALSE。"
       }
     ],
     "mcq": [
       {
         "n": 5,
-        "q": "According to paragraph F, why might older volunteers do worse in a laboratory than in daily life?",
+        "q": "What did Ian Hacking mean by the 'looping effect' described in paragraph E?",
         "opts": [
-          "They are usually tested by researchers of their own age.",
-          "The setting is unfamiliar to them and the interviewer is typically young.",
-          "They are less willing than students to talk about their past.",
-          "Their memory fades faster once a recording device is present."
+          "A disorder becomes more severe each time it is formally diagnosed.",
+          "Concepts and the experience of a disorder keep reshaping one another.",
+          "Western categories are imported into countries that lacked them.",
+          "Patients unconsciously copy the symptoms of others in the same clinic."
         ],
         "ans": 1,
-        "para": "F",
-        "ev": "The laboratory is less familiar to older volunteers … and the experimenters are usually young adults themselves, which may lead older people to supply more background context",
-        "syn": "unfamiliar setting + young interviewer ↔ less familiar … experimenters are usually young adults",
-        "why": "B 把原文给出的两个可能原因合在一处。A 与原文相反（实验者通常年轻）；C 原文只说年长者可能要多交代背景，并未说不愿意谈；D 的「录音设备导致记忆衰退加快」原文没有，属自造因果。"
+        "para": "E",
+        "ev": "concepts and experience continually remake each other",
+        "syn": "keep reshaping one another ↔ continually remake each other",
+        "why": "B 是原文定义的同义改写。C 只描述了「概念传入」这一层，是循环的起点而不是循环本身；A 原文没说「越诊断越重」；D 是原文没提的自造细节。"
       },
       {
         "n": 6,
-        "q": "What does Andrews-Hanna say about whether the recorded memories were accurate?",
+        "q": "Why does the writer discuss research on reading in paragraph G?",
         "opts": [
-          "The team confirmed them by asking the participants' relatives.",
-          "They turned out to be more accurate in older adults than in younger ones.",
-          "This has not been established, and how memories are shared may matter more.",
-          "Accuracy was the main measure the two studies set out to test."
+          "To show that a cultural practice can reorganise neural mechanisms.",
+          "To argue that children should be taught to read at an earlier age.",
+          "To prove that the brain contains a specialised area for written language.",
+          "To suggest that alphabetic scripts are easier to learn than other scripts."
         ],
-        "ans": 2,
+        "ans": 0,
         "para": "G",
-        "ev": "It is still unclear whether participants recalled events as they happened … could be a more sensitive marker of disease-related cognitive decline than the accuracy of their descriptions",
-        "syn": "has not been established + may matter more ↔ still unclear … a more sensitive marker … than the accuracy",
-        "why": "C 保留了原文两层意思：准确性未定，但「怎么讲」可能比「讲得准不准」更有指示意义。A 原文从未提到向亲属核实；B 把「更具体更鲜明」偷换成「更准确」，是本期最典型的偷换；D 与原文相反，研究并未打算核查准确性。"
+        "ev": "learning to read, even in adulthood, tunes a patch of visual cortex to written words",
+        "syn": "reorganise neural mechanisms ↔ tunes a patch of visual cortex",
+        "why": "这个例子用来论证「耦合」这个条件：文化内容能改造神经机制。C 与原文相反——原文说五千年太短，进化来不及装专门模块；B、D 是原文没有的教育政策或难易比较。"
       },
       {
         "n": 7,
-        "q": "What is Levine's point when he refers to tests that are 'not optimized to their needs'?",
+        "q": "What conclusion does the writer draw from the outcome of the research programme led by Thomas Insel?",
         "opts": [
-          "Laboratory tasks can make older adults appear worse than they are.",
-          "Older adults should only ever be assessed inside their own homes.",
-          "The memory complaints that older people report are exaggerated.",
-          "Younger adults are an unsuitable group to compare older adults with."
+          "Neuroscience has no contribution to make to the treatment of mental illness.",
+          "Biomedical assumptions cannot simply be transferred from general medicine to psychiatry.",
+          "Public funding for psychiatric research should be reduced.",
+          "Mental disorders are caused mainly by social and economic conditions."
         ],
-        "ans": 0,
+        "ans": 1,
         "para": "H",
-        "ev": "test them on things that are not optimized to their needs … then they're going to look more impaired than they really are",
-        "syn": "appear worse than they are ↔ look more impaired than they really are",
-        "why": "A 就是该引语的直接改写。B 说过头了：他强调测量要合适，并未主张只能在家测；C 与原文相反，他把这类抱怨称为最常见的抱怨之一，等于承认其真实；D 原文的对照是「任务 vs 需求」，不是「年轻人 vs 老年人」。"
+        "ev": "That is not an argument against biology. It is an argument against assuming, without evidence, that psychiatry's categories travel as freely as a diagnosis of diabetes.",
+        "syn": "cannot simply be transferred ↔ travel as freely as a diagnosis of diabetes",
+        "why": "作者特意声明「不是反对生物学」，反对的是照搬普通医学的假设，所以 B 准确，A、C 都被这句否认挡住（作者没主张削减经费）。D 把「文化参与构成障碍」夸大成「主要由社会因素造成」，属过度推断。"
       }
     ],
-    "summary": {
-      "intro": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
-      "parts": [
-        "Two smartphone studies challenge the laboratory picture of ageing. In the first, older and younger volunteers described their past in comparable detail during ordinary talk, so the gap between them was not statistically [[10]]. The much larger second study went further: there, older adults reported earlier thoughts with greater [[11]] and vividness than younger ones. What the recordings cannot show is whether events were remembered correctly — that remains [[12]] — and Andrews-Hanna argues that how memories are shared may be the more telling signal. Levine's warning is that tasks which are not [[13]] to older people's needs will make them appear worse than they are."
-      ],
-      "items": [
-        {
-          "n": 10,
-          "ans": "difference",
-          "para": "D",
-          "ev": "the difference was not statistically significant",
-          "syn": "the gap … was not statistically ___ ↔ the difference was not statistically significant",
-          "note": "只填名词 difference，不能填 significant（形容词，且空格前已有 statistically）；也不能填 gap——题干已用掉 gap，原文这一处的主语是 the difference。",
-          "ctx": "not statistically ______"
-        },
-        {
-          "n": 11,
-          "ans": "specificity",
-          "para": "E",
-          "ev": "older adults reported their past thoughts with greater specificity and vividness",
-          "syn": "greater ___ and vividness ↔ with greater specificity and vividness",
-          "note": "与 vividness 并列，只能填 specificity；拼写易错在 -ci- 与 -ty，别写成 specifity。填 detail 不对：原文并列位置没有这个词。",
-          "ctx": "greater ______ and vividness"
-        },
-        {
-          "n": 12,
-          "ans": "unclear",
-          "para": "G",
-          "ev": "It is still unclear whether participants recalled events as they happened",
-          "syn": "remains ___ ↔ is still unclear",
-          "note": "空格在 remains 之后，需要形容词，原文对应词是 unclear。填 unknown 意思通，但原文用的是 unclear，本题要求从原文取词。",
-          "ctx": "that remains ______"
-        },
-        {
-          "n": 13,
-          "ans": "optimized",
-          "para": "H",
-          "ev": "test them on things that are not optimized to their needs",
-          "syn": "not ___ to older people's needs ↔ not optimized to their needs",
-          "note": "照抄原文拼写 optimized；后面接介词 to，不能换成 suitable（suitable 不与 to their needs 搭配），且本题要求原文用词。",
-          "ctx": "not ______ to older people's needs"
-        }
-      ]
-    },
     "gapfill": {
       "intro": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
       "items": [
         {
           "n": 8,
-          "stem": "In the first study, volunteers carried an app that captured short pieces of [[8]] five times every hour.",
-          "ans": "audio",
-          "para": "C",
-          "ev": "recorded thirty seconds of audio at random, five times an hour",
-          "syn": "captured short pieces of ___ five times every hour ↔ recorded thirty seconds of audio … five times an hour",
-          "note": "只填名词 audio。写 sound 意思通但原文用的词是 audio；写 thirty seconds 会被判错，因为题干已用 five times every hour 对应原文频率，空格要的是被录下的东西。"
+          "stem": "American doctors invented the category 'drapetomania' for enslaved people who had [[8]].",
+          "ans": "ran away",
+          "para": "D",
+          "ev": "American doctors diagnosed drapetomania in enslaved Black people who ran away",
+          "syn": "invented the category for people who had ___ ↔ diagnosed drapetomania in ... people who ran away",
+          "note": "答案必须是原文动词短语 ran away（两个词）；填 escape 意思对，但原文这个词不是这么写的，且题干用 had，后面要接过去式或过去分词短语。"
         },
         {
           "n": 9,
-          "stem": "Levine points out that struggling to recall the details of past episodes is one of the most frequent [[9]] of growing older.",
-          "ans": "complaints",
+          "stem": "Migrants and their children are about three times as likely as the [[9]] to develop schizophrenia.",
+          "ans": "native-born",
+          "para": "D",
+          "ev": "develop schizophrenia at about three times the rate of the native-born",
+          "syn": "three times as likely as the ___ ↔ three times the rate of the native-born",
+          "note": "原文是 native-born（带连字符，算一个词）；不要展开成 people born in the country，那是若干个词，超字数。"
+        }
+      ]
+    },
+    "summary": {
+      "intro": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "parts": [
+        "Psychiatry's official manuals treat a mental disorder as a [[10]] in the individual, and the National Institute of Mental Health goes further, calling such conditions disorders of brain [[11]]. Universalism assumes that the mechanisms behind these conditions are the same everywhere. The writer's alternative, deep shaping, requires those mechanisms to be both plastic and [[12]] to cultural input. If he is right, a disorder may be stable only within one cultural setting, which supports a [[13]] about mental disorder."
+      ],
+      "items": [
+        {
+          "n": 10,
+          "ans": "dysfunction",
+          "para": "F",
+          "ev": "defines disorder as a dysfunction in the individual",
+          "syn": "a ___ in the individual ↔ a dysfunction in the individual",
+          "note": "原文就是 dysfunction，不要填 problem 或 disorder——空格后已接 in the individual，填 disorder 会变成「个体内部的障碍」，与 APA 的措辞不符。",
+          "ctx": "a ______ in the individual"
+        },
+        {
+          "n": 11,
+          "ans": "circuits",
+          "para": "F",
+          "ev": "describes disorders of brain circuits",
+          "syn": "disorders of brain ___ ↔ disorders of brain circuits",
+          "note": "必须是复数 circuits；原文固定搭配 disorders of brain circuits，填 wiring 或 neurons 都不是原文用词。",
+          "ctx": "disorders of brain ______"
+        },
+        {
+          "n": 12,
+          "ans": "coupled",
+          "para": "G",
+          "ev": "they must be coupled to culture",
+          "syn": "plastic and ___ to cultural input ↔ plastic ... coupled to culture",
+          "note": "原文是 coupled to culture，题干改成 coupled to cultural input，答案词形不变。别填 connected——意思近但原文用词不同，摘要填空要求从原文取词。",
+          "ctx": "plastic and ______ to cultural input"
+        },
+        {
+          "n": 13,
+          "ans": "particularism",
           "para": "H",
-          "ev": "difficulty in recalling the details of past episodes is one of the most common complaints of growing older",
-          "syn": "most frequent ___ ↔ most common complaints",
-          "note": "填复数 complaints（one of the most… 后面必须是复数）。difficulty 已被题干用来改写前半句，不能再填。"
+          "ev": "what the philosopher Dominic Murphy calls particularism",
+          "syn": "supports a ___ about mental disorder ↔ calls particularism",
+          "note": "空格前是 a，需要单数名词 particularism；填 local 会变成形容词，而且 local 在原文是修饰 disorders 的。",
+          "ctx": "supports a ______ about mental disorder"
         }
       ]
     }
   },
   "vocab": [
     {
-      "w": "autobiographical",
-      "ipa": "/ˌɔːtəbaɪəˈɡræfɪkl/",
-      "pos": "adj.",
-      "cn": "自传性的；（记忆）关于本人经历的",
-      "ex": "Autobiographical memory is the record of what happened to you, not of what happened in general.",
-      "ex_cn": "自传体记忆记录的是发生在你身上的事，而不是一般发生的事。"
+      "w": "anorexia nervosa",
+      "ipa": "/ˌænəˈreksiə nɜːˈvəʊsə/",
+      "pos": "n.",
+      "cn": "神经性厌食症（一种进食障碍）",
+      "ex": "Anorexia nervosa is often driven by an intense fear of gaining weight rather than by a loss of appetite.",
+      "ex_cn": "神经性厌食症往往源于对增重的强烈恐惧，而不是食欲丧失。"
     },
     {
-      "w": "recount",
-      "ipa": "/rɪˈkaʊnt/",
+      "w": "dysmorphia",
+      "ipa": "/dɪsˈmɔːfiə/",
+      "pos": "n.",
+      "cn": "体象扭曲、（对自身外形的）认知障碍",
+      "ex": "Body dysmorphia makes patients perceive their own bodies as larger than they are.",
+      "ex_cn": "体象扭曲让病人把自己的身体看成比实际更大。"
+    },
+    {
+      "w": "somatic",
+      "ipa": "/səʊˈmætɪk/",
+      "pos": "adj.",
+      "cn": "躯体的、身体上的（相对于心理的）",
+      "ex": "In many cultures depression is reported through somatic complaints such as fatigue and headaches.",
+      "ex_cn": "在许多文化里，抑郁是通过疲倦、头痛等躯体不适来表达的。"
+    },
+    {
+      "w": "idiom of distress",
+      "ipa": "/ˈɪdiəm əv dɪˈstres/",
+      "pos": "n.",
+      "cn": "痛苦习语（某个社会认可的表达心理痛苦的方式）",
+      "ex": "Spirit possession can function as an idiom of distress where other forms of complaint are unavailable.",
+      "ex_cn": "在缺乏其他申诉方式的地方，神灵附体可以充当一种痛苦习语。"
+    },
+    {
+      "w": "sanctioned",
+      "ipa": "/ˈsæŋkʃənd/",
+      "pos": "adj.",
+      "cn": "被（社会）认可、准许的",
+      "ex": "Complaining of headaches is a socially sanctioned way of asking for help in some communities.",
+      "ex_cn": "在某些社群里，抱怨头痛是一种社会认可的求助方式。"
+    },
+    {
+      "w": "drapetomania",
+      "ipa": "/dræˌpiːtəˈmeɪniə/",
+      "pos": "n.",
+      "cn": "「逃跑狂」（1851 年给逃跑的奴隶贴标签的伪诊断）",
+      "ex": "Drapetomania was a pseudo-diagnosis invented to explain why enslaved people ran away.",
+      "ex_cn": "「逃跑狂」是一个伪诊断，用来解释被奴役者为何逃跑。"
+    },
+    {
+      "w": "heterogeneous",
+      "ipa": "/ˌhetərəˈdʒiːniəs/",
+      "pos": "adj.",
+      "cn": "异质的、成分混杂的",
+      "ex": "Mental disorders are heterogeneous: one study of depressed patients counted over a thousand symptom combinations.",
+      "ex_cn": "精神障碍是异质的：一项针对抑郁患者的研究统计出一千多种症状组合。"
+    },
+    {
+      "w": "pathophysiology",
+      "ipa": "/ˌpæθəʊfɪziˈɒlədʒi/",
+      "pos": "n.",
+      "cn": "病理生理机制",
+      "ex": "No mental disorder has an established pathophysiology comparable to that of diabetes.",
+      "ex_cn": "没有任何精神障碍拥有可与糖尿病相比的、已被确立的病理生理机制。"
+    },
+    {
+      "w": "dysfunction",
+      "ipa": "/dɪsˈfʌŋkʃn/",
+      "pos": "n.",
+      "cn": "功能失调、功能障碍",
+      "ex": "The manual defines a mental disorder as a dysfunction in the individual.",
+      "ex_cn": "该手册把精神障碍定义为个体内部的功能失调。"
+    },
+    {
+      "w": "plasticity",
+      "ipa": "/plæˈstɪsəti/",
+      "pos": "n.",
+      "cn": "可塑性",
+      "ex": "Plasticity is a matter of degree: some neural systems are far more stable than others.",
+      "ex_cn": "可塑性是个程度问题：有些神经系统的稳定性远高于其他系统。"
+    },
+    {
+      "w": "coupled",
+      "ipa": "/ˈkʌpld/",
+      "pos": "adj.",
+      "cn": "耦合的、与……相连而相互影响的",
+      "ex": "A mechanism must be coupled to cultural input if it is to be shaped by it.",
+      "ex_cn": "一个机制若要被文化输入塑造，就必须与文化输入相耦合。"
+    },
+    {
+      "w": "constructionism",
+      "ipa": "/kənˈstrʌkʃənɪzəm/",
+      "pos": "n.",
+      "cn": "（心理、社会）建构主义",
+      "ex": "Constructionists argue that the brain assembles each emotion from bodily signals and learned concepts.",
+      "ex_cn": "建构主义者认为，大脑是用身体信号与习得的概念把每一种情绪拼装出来的。"
+    },
+    {
+      "w": "particularism",
+      "ipa": "/pəˈtɪkjʊlərɪzəm/",
+      "pos": "n.",
+      "cn": "特殊主义（认为解释只适用于特定群体的立场）",
+      "ex": "Particularism predicts that a theory of disorder may hold within one population but not across all of them.",
+      "ex_cn": "特殊主义预测，关于障碍的理论可能只在某一人群内成立，而不能适用于所有人群。"
+    },
+    {
+      "w": "prevalence",
+      "ipa": "/ˈprevələns/",
+      "pos": "n.",
+      "cn": "患病率、流行程度",
+      "ex": "Discrimination and social exclusion raise the prevalence of disorder among migrants.",
+      "ex_cn": "歧视与社会排斥会提高移民群体的患病率。"
+    },
+    {
+      "w": "modulate",
+      "ipa": "/ˈmɒdjəleɪt/",
       "pos": "v.",
-      "cn": "叙述；讲述（把事情一件件说出来）",
-      "ex": "She could recount the whole journey, road by road, forty years later.",
-      "ex_cn": "四十年后，她仍能把整段旅程一条路一条路地讲出来。"
-    },
-    {
-      "w": "deficit",
-      "ipa": "/ˈdefɪsɪt/",
-      "pos": "n.",
-      "cn": "不足；缺陷（比应有水平少掉的部分）",
-      "ex": "The deficit may belong to the test rather than to the person taking it.",
-      "ex_cn": "这种不足也许属于测试本身，而不属于接受测试的人。"
-    },
-    {
-      "w": "artefact",
-      "ipa": "/ˈɑːtɪfækt/",
-      "pos": "n.",
-      "cn": "假象；人为产物（由方法或环境造成、并非真实存在的现象）",
-      "ex": "If the effect disappears at home, it was probably an artefact of the clinic.",
-      "ex_cn": "如果这个效应在家里就消失了，那它很可能只是诊室造成的假象。"
-    },
-    {
-      "w": "sift through",
-      "ipa": "/sɪft θruː/",
-      "pos": "phr. v.",
-      "cn": "细查；从大量材料中筛选",
-      "ex": "The team sifted through ten days of recordings looking for ordinary talk about the past.",
-      "ex_cn": "团队细查十天的录音，寻找其中关于往事的日常谈话。"
-    },
-    {
-      "w": "recollection",
-      "ipa": "/ˌrekəˈlekʃn/",
-      "pos": "n.",
-      "cn": "回忆；回忆起来的内容",
-      "ex": "Her recollections of the house were detailed but not always accurate.",
-      "ex_cn": "她对那栋房子的回忆很细致，但并不总是准确。"
-    },
-    {
-      "w": "dementia",
-      "ipa": "/dɪˈmenʃə/",
-      "pos": "n.",
-      "cn": "痴呆症；失智症",
-      "ex": "The same pattern was more marked in people with dementia.",
-      "ex_cn": "同样的模式在痴呆症患者身上更为明显。"
-    },
-    {
-      "w": "clinical",
-      "ipa": "/ˈklɪnɪkl/",
-      "pos": "adj.",
-      "cn": "临床的（与病人诊疗有关的）",
-      "ex": "A pattern that shows up in a clinical group tends to be read as a symptom.",
-      "ex_cn": "出现在临床群体身上的模式，往往会被读成症状。"
-    },
-    {
-      "w": "specificity",
-      "ipa": "/ˌspesɪˈfɪsəti/",
-      "pos": "n.",
-      "cn": "具体程度；细节的明确性",
-      "ex": "Older participants described their past thoughts with surprising specificity.",
-      "ex_cn": "年长参与者讲述过往念头时具体得令人意外。"
-    },
-    {
-      "w": "vividness",
-      "ipa": "/ˈvɪvɪdnəs/",
-      "pos": "n.",
-      "cn": "鲜明；生动（细节清晰如在眼前）",
-      "ex": "What the memories lacked in accuracy they made up for in vividness.",
-      "ex_cn": "这些记忆在准确性上不足，却在鲜明程度上补了回来。"
-    },
-    {
-      "w": "naturalistic",
-      "ipa": "/ˌnætʃrəˈlɪstɪk/",
-      "pos": "adj.",
-      "cn": "自然情境的（在真实环境中而非实验室里进行）",
-      "ex": "Naturalistic studies watch people where they actually live.",
-      "ex_cn": "自然情境研究在人们真正生活的环境中观察他们。"
-    },
-    {
-      "w": "narrative",
-      "ipa": "/ˈnærətɪv/",
-      "pos": "n./adj.",
-      "cn": "叙述；讲述方式（的）",
-      "ex": "A talkative narrative style can look like a better memory.",
-      "ex_cn": "健谈的叙述风格可能看起来像是记性更好。"
-    },
-    {
-      "w": "impaired",
-      "ipa": "/ɪmˈpeəd/",
-      "pos": "adj.",
-      "cn": "受损的；功能减弱的",
-      "ex": "Tested on the wrong task, a healthy adult can look badly impaired.",
-      "ex_cn": "用不适合的任务去测，健康的成年人也可能显得受损严重。"
-    },
-    {
-      "w": "cognitive decline",
-      "ipa": "/ˈkɒɡnətɪv dɪˈklaɪn/",
-      "pos": "n.",
-      "cn": "认知衰退",
-      "ex": "Not every change in how memory is used counts as cognitive decline.",
-      "ex_cn": "记忆使用方式的每一种变化，未必都算认知衰退。"
+      "cn": "调节、影响（使程度发生变化）",
+      "ex": "Culture can modulate outcomes by shaping who is exposed to poverty or stigma.",
+      "ex_cn": "文化可以通过决定谁会被置于贫困或污名之中来调节结果。"
     }
   ],
   "sentences": [
     {
-      "en": "In a typical experiment a researcher sat with a volunteer, asked about events the volunteer had lived through, and later counted how much of each event had been recalled.",
-      "struct": "介词短语开头 + 三个并列谓语（sat / asked / counted）；第三个谓语后接 how much 引导的宾语从句，从句里是过去完成时的被动 had been recalled",
-      "main": "主干是 a researcher sat …, asked …, and counted …。两个逗号之间没有连词，是并列谓语而不是从句；events 后面省略了关系代词 that/which，读的时候要在 events 后停一下。",
-      "zh": "在典型的实验里，研究者与志愿者坐下，询问志愿者亲历过的事件，随后清点每个事件被回忆起多少内容。"
+      "en": "Anorexia, readers learned, meant a distorted picture of one's own body and an intense fear of putting on weight, fuelled by a culture that prizes thinness.",
+      "struct": "主句 Anorexia meant A and B（两个并列的名词短语作宾语）；readers learned 是插入语；句尾 fuelled by ... 是过去分词短语作后置修饰",
+      "main": "主干只有三个词：Anorexia meant。先跳过逗号里的 readers learned，再看 meant 后面并列的两个宾语；fuelled by 引出原因，that prizes thinness 是定语从句修饰 culture",
+      "zh": "读者由此得知，厌食症意味着对自身身体的扭曲认知，以及一种对增重的强烈恐惧，其背后是一种崇尚瘦的文化。"
     },
     {
-      "en": "Each downloaded an app that recorded thirty seconds of audio at random, five times an hour, for fourteen hours a day, over ten continuous days.",
-      "struct": "主句 Each downloaded an app + that 引导的定语从句；从句谓语 recorded 带四层状语（方式 at random / 频率 five times an hour / 每日跨度 for fourteen hours a day / 总时长 over ten continuous days）",
-      "main": "主干只有四个词：Each downloaded an app，后面全是修饰。读时按「随机、每小时五次、每天十四小时、连续十天」把数字归位，别把 thirty seconds 和 fourteen hours 混在一起。",
-      "zh": "每人下载一款应用，在连续十天里，随机录下三十秒音频，每小时五次，每天十四小时。"
+      "en": "A cardiologist does not consult a patient's beliefs to explain a leaking valve; a psychiatrist diagnoses from signs and from self-reports, such as low self-esteem or a fear of fatness.",
+      "struct": "分号连接的对比并列句：否定分句 + 肯定分句；后一分句中 from signs and from self-reports 是两个并列的 from 短语，such as 举例",
+      "main": "两半主干分别是 A cardiologist does not consult ... 与 a psychiatrist diagnoses。分号在这里等于「但是」；such as 后面的例子只解释 self-reports，不修饰 signs",
+      "zh": "心脏科医生不会为了解释一个漏了的心脏瓣膜而去询问病人的信念；精神科医生却依据体征与自我报告来诊断，比如自卑或怕胖。"
     },
     {
-      "en": "The team then sifted through the recordings for moments when someone shared a memory from their own life and analysed the content of those recollections.",
-      "struct": "并列谓语 sifted through … and analysed …；第一个谓语后接 when 引导的定语从句修饰 moments，第二个谓语带 of 短语作后置定语",
-      "main": "主干 The team sifted through the recordings … and analysed the content。sift through A for B 是固定搭配（在 A 里筛出 B）；句末 their 指代参与者，不是团队。",
-      "zh": "随后团队在这些录音里筛出有人讲述自己亲身经历的时刻，并分析这些回忆的内容。"
+      "en": "Universalism holds that they are culturally invariant: a disorder is like a hydrangea, blue in acid soil and pink in chalky soil, yet the same plant underneath.",
+      "struct": "主句 + that 宾语从句；冒号后是类比说明，blue ... and pink ... 是省略式形容词短语（= which is blue / pink），yet 引导转折",
+      "main": "主干看 holds that they are culturally invariant。冒号后整段不是在讲花，而是打比方：花色随土壤变，但「底下的植物」不变——对应「表现会变、机制不变」",
+      "zh": "普遍主义认为这些机制在文化上恒定不变：障碍就像绣球花，在酸性土壤里开蓝花、在白垩土里开粉花，但底下仍是同一株植物。"
     },
     {
-      "en": "Andrews-Hanna suggests that the question may matter less than it seems: the way people privately experience and share their memories from day to day could be a more sensitive marker of disease-related cognitive decline than the accuracy of their descriptions.",
-      "struct": "主句 + that 宾语从句；冒号后是解释性分句，主语 the way … 带省略 in which 的定语从句，谓语 could be，后面是 more … than … 比较结构",
-      "main": "两个主干：the question may matter less than it seems；the way … could be a more sensitive marker … than the accuracy。比较的两端是「记忆被体验与讲述的方式」和「描述的准确性」，不是「老年人和年轻人」。",
-      "zh": "安德鲁斯-汉纳认为，这个问题或许没有看上去那么要紧：人们在日常生活中私下体验并讲述记忆的方式，可能比描述本身准不准确，更是疾病相关认知衰退的敏感标志。"
-    },
-    {
-      "en": "The lesson is less that ageing leaves memory untouched than that a measurement taken in the wrong room can be mistaken for a change in the mind.",
-      "struct": "less … than … 比较结构，两端各是一个 that 引导的表语从句；第二个从句的主语 measurement 带过去分词短语 taken in the wrong room 作后置定语",
-      "main": "主干 The lesson is less that A than that B，重点是 B：在错误的房间里测得的结果会被误当成心智的变化。主语中心词是 measurement，taken 只是定语，不是谓语。",
-      "zh": "这里要学到的，与其说是老化根本没动记忆，不如说是：在错误的房间里量出来的东西，会被误当成心智的变化。"
+      "en": "It is an argument against assuming, without evidence, that psychiatry's categories travel as freely as a diagnosis of diabetes.",
+      "struct": "It is an argument against + 动名词 assuming；without evidence 是插入状语；that 从句作 assuming 的宾语，as freely as 构成同级比较",
+      "main": "主干 It is an argument against assuming that ...。without evidence 卡在 assuming 与 that 之间，最容易读丢；as freely as 说明「通行得多自由」",
+      "zh": "这是一个反对「在没有证据的情况下假定精神科的分类能像糖尿病的诊断一样自由通行」的论证。"
     }
   ],
   "synonyms": [
-    {
-      "src": "a researcher … asked about events the volunteer had lived through",
-      "q": "volunteers are normally questioned by a researcher",
-      "cn": "由研究者提问"
-    },
-    {
-      "src": "the notion … was built on decades of lab research",
-      "q": "the textbook account has been shaped by interview studies for decades",
-      "cn": "数十年的实验室研究塑造了这一说法"
-    },
-    {
-      "src": "would the laboratory result survive outside the laboratory",
-      "q": "whether the finding holds beyond the clinic",
-      "cn": "走出实验室是否还成立"
-    },
-    {
-      "src": "part of the deficit is manufactured by the setting",
-      "q": "the shortfall may be produced by the testing conditions",
-      "cn": "「不足」可能是情境造出来的"
-    },
-    {
-      "src": "recorded thirty seconds of audio at random, five times an hour",
-      "q": "captured short pieces of audio randomly, five times every hour",
-      "cn": "随机录下短音频，每小时五次"
-    },
-    {
-      "src": "sifted through the recordings for moments when someone shared a memory",
-      "q": "searched the files for occasions when people talked about their own past",
-      "cn": "在录音中筛出讲述往事的时刻"
-    },
-    {
-      "src": "recounted their past in as much detail as the younger group",
-      "q": "gave just as much detail as younger participants",
-      "cn": "给出的细节与年轻人一样多"
-    },
-    {
-      "src": "the difference was not statistically significant",
-      "q": "the gap carried no statistical weight",
-      "cn": "差异在统计上不显著"
-    },
-    {
-      "src": "may need to take a step back from assumptions",
-      "q": "should question what has been taken for granted",
-      "cn": "需要退后一步重新审视假设"
-    },
-    {
-      "src": "pinged more than 3,800 adults at intervals through the day",
-      "q": "sent prompts to a far larger group several times a day",
-      "cn": "一天中多次向更大样本推送提醒"
-    },
-    {
-      "src": "with greater specificity and vividness",
-      "q": "in more concrete and more striking terms",
-      "cn": "更具体、更鲜明"
-    },
-    {
-      "src": "the laboratory is less familiar to older volunteers",
-      "q": "the setting is one older people know less well",
-      "cn": "实验室对年长志愿者较陌生"
-    },
-    {
-      "src": "It is still unclear whether participants recalled events as they happened",
-      "q": "nobody has shown that the accounts were factually correct",
-      "cn": "无法确定回忆是否符合事实"
-    },
-    {
-      "src": "a more sensitive marker of disease-related cognitive decline",
-      "q": "a stronger signal of decline linked to illness",
-      "cn": "疾病相关衰退的更敏感标志"
-    },
-    {
-      "src": "one of the most common complaints of growing older",
-      "q": "among the most frequent grievances reported by older people",
-      "cn": "年长者最常抱怨的问题之一"
-    },
-    {
-      "src": "not optimized to their needs … look more impaired than they really are",
-      "q": "unsuited to them, so they seem worse than they are",
-      "cn": "任务不合需求，显得比实际更差"
-    }
+    {"src": "She had starved herself to death.", "q": "the girl died because she refused to eat", "cn": "她把自己饿死了"},
+    {"src": "the diagnosis was then almost unknown in East Asia", "q": "doctors in the region rarely used the label", "cn": "当时东亚几乎无人使用这个诊断"},
+    {"src": "did not fear becoming fat", "q": "were not afraid of putting on weight", "cn": "不怕变胖"},
+    {"src": "a complete loss of appetite", "q": "no desire to eat at all", "cn": "完全没有食欲"},
+    {"src": "affecting roughly one schoolgirl in two hundred", "q": "a rate of about 0.5% among schoolgirls", "cn": "大约每两百名女学生中有一人"},
+    {"src": "a rate comparable with that of the United States", "q": "similar to the level found in America", "cn": "与美国水平相当"},
+    {"src": "socially sanctioned ways of communicating unusual mental states", "q": "approved local forms for expressing distress", "cn": "社会认可的表达异常心理状态的方式"},
+    {"src": "tend to report somatic complaints", "q": "usually describe physical symptoms", "cn": "往往主诉躯体不适"},
+    {"src": "can be quietly bent by social forces", "q": "may be subtly influenced by society", "cn": "会被社会力量悄悄扭曲"},
+    {"src": "raise the prevalence of disorder", "q": "make the condition more common", "cn": "提高患病率"},
+    {"src": "concepts and experience continually remake each other", "q": "ideas and lived symptoms keep reshaping one another", "cn": "概念与经验不断互相重塑"},
+    {"src": "no mental disorder has an established pathophysiology", "q": "the underlying biology of these conditions is still unproven", "cn": "精神障碍尚无确立的病理生理机制"},
+    {"src": "a bet that deeper internal structures will one day explain why symptoms cluster", "q": "an assumption that hidden mechanisms will eventually account for symptoms occurring together", "cn": "赌更深层结构终将解释症状为何成群出现"},
+    {"src": "its visual cortex rewires, and stays rewired", "q": "the brain's visual system is permanently altered", "cn": "视觉皮层重新布线且不再复原"},
+    {"src": "not generalisable beyond it", "q": "cannot be applied to other populations", "cn": "无法推广到其他人群"},
+    {"src": "had not moved the needle for patients", "q": "had produced no real improvement in treatment", "cn": "没有为病人带来实质进展"}
   ],
   "checklist": [
-    "先 20 分钟做完 13 题，不查词不看译文；判断题四道锁在 A、C、D、H 四段，先做。",
-    "对答案只记对错。本期最容易错的是「场景替换」：同一批人，实验室里差、日常对话里不差，错题多半是把一处的结果套到了另一处。",
-    "逐题看解析里的同义替换那一行，重点盯三组：in as much detail as / not statistically significant；specificity and vividness；not optimized to their needs。",
-    "打开译文重读 C、D、E 三段：C 是「怎么录」，D 是「日常对话里没差距」，E 是「更大样本反而更好」——这三段是全场的逻辑链。",
-    "14 个词汇里挑 5 个（deficit、artefact、sift through、specificity、impaired）各造一句关于「测量」的句子；artefact 在雅思里几乎只考「假象」这个义项。",
-    "最后 5 分钟遮住同义替换表右栏，只看原文表达口述题目怎么换的；说不出的抄进错题本，下一期开头先过一遍。"
+    "先用 20 分钟做完 13 题，不查词、不看译文；时间到就停笔，把没把握的题号圈出来。",
+    "判断题四道：回原文找「有没有明确否定」。Q1、Q3 是原文有否定句的 FALSE；Q4 原文只谈定义、没谈同行态度，属于 NOT GIVEN。",
+    "两道填空题（Q8–Q9）先找定位词（drapetomania / three times），再看空前词性：had 后面接动词短语，the 后面接名词。",
+    "摘要填空（Q10–Q13）先通读摘要划逻辑骨架：定义 → 普遍主义 → 深度塑造的两个条件 → 结论；再逐空回原文取词，只写一个词。",
+    "做完后打开每题解析，重点看「同义替换」那一行，把题干 ↔ 原文的改写抄进笔记本（本期至少抄 10 组）。",
+    "最后读第二、三部分的 15 个词和 4 个长难句，用 somatic / heterogeneous / coupled 各造一个句子，可用于写作 Task 2 的健康类话题。"
   ]
 }
