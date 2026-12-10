@@ -53,6 +53,46 @@ ielts-reading/
 文风也要交替：叙事型 / 案例型 / 数据型，不要连续两期都是抽象理论文。
 主题由 `state.json` 的 `next_topic` 决定，`build.py` 会自动推算下一期；不要跳题材、不要重复已用来源（见 `sources_used`）。
 
+
+## 三种试卷定位（profile 轮换）
+
+每期模拟真考里的一篇，按 `state.json` 的 `next_profile` 轮换：**P1 → P2 → P3 → P1**。
+
+| profile | 对应真考 | 文章类型 | 13–14 题的题型组合 |
+|---|---|---|---|
+| **P1** | 第 1 篇（最易） | 描述/说明：地点、自然现象、工艺、物种 | 句子完成 5 · 简答 3 · TRUE/FALSE/NOT GIVEN 5 |
+| **P2** | 第 2 篇（中等） | 社科说明：教育、工作、城市、健康、商业 | 段落标题匹配 6 · 信息匹配 4 · 摘要填空 3 |
+| **P3** | 第 3 篇（最难） | 学术论证：心理学研究、理论之争、认知科学 | 单选 3 · YES/NO/NOT GIVEN 4 · 特征匹配 4 · 句子结尾匹配 3 |
+
+题型字段（`questions` 下的键，按试卷顺序渲染，标签页自动生成）：
+
+```jsonc
+"headings": {"intro": "Choose the correct heading for paragraphs A, C, E, F, G and H.",
+             "options": [{"k": "i", "t": "标题文字"}, ...],
+             "items": [{"n": 1, "para": "A", "ans": "ii", "para_ref": "A", "ev": "", "syn": "", "why": ""}]}
+
+"matchinfo": {"intro": "Which paragraph contains the following information?",
+              "letters": ["A","B","C","D","E","F","G","H"],
+              "items": [{"n": 7, "stmt": "定位描述", "ans": "F", "para_ref": "F", "ev": "", "syn": "", "why": ""}]}
+
+"ynng": {"intro": "Write YES / NO / NOT GIVEN.",
+         "items": [{"n": 11, "stmt": "...", "ans": "NO", "para_ref": "D", "ev": "", "syn": "", "why": ""}]}
+
+"features": {"intro": "Match each statement with the correct researcher.",
+             "options_title": "List of Researchers",
+             "options": [{"k": "A", "t": "Harold Pashler"}, ...],
+             "items": [{"n": 15, "stmt": "...", "ans": "B", "para_ref": "G", "ev": "", "syn": "", "why": ""}]}
+
+"endings": {"intro": "Complete each sentence with the correct ending, A–F.",
+            "options": [{"k": "A", "t": "...句尾"}, ...],
+            "items": [{"n": 19, "stem": "前半句 ……", "ans": "C", "para_ref": "H", "ev": "", "syn": "", "why": ""}]}
+
+"shortanswer": {"intro": "Answer the questions below with NO MORE THAN THREE WORDS AND/OR A NUMBER.",
+                "items": [{"n": 8, "q": "How many ...?", "ans": "71", "para": "D", "ev": "", "syn": "", "note": ""}]}
+```
+
+旧的四题型写法（tfng / mcq / gapfill / summary）仍然兼容，历史期数不会坏。
+
 ## 两个定时任务
 
 - **雅思阅读**（`bb0563cabf18`）：`30 10 */3 * *`，每 3 天 10:30 生成并发布，按时段自动出题。

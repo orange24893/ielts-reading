@@ -26,6 +26,7 @@ EXERCISES = ROOT / "exercises"
 STATE = ROOT / "state.json"
 
 TOPICS = ["环境", "科技", "社会", "教育", "心理", "商业", "历史", "健康", "文化", "城市"]
+PROFILES = ["P1", "P2", "P3"]
 SLUG = {"环境": "environment", "科技": "technology", "社会": "society", "教育": "education",
         "心理": "psychology", "商业": "business", "历史": "history",
         "健康": "health", "文化": "culture", "城市": "city"}
@@ -182,6 +183,14 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 .savedhint.on{opacity:1}
 .qtab-panel{display:none}
 .qtab-panel.active{display:block}
+.optlist{background:#f7f9fb;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:0 0 14px;
+ font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:13.5px}
+.optlist-h{font:700 11.5px/1.4 -apple-system,"Segoe UI",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.optlist ol,.optlist ul{margin:0;padding-left:20px}
+.optlist li{margin:4px 0;line-height:1.55}
+.optlist li b{color:var(--accent);margin-right:4px}
+.shortline{margin:10px 0 4px}
+.legacybar[hidden]{display:none}
 .legacybar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:#fff8e8;border:1px solid #f0dfb8;
  color:#8a6a1f;border-radius:9px;padding:9px 11px;margin:0 0 12px;font:500 12.5px/1.5 -apple-system,"Microsoft YaHei",sans-serif}
 .legacybar button{font:600 12px/1 -apple-system,"Microsoft YaHei",sans-serif;border:1px solid #e3cf9c;background:#fff;
@@ -654,34 +663,130 @@ def render_gapfill(group: dict) -> str:
     return "".join(out)
 
 
+def _ansbox(it: dict) -> str:
+    para = it.get("para_ref") or it.get("para") or ""
+    tail = it.get("why") or it.get("note") or ""
+    return f"""<details class="ans locked"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">{esc(it['ans'])}</span><span class="lbl">定位</span> 段落 {esc(para)}</div>
+          <p><span class="lbl">原文依据：</span>“{esc(it.get('ev', ''))}”</p>
+          <p><span class="lbl">同义替换：</span>{esc(it.get('syn', ''))}</p>
+          <p><span class="lbl">干扰项分析：</span>{esc(tail)}</p>
+        </div></details>"""
+
+
+def render_pick(group: dict, buttons: list[str], label, opts_html: str = "") -> str:
+    """字母选择题：标题匹配 / 信息匹配 / 特征匹配 / 句子结尾。按钮复用判断题的交互。"""
+    rows = []
+    for it in group["items"]:
+        btns = "".join(f'<button type="button">{esc(b)}</button>' for b in buttons)
+        rows.append(f"""
+      <div class="q" id="q{it['n']}" data-q="{it['n']}" data-kind="tfng" data-ans="{esc(it['ans'])}">
+        <div class="qtext"><span class="qn">Q{it['n']}</span>{esc(label(it))}</div>
+        <div class="tfng pickle">{btns}</div>
+        {_ansbox(it)}
+      </div>""")
+    return opts_html + "".join(rows)
+
+
+def headings_options(options: list[dict]) -> str:
+    items = "".join(f'<li><b>{esc(o["k"])}</b> {esc(o["t"])}</li>' for o in options)
+    return f'<div class="optlist"><div class="optlist-h">List of Headings</div><ol>{items}</ol></div>'
+
+
+def list_options(options: list[dict], title: str) -> str:
+    items = "".join(f'<li><b>{esc(o["k"])}</b> {esc(o["t"])}</li>' for o in options)
+    return f'<div class="optlist"><div class="optlist-h">{esc(title)}</div><ul class="letteropts">{items}</ul></div>'
+
+
+def render_short(group: dict) -> str:
+    out = []
+    for it in group["items"]:
+        n = it["n"]
+        out.append(f"""
+      <div class="q" id="q{n}" data-q="{n}" data-kind="blank" data-ans="{esc(it['ans'])}">
+        <div class="qtext"><span class="qn">Q{n}</span>{esc(it['q'])}</div>
+        <div class="shortline"><input class="blank" id="b{n}" data-q="{n}" inputmode="text"
+          autocomplete="off" spellcheck="false" aria-label="Q{n}" data-ans="{esc(it['ans'])}"></div>
+        {_ansbox(it)}
+      </div>""")
+    return "".join(out)
+
+
 def render(issue: dict, siblings: list[dict] | None = None) -> str:
     src = issue["source"]
     wc = word_count(issue)
     qd = issue["questions"]
     panels = []
+
+    def add(key, label, html, n, intro=""):
+        panels.append((key, label, intro, html, n))
+
+    if qd.get("headings"):
+        g = qd["headings"]
+        ks = [o["k"] for o in g["options"]]
+        add("headings", "段落标题", None, len(g["items"]), g["intro"])
+        panels[-1] = ("headings", "段落标题", g["intro"],
+                      render_pick(g, ks, lambda it: "段落 " + it["para"], headings_options(g["options"])),
+                      len(g["items"]))
+    if qd.get("matchinfo"):
+        g = qd["matchinfo"]
+        letters = g.get("letters") or [chr(65 + i) for i in range(len({it["ans"] for it in g["items"]}) + 4)]
+        add("matchinfo", "信息匹配", None, len(g["items"]))
+        panels[-1] = ("matchinfo", "信息匹配", g["intro"],
+                      render_pick(g, letters, lambda it: it["stmt"]), len(g["items"]))
     if qd.get("tfng"):
-        panels.append(("tfng", "判断题",
-                       "Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.",
-                       "".join(render_question_block(q) for q in qd["tfng"]), len(qd["tfng"])))
+        add("tfng", "判断题", "".join(render_question_block(q) for q in qd["tfng"]), len(qd["tfng"]),
+            "Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.")
+    if qd.get("ynng"):
+        g = qd["ynng"]
+        rows = "".join(f"""
+      <div class="q" id="q{q['n']}" data-q="{q['n']}" data-kind="tfng" data-ans="{esc(q['ans'])}">
+        <div class="qtext"><span class="qn">Q{q['n']}</span>{esc(q['stmt'])}</div>
+        <div class="tfng"><button type="button">YES</button><button type="button">NO</button><button type="button">NOT GIVEN</button></div>
+        {_ansbox(q)}
+      </div>""" for q in g["items"])
+        add("ynng", "观点判断", rows, len(g["items"]),
+            "Do the following statements agree with the views of the writer? Write YES / NO / NOT GIVEN.")
     if qd.get("mcq"):
-        panels.append(("mcq", "单选", "Choose the best answer, A, B, C or D.",
-                       "".join(render_mcq(q) for q in qd["mcq"]), len(qd["mcq"])))
+        add("mcq", "单选", "".join(render_mcq(q) for q in qd["mcq"]), len(qd["mcq"]),
+            "Choose the best answer, A, B, C or D.")
+    if qd.get("features"):
+        g = qd["features"]
+        ks = [o["k"] for o in g["options"]]
+        add("features", "特征匹配", None, len(g["items"]))
+        panels[-1] = ("features", "特征匹配", g["intro"],
+                      render_pick(g, ks, lambda it: it["stmt"], list_options(g["options"], g.get("options_title", "Options"))),
+                      len(g["items"]))
+    if qd.get("endings"):
+        g = qd["endings"]
+        ks = [o["k"] for o in g["options"]]
+        add("endings", "句子结尾", None, len(g["items"]))
+        panels[-1] = ("endings", "句子结尾", g["intro"],
+                      render_pick(g, ks, lambda it: it["stem"], list_options(g["options"], g.get("options_title", "Sentence endings"))),
+                      len(g["items"]))
     if qd.get("gapfill"):
-        panels.append(("gapfill", "完成句子", qd["gapfill"]["intro"],
-                       render_gapfill(qd["gapfill"]), len(qd["gapfill"]["items"])))
+        g = qd["gapfill"]
+        add("gapfill", "完成句子", render_gapfill(g), len(g["items"]), g["intro"])
+    if qd.get("shortanswer"):
+        g = qd["shortanswer"]
+        add("shortanswer", "简答", render_short(g), len(g["items"]), g["intro"])
     if qd.get("summary"):
-        panels.append(("blank", "摘要填空", qd["summary"]["intro"],
-                       render_summary(qd["summary"]), len(qd["summary"]["items"])))
+        g = qd["summary"]
+        add("blank", "摘要填空", render_summary(g), len(g["items"]), g["intro"])
+
     total_q = sum(pn[4] for pn in panels)
     fp = []
-    for k in ("tfng", "mcq"):
+    for k in ("tfng", "mcq", "ynng"):
         for it in qd.get(k) or []:
             fp.append(f"{k}:{it['n']}:{it.get('ans')}")
-    for k in ("gapfill", "summary"):
+    for k in ("headings", "matchinfo", "features", "endings", "gapfill", "shortanswer", "summary"):
         for it in (qd.get(k) or {}).get("items", []):
             fp.append(f"{k}:{it['n']}:{it.get('ans')}")
     qv = hashlib.md5("|".join(fp).encode()).hexdigest()[:8]
     types_label = " · ".join(pn[1] for pn in panels)
+    prof = issue.get("profile", "")
+    prof_name = {"P1": "试卷第 1 篇 · 偏描述", "P2": "试卷第 2 篇 · 偏社科", "P3": "试卷第 3 篇 · 偏学术"}.get(prof, "")
+    profile_tag = f'<span class="tag plain">{prof_name}</span>' if prof_name else ''
     tabs_html = "".join(
         f'<button type="button" class="qtab-btn{" active" if i == 0 else ""}" data-tab="{k}" role="tab">{label} · {n}</button>'
         for i, (k, label, _inst, _html, n) in enumerate(panels))
@@ -761,6 +866,7 @@ def render(issue: dict, siblings: list[dict] | None = None) -> str:
   <div class="meta">
     <span class="tag">{esc(issue['topic'])}</span>
     <span class="tag plain">{esc(issue['difficulty'])}</span>
+    {profile_tag}
     <span class="tag plain">{wc} 词</span>
     <span class="tag plain">{total_q} 题 · 建议 {issue.get('minutes', 20)} 分钟</span>
     <span class="tag plain">{types_label}</span>
@@ -921,8 +1027,11 @@ def build_state(issues: list[dict]) -> None:
         "last_date": issues[-1]["date"] if issues else None,
         "last_topic": issues[-1]["topic"] if issues else None,
         "next_topic": TOPICS[(TOPICS.index(issues[-1]["topic"]) + 1) % len(TOPICS)] if issues and issues[-1]["topic"] in TOPICS else TOPICS[0],
+        "last_profile": issues[-1].get("profile") if issues else None,
+        "next_profile": PROFILES[(PROFILES.index(issues[-1]["profile"]) + 1) % len(PROFILES)]
+        if issues and issues[-1].get("profile") in PROFILES else "P1",
         "issues": [{"date": i["date"], "topic": i["topic"], "title": i["title"], "file": i["_file"],
-                    "source": i["source"]["url"]} for i in issues],
+                    "profile": i.get("profile"), "source": i["source"]["url"]} for i in issues],
         "sources_used": [i["source"]["url"] for i in issues],
         "count": len(issues),
     }

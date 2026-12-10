@@ -2,12 +2,15 @@
   "last_date": "2026-12-10",
   "last_topic": "心理",
   "next_topic": "商业",
+  "last_profile": null,
+  "next_profile": "P1",
   "issues": [
     {
       "date": "2026-11-27",
       "topic": "环境",
       "title": "When Rooftop Solar Outpaces the Grid",
       "file": "2026-11-27-environment.html",
+      "profile": null,
       "source": "https://e360.yale.edu/features/developing-countries-solar-boom"
     },
     {
@@ -15,6 +18,7 @@
       "topic": "科技",
       "title": "The Four Shapes That Break a Network",
       "file": "2026-12-01-technology.html",
+      "profile": null,
       "source": "https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/"
     },
     {
@@ -22,6 +26,7 @@
       "topic": "社会",
       "title": "The Throne Built for Men",
       "file": "2026-12-04-society.html",
+      "profile": null,
       "source": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well"
     },
     {
@@ -29,6 +34,7 @@
       "topic": "教育",
       "title": "The Myth That Refuses to Die",
       "file": "2026-12-07-education.html",
+      "profile": null,
       "source": "https://aeon.co/essays/the-evidence-is-clear-learning-styles-theory-doesnt-work"
     },
     {
@@ -36,6 +42,7 @@
       "topic": "心理",
       "title": "What the Lab Never Heard",
       "file": "2026-12-10-psychology.html",
+      "profile": null,
       "source": "https://www.sciencenews.org/article/older-adults-memory-loss-outside-lab"
     }
   ],
