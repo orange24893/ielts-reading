@@ -58,11 +58,13 @@ ielts-reading/
 
 每期模拟真考里的一篇，按 `state.json` 的 `next_profile` 轮换：**P1 → P2 → P3 → P1**。
 
-| profile | 对应真考 | 文章类型 | 13–14 题的题型组合 |
+| profile | 对应真考 | 文章类型 | 题量与题型（照真题版式） |
 |---|---|---|---|
-| **P1** | 第 1 篇（最易） | 描述/说明：地点、自然现象、工艺、物种 | 句子完成 5 · 简答 3 · TRUE/FALSE/NOT GIVEN 5 |
-| **P2** | 第 2 篇（中等） | 社科说明：教育、工作、城市、健康、商业 | 段落标题匹配 6 · 信息匹配 4 · 摘要填空 3 |
-| **P3** | 第 3 篇（最难） | 学术论证：心理学研究、理论之争、认知科学 | 单选 3 · YES/NO/NOT GIVEN 4 · 特征匹配 4 · 句子结尾匹配 3 |
+| **P1** | 第 1 篇（最易） | 描述/说明：地点、自然现象、工艺、物种、科普事件 | **13 题**：段落标题匹配 7（给 10 个标题，3 个用不上，留 1 段不匹配）· TRUE/FALSE/NOT GIVEN 6 |
+| **P2** | 第 2 篇（中等） | 社科说明：教育、工作、城市、健康、商业 | **13 题**：摘要选词填空 5（Word list A–J）· TRUE/FALSE/NOT GIVEN 6 或 信息匹配 6 · 简答 2 |
+| **P3** | 第 3 篇（最难） | 学术论证：心理学研究、理论之争、认知科学 | **14 题**：信息匹配 5（给 8–10 个选项，有剩余）· YES/NO/NOT GIVEN 9 |
+
+题型覆盖（跨期轮换，不在同一篇里堆满）：段落标题匹配、信息匹配、特征匹配、句子结尾匹配、TRUE/FALSE/NOT GIVEN、YES/NO/NOT GIVEN、单选、句子完成、简答、摘要填空、摘要选词填空。
 
 题型字段（`questions` 下的键，按试卷顺序渲染，标签页自动生成）：
 
@@ -86,6 +88,11 @@ ielts-reading/
 "endings": {"intro": "Complete each sentence with the correct ending, A–F.",
             "options": [{"k": "A", "t": "...句尾"}, ...],
             "items": [{"n": 19, "stem": "前半句 ……", "ans": "C", "para_ref": "H", "ev": "", "syn": "", "why": ""}]}
+
+"wordbank": {"intro": "Complete the summary using the list of words, A–J, below.",
+             "options": [{"k": "A", "t": "proof"}, ...],
+             "parts": ["摘要文字，用 [[13]] 表示空格……"],
+             "items": [{"n": 13, "ans": "proof", "key": "A", "para": "G", "ev": "", "syn": "", "note": ""}]}
 
 "shortanswer": {"intro": "Answer the questions below with NO MORE THAN THREE WORDS AND/OR A NUMBER.",
                 "items": [{"n": 8, "q": "How many ...?", "ans": "71", "para": "D", "ev": "", "syn": "", "note": ""}]}

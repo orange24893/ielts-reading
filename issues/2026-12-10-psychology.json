@@ -58,155 +58,171 @@
     }
   ],
   "questions": {
-    "tfng": [
-      {
-        "n": 1,
-        "stmt": "In laboratory research on memory for past events, volunteers are normally questioned by a researcher.",
-        "ans": "TRUE",
-        "para": "A",
-        "ev": "In a typical experiment a researcher sat with a volunteer, asked about events the volunteer had lived through",
-        "syn": "are normally questioned by a researcher ↔ in a typical experiment a researcher … asked about events",
-        "why": "原文把「研究者提问、事后清点细节」写成典型做法，并说明这一结论建立在数十年的实验室研究之上，因此命题成立。误选 NOT GIVEN 是把 in a typical experiment 当成「只是举了一例」，忽略了前一句 decades of lab research 已说明这是常规程序。"
-      },
-      {
-        "n": 2,
-        "stmt": "In the first study, the older participants gave noticeably less detail than the younger ones during ordinary conversation.",
-        "ans": "FALSE",
-        "para": "D",
-        "ev": "the older group recounted their past in as much detail as the younger group: the difference was not statistically significant",
-        "syn": "gave noticeably less detail ↔ in as much detail … not statistically significant",
-        "why": "原文说日常对话中两组细致程度相当、差异不显著，命题正好相反。误选 TRUE 是把 A 段的实验室结果搬到 D 段的日常对话上——本期真正要考的就是这两个场景的落差。"
-      },
-      {
-        "n": 3,
-        "stmt": "Volunteers in the first study were paid for the days they spent recording.",
-        "ans": "NOT GIVEN",
-        "para": "C",
-        "ev": "C 段只交代了招募人数、年龄段、录音频率与时长、录音内容的筛选方式，以及随后的实验室评估，未提及任何报酬或补偿",
-        "syn": "were paid ↔ 原文对报酬只字未提",
-        "why": "原文没有任何关于报酬的信息，既不能证实也不能否定。误选 TRUE 多半是按「心理学实验一般会给被试付费」的常识推的——常识不能代替原文；误选 FALSE 则是把「未提及」当成「明确没有」。"
-      },
-      {
-        "n": 4,
-        "stmt": "Levine accepts that getting older does make some memory tasks harder.",
-        "ans": "TRUE",
-        "para": "H",
-        "ev": "Ageing does affect memory, he says: difficulty in recalling the details of past episodes is one of the most common complaints of growing older.",
-        "syn": "make some memory tasks harder ↔ difficulty in recalling the details of past episodes",
-        "why": "他先承认老化确实影响记忆，再指出实验室任务会夸大受损程度，两句并不矛盾。误选 FALSE 是把「反对夸大」读成「否认老化影响记忆」——他的立场是分寸问题，不是有无问题。"
-      }
-    ],
-    "mcq": [
-      {
-        "n": 5,
-        "q": "According to paragraph F, why might older volunteers do worse in a laboratory than in daily life?",
-        "opts": [
-          "They are usually tested by researchers of their own age.",
-          "The setting is unfamiliar to them and the interviewer is typically young.",
-          "They are less willing than students to talk about their past.",
-          "Their memory fades faster once a recording device is present."
-        ],
-        "ans": 1,
-        "para": "F",
-        "ev": "The laboratory is less familiar to older volunteers … and the experimenters are usually young adults themselves, which may lead older people to supply more background context",
-        "syn": "unfamiliar setting + young interviewer ↔ less familiar … experimenters are usually young adults",
-        "why": "B 把原文给出的两个可能原因合在一处。A 与原文相反（实验者通常年轻）；C 原文只说年长者可能要多交代背景，并未说不愿意谈；D 的「录音设备导致记忆衰退加快」原文没有，属自造因果。"
-      },
-      {
-        "n": 6,
-        "q": "What does Andrews-Hanna say about whether the recorded memories were accurate?",
-        "opts": [
-          "The team confirmed them by asking the participants' relatives.",
-          "They turned out to be more accurate in older adults than in younger ones.",
-          "This has not been established, and how memories are shared may matter more.",
-          "Accuracy was the main measure the two studies set out to test."
-        ],
-        "ans": 2,
-        "para": "G",
-        "ev": "It is still unclear whether participants recalled events as they happened … could be a more sensitive marker of disease-related cognitive decline than the accuracy of their descriptions",
-        "syn": "has not been established + may matter more ↔ still unclear … a more sensitive marker … than the accuracy",
-        "why": "C 保留了原文两层意思：准确性未定，但「怎么讲」可能比「讲得准不准」更有指示意义。A 原文从未提到向亲属核实；B 把「更具体更鲜明」偷换成「更准确」，是本期最典型的偷换；D 与原文相反，研究并未打算核查准确性。"
-      },
-      {
-        "n": 7,
-        "q": "What is Levine's point when he refers to tests that are 'not optimized to their needs'?",
-        "opts": [
-          "Laboratory tasks can make older adults appear worse than they are.",
-          "Older adults should only ever be assessed inside their own homes.",
-          "The memory complaints that older people report are exaggerated.",
-          "Younger adults are an unsuitable group to compare older adults with."
-        ],
-        "ans": 0,
-        "para": "H",
-        "ev": "test them on things that are not optimized to their needs … then they're going to look more impaired than they really are",
-        "syn": "appear worse than they are ↔ look more impaired than they really are",
-        "why": "A 就是该引语的直接改写。B 说过头了：他强调测量要合适，并未主张只能在家测；C 与原文相反，他把这类抱怨称为最常见的抱怨之一，等于承认其真实；D 原文的对照是「任务 vs 需求」，不是「年轻人 vs 老年人」。"
-      }
-    ],
-    "summary": {
-      "intro": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
-      "parts": [
-        "Two smartphone studies challenge the laboratory picture of ageing. In the first, older and younger volunteers described their past in comparable detail during ordinary talk, so the gap between them was not statistically [[10]]. The much larger second study went further: there, older adults reported earlier thoughts with greater [[11]] and vividness than younger ones. What the recordings cannot show is whether events were remembered correctly — that remains [[12]] — and Andrews-Hanna argues that how memories are shared may be the more telling signal. Levine's warning is that tasks which are not [[13]] to older people's needs will make them appear worse than they are."
+    "headings": {
+      "intro": "Reading Passage 1 has eight paragraphs, A–H. Choose the correct heading for paragraphs A, C, D, E, F, G and H from the list of headings below. There are more headings than paragraphs, so you will not use them all.",
+      "options": [
+        {
+          "k": "i",
+          "t": "A textbook finding that came almost entirely from test rooms"
+        },
+        {
+          "k": "ii",
+          "t": "Recording ordinary talk without asking anyone to remember"
+        },
+        {
+          "k": "iii",
+          "t": "Why older volunteers may behave differently in front of young experimenters"
+        },
+        {
+          "k": "iv",
+          "t": "Two studies that settle how ageing affects memory"
+        },
+        {
+          "k": "v",
+          "t": "The same people, two settings, two different results"
+        },
+        {
+          "k": "vi",
+          "t": "A second method that reversed the pattern in a far larger sample"
+        },
+        {
+          "k": "vii",
+          "t": "What the recordings cannot show, and why that may not matter"
+        },
+        {
+          "k": "viii",
+          "t": "A reminder that ageing does affect memory"
+        },
+        {
+          "k": "ix",
+          "t": "How dementia changes the recall of personal events"
+        },
+        {
+          "k": "x",
+          "t": "Smartphones as a tool for diagnosing cognitive decline"
+        }
       ],
       "items": [
         {
-          "n": 10,
-          "ans": "difference",
+          "n": 1,
+          "para": "A",
+          "ans": "i",
+          "para_ref": "A",
+          "ev": "the evidence came from the laboratory … a researcher sat with a volunteer, asked about events the volunteer had lived through, and later counted how much of each event had been recalled",
+          "syn": "standard finding ↔ textbook finding；counted how much was recalled ↔ came from test rooms",
+          "why": "整段只讲旧结论的来源，没有评价对错。标题题要覆盖全段，不能只抓「年轻人记得更多」这个细节。"
+        },
+        {
+          "n": 2,
+          "para": "C",
+          "ans": "ii",
+          "para_ref": "C",
+          "ev": "Each downloaded an app that recorded thirty seconds of audio at random … the app captured what people said when nobody had asked them to remember anything",
+          "syn": "at random / nobody had asked them ↔ ordinary talk without asking anyone",
+          "why": "段落前半是样本数字（24 人、50 人、十天），是细节；主旨是「随机录音」这个方法。选带数字的标题通常是陷阱。"
+        },
+        {
+          "n": 3,
           "para": "D",
-          "ev": "the difference was not statistically significant",
-          "syn": "the gap … was not statistically ___ ↔ the difference was not statistically significant",
-          "note": "只填名词 difference，不能填 significant（形容词，且空格前已有 statistically）；也不能填 gap——题干已用掉 gap，原文这一处的主语是 the difference。",
-          "ctx": "not statistically ______"
+          "ans": "v",
+          "para_ref": "D",
+          "ev": "in that everyday conversation the older group recounted their past in as much detail as the younger group … The same volunteers, moved into the interview room, showed the familiar gap",
+          "syn": "everyday conversation vs the interview room ↔ two settings；the familiar gap ↔ two different results",
+          "why": "整段是对比结构，两个场景都在段内出现，所以标题必须同时覆盖两者。"
         },
         {
-          "n": 11,
-          "ans": "specificity",
+          "n": 4,
           "para": "E",
-          "ev": "older adults reported their past thoughts with greater specificity and vividness",
-          "syn": "greater ___ and vividness ↔ with greater specificity and vividness",
-          "note": "与 vividness 并列，只能填 specificity；拼写易错在 -ci- 与 -ty，别写成 specifity。填 detail 不对：原文并列位置没有这个词。",
-          "ctx": "greater ______ and vividness"
+          "ans": "vi",
+          "para_ref": "E",
+          "ev": "A second study … pinged more than 3,800 adults aged 18 to 89 … older adults reported their past thoughts with greater specificity",
+          "syn": "3,800 adults ↔ a far larger sample；greater specificity ↔ reversed the pattern",
+          "why": "「3,800」和「反向结果」都在段内，缺一不可；iv 说得太满（settle），原文还在讨论尚未解释的原因。"
         },
         {
-          "n": 12,
-          "ans": "unclear",
+          "n": 5,
+          "para": "F",
+          "ans": "iii",
+          "para_ref": "F",
+          "ev": "The laboratory is less familiar to older volunteers … and the experimenters are usually young adults themselves",
+          "syn": "not yet explained / two possibilities ↔ why older volunteers may behave differently",
+          "why": "注意 may：原文只是提出两种可能性，并未证实，标题里的 may 正好对应这种不确定。"
+        },
+        {
+          "n": 6,
           "para": "G",
-          "ev": "It is still unclear whether participants recalled events as they happened",
-          "syn": "remains ___ ↔ is still unclear",
-          "note": "空格在 remains 之后，需要形容词，原文对应词是 unclear。填 unknown 意思通，但原文用的是 unclear，本题要求从原文取词。",
-          "ctx": "that remains ______"
+          "ans": "vii",
+          "para_ref": "G",
+          "ev": "None of this establishes that the recorded memories were accurate … may matter less than it seems",
+          "syn": "none of this establishes ↔ what the recordings cannot show；may matter less ↔ may not matter",
+          "why": "段落先承认局限，再给理由说局限没那么重要，标题要能同时容纳这两半。"
         },
         {
-          "n": 13,
-          "ans": "optimized",
+          "n": 7,
           "para": "H",
-          "ev": "test them on things that are not optimized to their needs",
-          "syn": "not ___ to older people's needs ↔ not optimized to their needs",
-          "note": "照抄原文拼写 optimized；后面接介词 to，不能换成 suitable（suitable 不与 to their needs 搭配），且本题要求原文用词。",
-          "ctx": "not ______ to older people's needs"
+          "ans": "viii",
+          "para_ref": "H",
+          "ev": "is careful to keep the finding in proportion. Ageing does affect memory, he says",
+          "syn": "keep the finding in proportion ↔ a reminder；Ageing does affect memory ↔ ageing does affect memory",
+          "why": "段末引语（optimised to their needs）是支撑，主旨是「别把结论推过头」。ix 提到痴呆，只是全篇一笔带过。"
         }
       ]
     },
-    "gapfill": {
-      "intro": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+    "tfng": {
       "items": [
         {
           "n": 8,
-          "stem": "In the first study, volunteers carried an app that captured short pieces of [[8]] five times every hour.",
-          "ans": "audio",
-          "para": "C",
-          "ev": "recorded thirty seconds of audio at random, five times an hour",
-          "syn": "captured short pieces of ___ five times every hour ↔ recorded thirty seconds of audio … five times an hour",
-          "note": "只填名词 audio。写 sound 意思通但原文用的词是 audio；写 thirty seconds 会被判错，因为题干已用 five times every hour 对应原文频率，空格要的是被录下的东西。"
+          "stmt": "The traditional laboratory finding was obtained by asking volunteers about their past and counting how many details they produced.",
+          "ans": "TRUE",
+          "para": "A",
+          "ev": "a researcher sat with a volunteer, asked about events the volunteer had lived through, and later counted how much of each event had been recalled",
+          "syn": "counting how many details ↔ counted how much of each event had been recalled",
+          "why": "题干把原文的动作按顺序复述了一遍，没有加码也没有换对象。"
         },
         {
           "n": 9,
-          "stem": "Levine points out that struggling to recall the details of past episodes is one of the most frequent [[9]] of growing older.",
-          "ans": "complaints",
+          "stmt": "In the first study, participants' phones recorded audio only when they were deliberately trying to recall something.",
+          "ans": "FALSE",
+          "para": "C",
+          "ev": "recorded thirty seconds of audio at random … when nobody had asked them to remember anything",
+          "syn": "deliberately trying to recall ↔ nobody had asked them to remember",
+          "why": "原文强调 at random（随机），恰恰与「刻意回忆时才录」相反。"
+        },
+        {
+          "n": 10,
+          "stmt": "In everyday conversation, the older group supplied significantly fewer details than the younger group.",
+          "ans": "FALSE",
+          "para": "D",
+          "ev": "the older group recounted their past in as much detail as the younger group: the difference was not statistically significant",
+          "syn": "significantly fewer ↔ as much … not statistically significant",
+          "why": "这一题最容易错：前半句 the older group 对了，但比较方向反了。"
+        },
+        {
+          "n": 11,
+          "stmt": "The second study recruited its participants from the same pool as the first.",
+          "ans": "NOT GIVEN",
+          "para": "E",
+          "ev": "A second study … pinged more than 3,800 adults aged 18 to 89",
+          "syn": "same pool ↔ 原文只给了人数与年龄跨度",
+          "why": "原文没说两组人是否同源；提到人数不等于提到招募方式，属于典型的 NG。"
+        },
+        {
+          "n": 12,
+          "stmt": "The researchers checked the recordings against what had actually happened to each participant.",
+          "ans": "FALSE",
+          "para": "G",
+          "ev": "It is still unclear whether participants recalled events as they happened, and the studies did not set out to check",
+          "syn": "checked ↔ did not set out to check",
+          "why": "did not set out to 是「没打算做」，与题干「他们核对过」直接相反。"
+        },
+        {
+          "n": 13,
+          "stmt": "Levine argues that older adults can appear more impaired than they really are when tests are poorly suited to them.",
+          "ans": "TRUE",
           "para": "H",
-          "ev": "difficulty in recalling the details of past episodes is one of the most common complaints of growing older",
-          "syn": "most frequent ___ ↔ most common complaints",
-          "note": "填复数 complaints（one of the most… 后面必须是复数）。difficulty 已被题干用来改写前半句，不能再填。"
+          "ev": "When we bring them into the lab and test them on things that are not optimized to their needs, then they're going to look more impaired than they really are",
+          "syn": "tests poorly suited ↔ not optimized to their needs；appear more impaired ↔ look more impaired",
+          "why": "题干把引语的条件和结论都保留了，只换了表达，属于典型 TRUE。"
         }
       ]
     }
@@ -446,5 +462,6 @@
     "打开译文重读 C、D、E 三段：C 是「怎么录」，D 是「日常对话里没差距」，E 是「更大样本反而更好」——这三段是全场的逻辑链。",
     "14 个词汇里挑 5 个（deficit、artefact、sift through、specificity、impaired）各造一句关于「测量」的句子；artefact 在雅思里几乎只考「假象」这个义项。",
     "最后 5 分钟遮住同义替换表右栏，只看原文表达口述题目怎么换的；说不出的抄进错题本，下一期开头先过一遍。"
-  ]
+  ],
+  "profile": "P1"
 }

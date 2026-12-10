@@ -2,8 +2,8 @@
   "last_date": "2026-12-10",
   "last_topic": "心理",
   "next_topic": "商业",
-  "last_profile": null,
-  "next_profile": "P1",
+  "last_profile": "P1",
+  "next_profile": "P2",
   "issues": [
     {
       "date": "2026-11-27",
@@ -42,7 +42,7 @@
       "topic": "心理",
       "title": "What the Lab Never Heard",
       "file": "2026-12-10-psychology.html",
-      "profile": null,
+      "profile": "P1",
       "source": "https://www.sciencenews.org/article/older-adults-memory-loss-outside-lab"
     }
   ],

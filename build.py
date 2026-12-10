@@ -190,6 +190,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 .optlist li{margin:4px 0;line-height:1.55}
 .optlist li b{color:var(--accent);margin-right:4px}
 .shortline{margin:10px 0 4px}
+.letteropts.cols2{display:grid;grid-template-columns:1fr 1fr;gap:2px 16px;list-style:none;padding-left:0}
 .legacybar[hidden]{display:none}
 .legacybar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:#fff8e8;border:1px solid #f0dfb8;
  color:#8a6a1f;border-radius:9px;padding:9px 11px;margin:0 0 12px;font:500 12.5px/1.5 -apple-system,"Microsoft YaHei",sans-serif}
@@ -339,14 +340,16 @@ JS = """
     qBlocks.forEach(function(q){
       var ans = q.dataset.ans || '';
       var got = q.dataset.kind === 'blank' ? (cur['b' + q.dataset.q] || '') : (cur[q.dataset.q] || '');
-      var ok = norm(got) !== '' && norm(got) === norm(ans);
+      var alt = q.dataset.alt || '';
+      var ok = norm(got) !== '' && (norm(got) === norm(ans) || (alt && norm(got).toUpperCase() === alt.toUpperCase()));
       if (ok) right++;
       mark(q, ok, got, ans);
       var d = q.querySelector('details.ans');
       if (d){ d.classList.remove('locked'); if (!ok) d.open = true; }
     });
     Array.prototype.forEach.call(document.querySelectorAll('input.blank'), function(inp){
-      var v = inp.value, ok = norm(v) !== '' && norm(v) === norm(inp.dataset.ans);
+      var v = inp.value, alt = inp.dataset.alt || '';
+      var ok = norm(v) !== '' && (norm(v) === norm(inp.dataset.ans) || (alt && norm(v).toUpperCase() === alt.toUpperCase()));
       inp.classList.toggle('ok', ok);
       inp.classList.toggle('bad', !ok);
     });
@@ -712,6 +715,28 @@ def render_short(group: dict) -> str:
     return "".join(out)
 
 
+def render_wordbank(group: dict) -> str:
+    """摘要选词填空：上面给 Word list（A–J），下面摘要里挖空，填词或填字母都算对。"""
+    items = {it["n"]: it for it in group["items"]}
+    opts = "".join(f'<li><b>{esc(o["k"])}</b> {esc(o["t"])}</li>' for o in group["options"])
+    opts_html = f'<div class="optlist"><div class="optlist-h">Word list</div><ul class="letteropts cols2">{opts}</ul></div>'
+    parts = []
+    for raw in group["parts"]:
+        def repl(m):
+            n = int(m.group(1))
+            it = items[n]
+            return (f'<input class="blank" id="b{n}" data-q="{n}" inputmode="text" autocomplete="off" '
+                    f'spellcheck="false" aria-label="Q{n}" data-ans="{esc(it["ans"])}" data-alt="{esc(it.get("key", ""))}">')
+        seg = re.sub(r"\[\[(\d+)\]\]", repl, esc(raw))
+        parts.append(f"<p>{seg}</p>")
+    blocks = "".join(f"""
+      <div class="q" id="q{it['n']}" data-q="{it['n']}" data-kind="blank" data-ans="{esc(it['ans'])}" data-alt="{esc(it.get('key', ''))}">
+        <div class="qtext"><span class="qn">Q{it['n']}</span><span class="ctx">{esc(it.get('ctx', '选词填空'))}</span></div>
+        {_ansbox(it)}
+      </div>""" for it in group["items"])
+    return opts_html + f'<div class="summarytext">{"".join(parts)}</div>' + blocks
+
+
 def render(issue: dict, siblings: list[dict] | None = None) -> str:
     src = issue["source"]
     wc = word_count(issue)
@@ -735,8 +760,10 @@ def render(issue: dict, siblings: list[dict] | None = None) -> str:
         panels[-1] = ("matchinfo", "信息匹配", g["intro"],
                       render_pick(g, letters, lambda it: it["stmt"]), len(g["items"]))
     if qd.get("tfng"):
-        add("tfng", "判断题", "".join(render_question_block(q) for q in qd["tfng"]), len(qd["tfng"]),
-            "Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.")
+        tf_items = qd["tfng"]["items"] if isinstance(qd["tfng"], dict) else qd["tfng"]
+        add("tfng", "判断题", "".join(render_question_block(q) for q in tf_items), len(tf_items),
+            (qd["tfng"].get("intro") if isinstance(qd["tfng"], dict) else "")
+            or "Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.")
     if qd.get("ynng"):
         g = qd["ynng"]
         rows = "".join(f"""
@@ -770,6 +797,9 @@ def render(issue: dict, siblings: list[dict] | None = None) -> str:
     if qd.get("shortanswer"):
         g = qd["shortanswer"]
         add("shortanswer", "简答", render_short(g), len(g["items"]), g["intro"])
+    if qd.get("wordbank"):
+        g = qd["wordbank"]
+        add("wordbank", "选词填空", render_wordbank(g), len(g["items"]), g["intro"])
     if qd.get("summary"):
         g = qd["summary"]
         add("blank", "摘要填空", render_summary(g), len(g["items"]), g["intro"])
@@ -777,9 +807,12 @@ def render(issue: dict, siblings: list[dict] | None = None) -> str:
     total_q = sum(pn[4] for pn in panels)
     fp = []
     for k in ("tfng", "mcq", "ynng"):
-        for it in qd.get(k) or []:
+        grp = qd.get(k) or []
+        if isinstance(grp, dict):
+            grp = grp.get("items", [])
+        for it in grp:
             fp.append(f"{k}:{it['n']}:{it.get('ans')}")
-    for k in ("headings", "matchinfo", "features", "endings", "gapfill", "shortanswer", "summary"):
+    for k in ("headings", "matchinfo", "features", "endings", "gapfill", "shortanswer", "summary", "wordbank"):
         for it in (qd.get(k) or {}).get("items", []):
             fp.append(f"{k}:{it['n']}:{it.get('ans')}")
     qv = hashlib.md5("|".join(fp).encode()).hexdigest()[:8]

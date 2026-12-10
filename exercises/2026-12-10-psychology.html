@@ -166,6 +166,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 .optlist li{margin:4px 0;line-height:1.55}
 .optlist li b{color:var(--accent);margin-right:4px}
 .shortline{margin:10px 0 4px}
+.letteropts.cols2{display:grid;grid-template-columns:1fr 1fr;gap:2px 16px;list-style:none;padding-left:0}
 .legacybar[hidden]{display:none}
 .legacybar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:#fff8e8;border:1px solid #f0dfb8;
  color:#8a6a1f;border-radius:9px;padding:9px 11px;margin:0 0 12px;font:500 12.5px/1.5 -apple-system,"Microsoft YaHei",sans-serif}
@@ -226,7 +227,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 }
 </style>
 </head>
-<body data-date="2026-12-10" data-qv="b16c7519">
+<body data-date="2026-12-10" data-qv="631859e8">
 <div class="shell">
   <aside class="side" id="side">
     <div class="side-head">
@@ -267,10 +268,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   <div class="meta">
     <span class="tag">心理</span>
     <span class="tag plain">IELTS Academic 6.5–7.5</span>
-    
+    <span class="tag plain">试卷第 1 篇 · 偏描述</span>
     <span class="tag plain">840 词</span>
     <span class="tag plain">13 题 · 建议 20 分钟</span>
-    <span class="tag plain">判断题 · 单选 · 完成句子 · 摘要填空</span>
+    <span class="tag plain">段落标题 · 判断题</span>
   </div>
   <div class="srcbox">
     <b>来源：</b><a href="https://www.sciencenews.org/article/older-adults-memory-loss-outside-lab" target="_blank" rel="noopener">Science News — “Neuroscientists left the lab to study memory loss. The results were surprising”</a>
@@ -296,7 +297,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     <div class="collabel">题目 · 13 道</div>
     <div class="qpanel">
       <div class="qtabbar" role="tablist">
-        <button type="button" class="qtab-btn active" data-tab="tfng" role="tab">判断题 · 4</button><button type="button" class="qtab-btn" data-tab="mcq" role="tab">单选 · 3</button><button type="button" class="qtab-btn" data-tab="gapfill" role="tab">完成句子 · 2</button><button type="button" class="qtab-btn" data-tab="blank" role="tab">摘要填空 · 4</button>
+        <button type="button" class="qtab-btn active" data-tab="headings" role="tab">段落标题 · 7</button><button type="button" class="qtab-btn" data-tab="tfng" role="tab">判断题 · 6</button>
         <span class="savedhint" id="savedhint"></span>
         <span class="qprog" id="qprog">0 / 13</span>
       </div>
@@ -310,139 +311,149 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     <div class="score"></div>
 
       <div class="legacybar" id="legacybar" hidden></div>
-      <div class="qtab-panel active" data-panel="tfng"><div class="instruction">Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.</div>
-    <div class="q" id="q1" data-q="1" data-kind="tfng" data-ans="TRUE">
-      <div class="qtext"><span class="qn">Q1</span>In laboratory research on memory for past events, volunteers are normally questioned by a researcher.</div>
-      <div class="tfng" data-q="1">
+      <div class="qtab-panel active" data-panel="headings"><div class="instruction">Reading Passage 1 has eight paragraphs, A–H. Choose the correct heading for paragraphs A, C, D, E, F, G and H from the list of headings below. There are more headings than paragraphs, so you will not use them all.</div><div class="optlist"><div class="optlist-h">List of Headings</div><ol><li><b>i</b> A textbook finding that came almost entirely from test rooms</li><li><b>ii</b> Recording ordinary talk without asking anyone to remember</li><li><b>iii</b> Why older volunteers may behave differently in front of young experimenters</li><li><b>iv</b> Two studies that settle how ageing affects memory</li><li><b>v</b> The same people, two settings, two different results</li><li><b>vi</b> A second method that reversed the pattern in a far larger sample</li><li><b>vii</b> What the recordings cannot show, and why that may not matter</li><li><b>viii</b> A reminder that ageing does affect memory</li><li><b>ix</b> How dementia changes the recall of personal events</li><li><b>x</b> Smartphones as a tool for diagnosing cognitive decline</li></ol></div>
+      <div class="q" id="q1" data-q="1" data-kind="tfng" data-ans="i">
+        <div class="qtext"><span class="qn">Q1</span>段落 A</div>
+        <div class="tfng pickle"><button type="button">i</button><button type="button">ii</button><button type="button">iii</button><button type="button">iv</button><button type="button">v</button><button type="button">vi</button><button type="button">vii</button><button type="button">viii</button><button type="button">ix</button><button type="button">x</button></div>
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">i</span><span class="lbl">定位</span> 段落 A</div>
+          <p><span class="lbl">原文依据：</span>“the evidence came from the laboratory … a researcher sat with a volunteer, asked about events the volunteer had lived through, and later counted how much of each event had been recalled”</p>
+          <p><span class="lbl">同义替换：</span>standard finding ↔ textbook finding；counted how much was recalled ↔ came from test rooms</p>
+          <p><span class="lbl">干扰项分析：</span>整段只讲旧结论的来源，没有评价对错。标题题要覆盖全段，不能只抓「年轻人记得更多」这个细节。</p>
+        </div></details>
+      </div>
+      <div class="q" id="q2" data-q="2" data-kind="tfng" data-ans="ii">
+        <div class="qtext"><span class="qn">Q2</span>段落 C</div>
+        <div class="tfng pickle"><button type="button">i</button><button type="button">ii</button><button type="button">iii</button><button type="button">iv</button><button type="button">v</button><button type="button">vi</button><button type="button">vii</button><button type="button">viii</button><button type="button">ix</button><button type="button">x</button></div>
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">ii</span><span class="lbl">定位</span> 段落 C</div>
+          <p><span class="lbl">原文依据：</span>“Each downloaded an app that recorded thirty seconds of audio at random … the app captured what people said when nobody had asked them to remember anything”</p>
+          <p><span class="lbl">同义替换：</span>at random / nobody had asked them ↔ ordinary talk without asking anyone</p>
+          <p><span class="lbl">干扰项分析：</span>段落前半是样本数字（24 人、50 人、十天），是细节；主旨是「随机录音」这个方法。选带数字的标题通常是陷阱。</p>
+        </div></details>
+      </div>
+      <div class="q" id="q3" data-q="3" data-kind="tfng" data-ans="v">
+        <div class="qtext"><span class="qn">Q3</span>段落 D</div>
+        <div class="tfng pickle"><button type="button">i</button><button type="button">ii</button><button type="button">iii</button><button type="button">iv</button><button type="button">v</button><button type="button">vi</button><button type="button">vii</button><button type="button">viii</button><button type="button">ix</button><button type="button">x</button></div>
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">v</span><span class="lbl">定位</span> 段落 D</div>
+          <p><span class="lbl">原文依据：</span>“in that everyday conversation the older group recounted their past in as much detail as the younger group … The same volunteers, moved into the interview room, showed the familiar gap”</p>
+          <p><span class="lbl">同义替换：</span>everyday conversation vs the interview room ↔ two settings；the familiar gap ↔ two different results</p>
+          <p><span class="lbl">干扰项分析：</span>整段是对比结构，两个场景都在段内出现，所以标题必须同时覆盖两者。</p>
+        </div></details>
+      </div>
+      <div class="q" id="q4" data-q="4" data-kind="tfng" data-ans="vi">
+        <div class="qtext"><span class="qn">Q4</span>段落 E</div>
+        <div class="tfng pickle"><button type="button">i</button><button type="button">ii</button><button type="button">iii</button><button type="button">iv</button><button type="button">v</button><button type="button">vi</button><button type="button">vii</button><button type="button">viii</button><button type="button">ix</button><button type="button">x</button></div>
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">vi</span><span class="lbl">定位</span> 段落 E</div>
+          <p><span class="lbl">原文依据：</span>“A second study … pinged more than 3,800 adults aged 18 to 89 … older adults reported their past thoughts with greater specificity”</p>
+          <p><span class="lbl">同义替换：</span>3,800 adults ↔ a far larger sample；greater specificity ↔ reversed the pattern</p>
+          <p><span class="lbl">干扰项分析：</span>「3,800」和「反向结果」都在段内，缺一不可；iv 说得太满（settle），原文还在讨论尚未解释的原因。</p>
+        </div></details>
+      </div>
+      <div class="q" id="q5" data-q="5" data-kind="tfng" data-ans="iii">
+        <div class="qtext"><span class="qn">Q5</span>段落 F</div>
+        <div class="tfng pickle"><button type="button">i</button><button type="button">ii</button><button type="button">iii</button><button type="button">iv</button><button type="button">v</button><button type="button">vi</button><button type="button">vii</button><button type="button">viii</button><button type="button">ix</button><button type="button">x</button></div>
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">iii</span><span class="lbl">定位</span> 段落 F</div>
+          <p><span class="lbl">原文依据：</span>“The laboratory is less familiar to older volunteers … and the experimenters are usually young adults themselves”</p>
+          <p><span class="lbl">同义替换：</span>not yet explained / two possibilities ↔ why older volunteers may behave differently</p>
+          <p><span class="lbl">干扰项分析：</span>注意 may：原文只是提出两种可能性，并未证实，标题里的 may 正好对应这种不确定。</p>
+        </div></details>
+      </div>
+      <div class="q" id="q6" data-q="6" data-kind="tfng" data-ans="vii">
+        <div class="qtext"><span class="qn">Q6</span>段落 G</div>
+        <div class="tfng pickle"><button type="button">i</button><button type="button">ii</button><button type="button">iii</button><button type="button">iv</button><button type="button">v</button><button type="button">vi</button><button type="button">vii</button><button type="button">viii</button><button type="button">ix</button><button type="button">x</button></div>
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">vii</span><span class="lbl">定位</span> 段落 G</div>
+          <p><span class="lbl">原文依据：</span>“None of this establishes that the recorded memories were accurate … may matter less than it seems”</p>
+          <p><span class="lbl">同义替换：</span>none of this establishes ↔ what the recordings cannot show；may matter less ↔ may not matter</p>
+          <p><span class="lbl">干扰项分析：</span>段落先承认局限，再给理由说局限没那么重要，标题要能同时容纳这两半。</p>
+        </div></details>
+      </div>
+      <div class="q" id="q7" data-q="7" data-kind="tfng" data-ans="viii">
+        <div class="qtext"><span class="qn">Q7</span>段落 H</div>
+        <div class="tfng pickle"><button type="button">i</button><button type="button">ii</button><button type="button">iii</button><button type="button">iv</button><button type="button">v</button><button type="button">vi</button><button type="button">vii</button><button type="button">viii</button><button type="button">ix</button><button type="button">x</button></div>
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">viii</span><span class="lbl">定位</span> 段落 H</div>
+          <p><span class="lbl">原文依据：</span>“is careful to keep the finding in proportion. Ageing does affect memory, he says”</p>
+          <p><span class="lbl">同义替换：</span>keep the finding in proportion ↔ a reminder；Ageing does affect memory ↔ ageing does affect memory</p>
+          <p><span class="lbl">干扰项分析：</span>段末引语（optimised to their needs）是支撑，主旨是「别把结论推过头」。ix 提到痴呆，只是全篇一笔带过。</p>
+        </div></details>
+      </div></div><div class="qtab-panel" data-panel="tfng"><div class="instruction">Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.</div>
+    <div class="q" id="q8" data-q="8" data-kind="tfng" data-ans="TRUE">
+      <div class="qtext"><span class="qn">Q8</span>The traditional laboratory finding was obtained by asking volunteers about their past and counting how many details they produced.</div>
+      <div class="tfng" data-q="8">
         <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
       </div>
       <details class="ans locked"><summary>答案与解析</summary><div class="body">
         <div class="ansline"><span class="pill ok">TRUE</span><span class="lbl">定位</span> 段落 A</div>
-        <p><span class="lbl">原文依据：</span>“In a typical experiment a researcher sat with a volunteer, asked about events the volunteer had lived through”</p>
-        <p><span class="lbl">同义替换：</span>are normally questioned by a researcher ↔ in a typical experiment a researcher … asked about events</p>
-        <p><span class="lbl">干扰项分析：</span>原文把「研究者提问、事后清点细节」写成典型做法，并说明这一结论建立在数十年的实验室研究之上，因此命题成立。误选 NOT GIVEN 是把 in a typical experiment 当成「只是举了一例」，忽略了前一句 decades of lab research 已说明这是常规程序。</p>
+        <p><span class="lbl">原文依据：</span>“a researcher sat with a volunteer, asked about events the volunteer had lived through, and later counted how much of each event had been recalled”</p>
+        <p><span class="lbl">同义替换：</span>counting how many details ↔ counted how much of each event had been recalled</p>
+        <p><span class="lbl">干扰项分析：</span>题干把原文的动作按顺序复述了一遍，没有加码也没有换对象。</p>
       </div></details>
     </div>
-    <div class="q" id="q2" data-q="2" data-kind="tfng" data-ans="FALSE">
-      <div class="qtext"><span class="qn">Q2</span>In the first study, the older participants gave noticeably less detail than the younger ones during ordinary conversation.</div>
-      <div class="tfng" data-q="2">
+    <div class="q" id="q9" data-q="9" data-kind="tfng" data-ans="FALSE">
+      <div class="qtext"><span class="qn">Q9</span>In the first study, participants' phones recorded audio only when they were deliberately trying to recall something.</div>
+      <div class="tfng" data-q="9">
+        <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
+      </div>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">FALSE</span><span class="lbl">定位</span> 段落 C</div>
+        <p><span class="lbl">原文依据：</span>“recorded thirty seconds of audio at random … when nobody had asked them to remember anything”</p>
+        <p><span class="lbl">同义替换：</span>deliberately trying to recall ↔ nobody had asked them to remember</p>
+        <p><span class="lbl">干扰项分析：</span>原文强调 at random（随机），恰恰与「刻意回忆时才录」相反。</p>
+      </div></details>
+    </div>
+    <div class="q" id="q10" data-q="10" data-kind="tfng" data-ans="FALSE">
+      <div class="qtext"><span class="qn">Q10</span>In everyday conversation, the older group supplied significantly fewer details than the younger group.</div>
+      <div class="tfng" data-q="10">
         <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
       </div>
       <details class="ans locked"><summary>答案与解析</summary><div class="body">
         <div class="ansline"><span class="pill ok">FALSE</span><span class="lbl">定位</span> 段落 D</div>
         <p><span class="lbl">原文依据：</span>“the older group recounted their past in as much detail as the younger group: the difference was not statistically significant”</p>
-        <p><span class="lbl">同义替换：</span>gave noticeably less detail ↔ in as much detail … not statistically significant</p>
-        <p><span class="lbl">干扰项分析：</span>原文说日常对话中两组细致程度相当、差异不显著，命题正好相反。误选 TRUE 是把 A 段的实验室结果搬到 D 段的日常对话上——本期真正要考的就是这两个场景的落差。</p>
+        <p><span class="lbl">同义替换：</span>significantly fewer ↔ as much … not statistically significant</p>
+        <p><span class="lbl">干扰项分析：</span>这一题最容易错：前半句 the older group 对了，但比较方向反了。</p>
       </div></details>
     </div>
-    <div class="q" id="q3" data-q="3" data-kind="tfng" data-ans="NOT GIVEN">
-      <div class="qtext"><span class="qn">Q3</span>Volunteers in the first study were paid for the days they spent recording.</div>
-      <div class="tfng" data-q="3">
+    <div class="q" id="q11" data-q="11" data-kind="tfng" data-ans="NOT GIVEN">
+      <div class="qtext"><span class="qn">Q11</span>The second study recruited its participants from the same pool as the first.</div>
+      <div class="tfng" data-q="11">
         <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
       </div>
       <details class="ans locked"><summary>答案与解析</summary><div class="body">
-        <div class="ansline"><span class="pill ok">NOT GIVEN</span><span class="lbl">定位</span> 段落 C</div>
-        <p><span class="lbl">原文依据：</span>“C 段只交代了招募人数、年龄段、录音频率与时长、录音内容的筛选方式，以及随后的实验室评估，未提及任何报酬或补偿”</p>
-        <p><span class="lbl">同义替换：</span>were paid ↔ 原文对报酬只字未提</p>
-        <p><span class="lbl">干扰项分析：</span>原文没有任何关于报酬的信息，既不能证实也不能否定。误选 TRUE 多半是按「心理学实验一般会给被试付费」的常识推的——常识不能代替原文；误选 FALSE 则是把「未提及」当成「明确没有」。</p>
+        <div class="ansline"><span class="pill ok">NOT GIVEN</span><span class="lbl">定位</span> 段落 E</div>
+        <p><span class="lbl">原文依据：</span>“A second study … pinged more than 3,800 adults aged 18 to 89”</p>
+        <p><span class="lbl">同义替换：</span>same pool ↔ 原文只给了人数与年龄跨度</p>
+        <p><span class="lbl">干扰项分析：</span>原文没说两组人是否同源；提到人数不等于提到招募方式，属于典型的 NG。</p>
       </div></details>
     </div>
-    <div class="q" id="q4" data-q="4" data-kind="tfng" data-ans="TRUE">
-      <div class="qtext"><span class="qn">Q4</span>Levine accepts that getting older does make some memory tasks harder.</div>
-      <div class="tfng" data-q="4">
+    <div class="q" id="q12" data-q="12" data-kind="tfng" data-ans="FALSE">
+      <div class="qtext"><span class="qn">Q12</span>The researchers checked the recordings against what had actually happened to each participant.</div>
+      <div class="tfng" data-q="12">
+        <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
+      </div>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">FALSE</span><span class="lbl">定位</span> 段落 G</div>
+        <p><span class="lbl">原文依据：</span>“It is still unclear whether participants recalled events as they happened, and the studies did not set out to check”</p>
+        <p><span class="lbl">同义替换：</span>checked ↔ did not set out to check</p>
+        <p><span class="lbl">干扰项分析：</span>did not set out to 是「没打算做」，与题干「他们核对过」直接相反。</p>
+      </div></details>
+    </div>
+    <div class="q" id="q13" data-q="13" data-kind="tfng" data-ans="TRUE">
+      <div class="qtext"><span class="qn">Q13</span>Levine argues that older adults can appear more impaired than they really are when tests are poorly suited to them.</div>
+      <div class="tfng" data-q="13">
         <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
       </div>
       <details class="ans locked"><summary>答案与解析</summary><div class="body">
         <div class="ansline"><span class="pill ok">TRUE</span><span class="lbl">定位</span> 段落 H</div>
-        <p><span class="lbl">原文依据：</span>“Ageing does affect memory, he says: difficulty in recalling the details of past episodes is one of the most common complaints of growing older.”</p>
-        <p><span class="lbl">同义替换：</span>make some memory tasks harder ↔ difficulty in recalling the details of past episodes</p>
-        <p><span class="lbl">干扰项分析：</span>他先承认老化确实影响记忆，再指出实验室任务会夸大受损程度，两句并不矛盾。误选 FALSE 是把「反对夸大」读成「否认老化影响记忆」——他的立场是分寸问题，不是有无问题。</p>
+        <p><span class="lbl">原文依据：</span>“When we bring them into the lab and test them on things that are not optimized to their needs, then they're going to look more impaired than they really are”</p>
+        <p><span class="lbl">同义替换：</span>tests poorly suited ↔ not optimized to their needs；appear more impaired ↔ look more impaired</p>
+        <p><span class="lbl">干扰项分析：</span>题干把引语的条件和结论都保留了，只换了表达，属于典型 TRUE。</p>
       </div></details>
-    </div></div><div class="qtab-panel" data-panel="mcq"><div class="instruction">Choose the best answer, A, B, C or D.</div>
-    <div class="q" id="q5" data-q="5" data-kind="mcq" data-ans="B">
-      <div class="qtext"><span class="qn">Q5</span>According to paragraph F, why might older volunteers do worse in a laboratory than in daily life?</div>
-      <ul class="opts"><li data-k="A"><span class="k">A</span>They are usually tested by researchers of their own age.</li><li data-k="B"><span class="k">B</span>The setting is unfamiliar to them and the interviewer is typically young.</li><li data-k="C"><span class="k">C</span>They are less willing than students to talk about their past.</li><li data-k="D"><span class="k">D</span>Their memory fades faster once a recording device is present.</li></ul>
-      <details class="ans locked"><summary>答案与解析</summary><div class="body">
-        <div class="ansline"><span class="pill ok">B</span><span class="lbl">定位</span> 段落 F</div>
-        <p><span class="lbl">原文依据：</span>“The laboratory is less familiar to older volunteers … and the experimenters are usually young adults themselves, which may lead older people to supply more background context”</p>
-        <p><span class="lbl">同义替换：</span>unfamiliar setting + young interviewer ↔ less familiar … experimenters are usually young adults</p>
-        <p><span class="lbl">干扰项分析：</span>B 把原文给出的两个可能原因合在一处。A 与原文相反（实验者通常年轻）；C 原文只说年长者可能要多交代背景，并未说不愿意谈；D 的「录音设备导致记忆衰退加快」原文没有，属自造因果。</p>
-      </div></details>
-    </div>
-    <div class="q" id="q6" data-q="6" data-kind="mcq" data-ans="C">
-      <div class="qtext"><span class="qn">Q6</span>What does Andrews-Hanna say about whether the recorded memories were accurate?</div>
-      <ul class="opts"><li data-k="A"><span class="k">A</span>The team confirmed them by asking the participants' relatives.</li><li data-k="B"><span class="k">B</span>They turned out to be more accurate in older adults than in younger ones.</li><li data-k="C"><span class="k">C</span>This has not been established, and how memories are shared may matter more.</li><li data-k="D"><span class="k">D</span>Accuracy was the main measure the two studies set out to test.</li></ul>
-      <details class="ans locked"><summary>答案与解析</summary><div class="body">
-        <div class="ansline"><span class="pill ok">C</span><span class="lbl">定位</span> 段落 G</div>
-        <p><span class="lbl">原文依据：</span>“It is still unclear whether participants recalled events as they happened … could be a more sensitive marker of disease-related cognitive decline than the accuracy of their descriptions”</p>
-        <p><span class="lbl">同义替换：</span>has not been established + may matter more ↔ still unclear … a more sensitive marker … than the accuracy</p>
-        <p><span class="lbl">干扰项分析：</span>C 保留了原文两层意思：准确性未定，但「怎么讲」可能比「讲得准不准」更有指示意义。A 原文从未提到向亲属核实；B 把「更具体更鲜明」偷换成「更准确」，是本期最典型的偷换；D 与原文相反，研究并未打算核查准确性。</p>
-      </div></details>
-    </div>
-    <div class="q" id="q7" data-q="7" data-kind="mcq" data-ans="A">
-      <div class="qtext"><span class="qn">Q7</span>What is Levine's point when he refers to tests that are 'not optimized to their needs'?</div>
-      <ul class="opts"><li data-k="A"><span class="k">A</span>Laboratory tasks can make older adults appear worse than they are.</li><li data-k="B"><span class="k">B</span>Older adults should only ever be assessed inside their own homes.</li><li data-k="C"><span class="k">C</span>The memory complaints that older people report are exaggerated.</li><li data-k="D"><span class="k">D</span>Younger adults are an unsuitable group to compare older adults with.</li></ul>
-      <details class="ans locked"><summary>答案与解析</summary><div class="body">
-        <div class="ansline"><span class="pill ok">A</span><span class="lbl">定位</span> 段落 H</div>
-        <p><span class="lbl">原文依据：</span>“test them on things that are not optimized to their needs … then they're going to look more impaired than they really are”</p>
-        <p><span class="lbl">同义替换：</span>appear worse than they are ↔ look more impaired than they really are</p>
-        <p><span class="lbl">干扰项分析：</span>A 就是该引语的直接改写。B 说过头了：他强调测量要合适，并未主张只能在家测；C 与原文相反，他把这类抱怨称为最常见的抱怨之一，等于承认其真实；D 原文的对照是「任务 vs 需求」，不是「年轻人 vs 老年人」。</p>
-      </div></details>
-    </div></div><div class="qtab-panel" data-panel="gapfill"><div class="instruction">Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.</div>
-      <div class="q" id="q8" data-q="8" data-kind="blank" data-ans="audio">
-        <div class="qtext"><span class="qn">Q8</span>In the first study, volunteers carried an app that captured short pieces of <input class="blank" id="b8" data-q="8" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q8" data-ans="audio"> five times every hour.</div>
-        <details class="ans locked"><summary>答案与解析</summary><div class="body">
-          <div class="ansline"><span class="pill ok">audio</span><span class="lbl">定位</span> 段落 C</div>
-          <p><span class="lbl">原文依据：</span>“recorded thirty seconds of audio at random, five times an hour”</p>
-          <p><span class="lbl">同义替换：</span>captured short pieces of ___ five times every hour ↔ recorded thirty seconds of audio … five times an hour</p>
-          <p><span class="lbl">失分提醒：</span>只填名词 audio。写 sound 意思通但原文用的词是 audio；写 thirty seconds 会被判错，因为题干已用 five times every hour 对应原文频率，空格要的是被录下的东西。</p>
-        </div></details>
-      </div>
-      <div class="q" id="q9" data-q="9" data-kind="blank" data-ans="complaints">
-        <div class="qtext"><span class="qn">Q9</span>Levine points out that struggling to recall the details of past episodes is one of the most frequent <input class="blank" id="b9" data-q="9" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q9" data-ans="complaints"> of growing older.</div>
-        <details class="ans locked"><summary>答案与解析</summary><div class="body">
-          <div class="ansline"><span class="pill ok">complaints</span><span class="lbl">定位</span> 段落 H</div>
-          <p><span class="lbl">原文依据：</span>“difficulty in recalling the details of past episodes is one of the most common complaints of growing older”</p>
-          <p><span class="lbl">同义替换：</span>most frequent ___ ↔ most common complaints</p>
-          <p><span class="lbl">失分提醒：</span>填复数 complaints（one of the most… 后面必须是复数）。difficulty 已被题干用来改写前半句，不能再填。</p>
-        </div></details>
-      </div></div><div class="qtab-panel" data-panel="blank"><div class="instruction">Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.</div><div class="summarytext"><p>Two smartphone studies challenge the laboratory picture of ageing. In the first, older and younger volunteers described their past in comparable detail during ordinary talk, so the gap between them was not statistically <input class="blank" id="b10" data-q="10" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q10" data-ans="difference">. The much larger second study went further: there, older adults reported earlier thoughts with greater <input class="blank" id="b11" data-q="11" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q11" data-ans="specificity"> and vividness than younger ones. What the recordings cannot show is whether events were remembered correctly — that remains <input class="blank" id="b12" data-q="12" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q12" data-ans="unclear"> — and Andrews-Hanna argues that how memories are shared may be the more telling signal. Levine's warning is that tasks which are not <input class="blank" id="b13" data-q="13" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q13" data-ans="optimized"> to older people's needs will make them appear worse than they are.</p></div>
-      <div class="q" id="q10" data-q="10" data-kind="blank" data-ans="difference">
-        <div class="qtext"><span class="qn">Q10</span><span class="ctx">not statistically ______</span></div>
-        <details class="ans locked"><summary>答案与解析</summary><div class="body">
-          <div class="ansline"><span class="pill ok">difference</span><span class="lbl">定位</span> 段落 D</div>
-          <p><span class="lbl">原文依据：</span>“the difference was not statistically significant”</p>
-          <p><span class="lbl">同义替换：</span>the gap … was not statistically ___ ↔ the difference was not statistically significant</p>
-          <p><span class="lbl">失分提醒：</span>只填名词 difference，不能填 significant（形容词，且空格前已有 statistically）；也不能填 gap——题干已用掉 gap，原文这一处的主语是 the difference。</p>
-        </div></details>
-      </div>
-      <div class="q" id="q11" data-q="11" data-kind="blank" data-ans="specificity">
-        <div class="qtext"><span class="qn">Q11</span><span class="ctx">greater ______ and vividness</span></div>
-        <details class="ans locked"><summary>答案与解析</summary><div class="body">
-          <div class="ansline"><span class="pill ok">specificity</span><span class="lbl">定位</span> 段落 E</div>
-          <p><span class="lbl">原文依据：</span>“older adults reported their past thoughts with greater specificity and vividness”</p>
-          <p><span class="lbl">同义替换：</span>greater ___ and vividness ↔ with greater specificity and vividness</p>
-          <p><span class="lbl">失分提醒：</span>与 vividness 并列，只能填 specificity；拼写易错在 -ci- 与 -ty，别写成 specifity。填 detail 不对：原文并列位置没有这个词。</p>
-        </div></details>
-      </div>
-      <div class="q" id="q12" data-q="12" data-kind="blank" data-ans="unclear">
-        <div class="qtext"><span class="qn">Q12</span><span class="ctx">that remains ______</span></div>
-        <details class="ans locked"><summary>答案与解析</summary><div class="body">
-          <div class="ansline"><span class="pill ok">unclear</span><span class="lbl">定位</span> 段落 G</div>
-          <p><span class="lbl">原文依据：</span>“It is still unclear whether participants recalled events as they happened”</p>
-          <p><span class="lbl">同义替换：</span>remains ___ ↔ is still unclear</p>
-          <p><span class="lbl">失分提醒：</span>空格在 remains 之后，需要形容词，原文对应词是 unclear。填 unknown 意思通，但原文用的是 unclear，本题要求从原文取词。</p>
-        </div></details>
-      </div>
-      <div class="q" id="q13" data-q="13" data-kind="blank" data-ans="optimized">
-        <div class="qtext"><span class="qn">Q13</span><span class="ctx">not ______ to older people's needs</span></div>
-        <details class="ans locked"><summary>答案与解析</summary><div class="body">
-          <div class="ansline"><span class="pill ok">optimized</span><span class="lbl">定位</span> 段落 H</div>
-          <p><span class="lbl">原文依据：</span>“test them on things that are not optimized to their needs”</p>
-          <p><span class="lbl">同义替换：</span>not ___ to older people's needs ↔ not optimized to their needs</p>
-          <p><span class="lbl">失分提醒：</span>照抄原文拼写 optimized；后面接介词 to，不能换成 suitable（suitable 不与 to their needs 搭配），且本题要求原文用词。</p>
-        </div></details>
-      </div></div>
+    </div></div>
     </div>
   </aside>
   </div>
@@ -677,14 +688,16 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     qBlocks.forEach(function(q){
       var ans = q.dataset.ans || '';
       var got = q.dataset.kind === 'blank' ? (cur['b' + q.dataset.q] || '') : (cur[q.dataset.q] || '');
-      var ok = norm(got) !== '' && norm(got) === norm(ans);
+      var alt = q.dataset.alt || '';
+      var ok = norm(got) !== '' && (norm(got) === norm(ans) || (alt && norm(got).toUpperCase() === alt.toUpperCase()));
       if (ok) right++;
       mark(q, ok, got, ans);
       var d = q.querySelector('details.ans');
       if (d){ d.classList.remove('locked'); if (!ok) d.open = true; }
     });
     Array.prototype.forEach.call(document.querySelectorAll('input.blank'), function(inp){
-      var v = inp.value, ok = norm(v) !== '' && norm(v) === norm(inp.dataset.ans);
+      var v = inp.value, alt = inp.dataset.alt || '';
+      var ok = norm(v) !== '' && (norm(v) === norm(inp.dataset.ans) || (alt && norm(v).toUpperCase() === alt.toUpperCase()));
       inp.classList.toggle('ok', ok);
       inp.classList.toggle('bad', !ok);
     });

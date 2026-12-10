@@ -166,6 +166,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 .optlist li{margin:4px 0;line-height:1.55}
 .optlist li b{color:var(--accent);margin-right:4px}
 .shortline{margin:10px 0 4px}
+.letteropts.cols2{display:grid;grid-template-columns:1fr 1fr;gap:2px 16px;list-style:none;padding-left:0}
 .legacybar[hidden]{display:none}
 .legacybar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:#fff8e8;border:1px solid #f0dfb8;
  color:#8a6a1f;border-radius:9px;padding:9px 11px;margin:0 0 12px;font:500 12.5px/1.5 -apple-system,"Microsoft YaHei",sans-serif}
@@ -677,14 +678,16 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     qBlocks.forEach(function(q){
       var ans = q.dataset.ans || '';
       var got = q.dataset.kind === 'blank' ? (cur['b' + q.dataset.q] || '') : (cur[q.dataset.q] || '');
-      var ok = norm(got) !== '' && norm(got) === norm(ans);
+      var alt = q.dataset.alt || '';
+      var ok = norm(got) !== '' && (norm(got) === norm(ans) || (alt && norm(got).toUpperCase() === alt.toUpperCase()));
       if (ok) right++;
       mark(q, ok, got, ans);
       var d = q.querySelector('details.ans');
       if (d){ d.classList.remove('locked'); if (!ok) d.open = true; }
     });
     Array.prototype.forEach.call(document.querySelectorAll('input.blank'), function(inp){
-      var v = inp.value, ok = norm(v) !== '' && norm(v) === norm(inp.dataset.ans);
+      var v = inp.value, alt = inp.dataset.alt || '';
+      var ok = norm(v) !== '' && (norm(v) === norm(inp.dataset.ans) || (alt && norm(v).toUpperCase() === alt.toUpperCase()));
       inp.classList.toggle('ok', ok);
       inp.classList.toggle('bad', !ok);
     });
