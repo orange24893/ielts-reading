@@ -187,6 +187,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 .legacybar button{font:600 12px/1 -apple-system,"Microsoft YaHei",sans-serif;border:1px solid #e3cf9c;background:#fff;
  color:#8a6a1f;border-radius:7px;padding:6px 10px;cursor:pointer}
 .legacybar button:hover{background:#fffdf6;border-color:#d9c07f}
+.newtoast{position:fixed;right:18px;bottom:18px;z-index:80;display:flex;gap:10px;align-items:center;
+ background:#17202b;color:#fff;border-radius:12px;padding:11px 14px;box-shadow:0 8px 24px rgba(16,24,40,.22);
+ font:600 13px/1.4 -apple-system,"Microsoft YaHei",sans-serif}
+.newtoast a{color:#8fd0ee;text-decoration:none;font-weight:700}
+.newtoast button{background:none;border:0;color:#9aa7b6;font-size:16px;cursor:pointer;line-height:1}
 @media (min-width:1000px){
   .work-grid{display:grid;grid-template-columns:minmax(0,1fr) 396px;gap:26px;align-items:start}
   .col-q{position:sticky;top:54px;max-height:calc(100vh - 76px);overflow-y:auto;overscroll-behavior:contain;padding-bottom:8px}
@@ -486,6 +491,33 @@ JS = """
       flashHint('已恢复 ' + Object.keys(m).length + ' 条');
     });
   }
+
+  // 轮询版本文件：新一期上线就提示（不自动刷新，避免冲掉作答）
+  (function(){
+    var myDate = date;
+    function showToast(issue){
+      if (document.getElementById('newtoast')) return;
+      var t = document.createElement('div');
+      t.className = 'newtoast'; t.id = 'newtoast';
+      t.innerHTML = '<span>新一期已上线：' + issue.date + ' · ' + issue.topic + '</span>' +
+        '<a href="' + issue.file + '">打开 →</a>' +
+        '<button type="button" aria-label="关闭">×</button>';
+      t.querySelector('button').addEventListener('click', function(){ t.remove(); });
+      document.body.appendChild(t);
+    }
+    function check(){
+      fetch('../state.json?ts=' + Date.now(), { cache: 'no-store' })
+        .then(function(r){ return r.ok ? r.json() : null; })
+        .then(function(s){
+          if (!s || !s.issues || !s.issues.length) return;
+          var top = s.issues[s.issues.length - 1];
+          if (top && top.date > myDate) showToast(top);
+        }).catch(function(){});
+    }
+    check();
+    setInterval(check, 120000);
+    document.addEventListener('visibilitychange', function(){ if (!document.hidden) check(); });
+  })();
 
   // 侧边目录开合（窄屏）
   var tgl = document.getElementById('sidetoggle'), ovl = document.getElementById('overlay'), scl = document.getElementById('sideclose');
@@ -856,7 +888,29 @@ footer{{color:var(--muted);font-size:13px;margin-top:30px;border-top:1px solid v
 <div class="cycle">{cycle_html}</div>
 {rows or '<div class="empty">还没有生成练习。运行 <code>python build.py</code> 或等下一次定时任务。</div>'}
 <footer>共 {len(issues)} 期 · 最新 {esc(issues[0]['date']) if issues else '—'}</footer>
-</div></body></html>
+</div>
+<script>
+(function(){{
+  var count = {len(issues)};
+  function check(){{
+    fetch('state.json?ts=' + Date.now(), {{ cache: 'no-store' }})
+      .then(function(r){{ return r.ok ? r.json() : null; }})
+      .then(function(s){{
+        if (!s || !s.issues) return;
+        if (s.issues.length > count) {{
+          var last = +(sessionStorage.getItem('idx-reload') || 0);
+          if (Date.now() - last > 120000) {{
+            try {{ sessionStorage.setItem('idx-reload', String(Date.now())); }} catch(e) {{}}
+            location.reload();
+          }}
+        }}
+      }}).catch(function(){{}});
+  }}
+  setInterval(check, 120000);
+  document.addEventListener('visibilitychange', function(){{ if (!document.hidden) check(); }});
+}})();
+</script>
+</body></html>
 """
     (ROOT / "index.html").write_text(doc, encoding="utf-8")
 
@@ -881,6 +935,7 @@ def publish(issues: list[dict]) -> None:
     (docs / "exercises").mkdir(parents=True, exist_ok=True)
     (docs / "index.html").write_text((ROOT / "index.html").read_text(encoding="utf-8"), encoding="utf-8")
     (docs / ".nojekyll").write_text("", encoding="utf-8")
+    (docs / "state.json").write_text((ROOT / "state.json").read_text(encoding="utf-8"), encoding="utf-8")
     for i in issues:
         src = EXERCISES / i["_file"]
         (docs / "exercises" / i["_file"]).write_bytes(src.read_bytes())

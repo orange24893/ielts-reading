@@ -59,3 +59,4 @@ ielts-reading/
 - **雅思阅读兜底**（`65fa25189cda`）：每天 12:00 / 20:00 各查一次——距 `last_date` 不足 3 天就回 `[SILENT]`；到了 3 天却没上线（生成中途被打断、只写了 json 没 build、或根本没写）就补做并发布。
   上次就踩过：模型调用被中断 → `issues/YYYY-MM-DD-*.json` 写完了，但没执行 build/publish，网站少一期。
   排查顺序：`state.json` 的 `last_date` → `issues/` 有没有当天 json → `curl` 公开页是否 200。
+- **两个任务会撞车**：兜底任务 12:00 补做时，主任务 10:30 那次可能只是延迟、仍在跑。写 `issues/` 前先 `ls -la` 看当天 json 的 mtime，若已被另一个任务写好，先 `py -3.11 build.py` 核验词数与题量，够格就直接 publish，不要重写内容（`write_file` 会拒绝覆盖其他会话刚写的文件）。

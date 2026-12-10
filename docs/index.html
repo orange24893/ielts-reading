@@ -67,4 +67,26 @@ footer{color:var(--muted);font-size:13px;margin-top:30px;border-top:1px solid va
           <span class="tag plain">IELTS Academic 6.5–7.5</span></div>
       </a>
 <footer>共 5 期 · 最新 2026-12-10</footer>
-</div></body></html>
+</div>
+<script>
+(function(){
+  var count = 5;
+  function check(){
+    fetch('state.json?ts=' + Date.now(), { cache: 'no-store' })
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(s){
+        if (!s || !s.issues) return;
+        if (s.issues.length > count) {
+          var last = +(sessionStorage.getItem('idx-reload') || 0);
+          if (Date.now() - last > 120000) {
+            try { sessionStorage.setItem('idx-reload', String(Date.now())); } catch(e) {}
+            location.reload();
+          }
+        }
+      }).catch(function(){});
+  }
+  setInterval(check, 120000);
+  document.addEventListener('visibilitychange', function(){ if (!document.hidden) check(); });
+})();
+</script>
+</body></html>

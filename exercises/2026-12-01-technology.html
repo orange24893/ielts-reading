@@ -164,6 +164,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 .legacybar button{font:600 12px/1 -apple-system,"Microsoft YaHei",sans-serif;border:1px solid #e3cf9c;background:#fff;
  color:#8a6a1f;border-radius:7px;padding:6px 10px;cursor:pointer}
 .legacybar button:hover{background:#fffdf6;border-color:#d9c07f}
+.newtoast{position:fixed;right:18px;bottom:18px;z-index:80;display:flex;gap:10px;align-items:center;
+ background:#17202b;color:#fff;border-radius:12px;padding:11px 14px;box-shadow:0 8px 24px rgba(16,24,40,.22);
+ font:600 13px/1.4 -apple-system,"Microsoft YaHei",sans-serif}
+.newtoast a{color:#8fd0ee;text-decoration:none;font-weight:700}
+.newtoast button{background:none;border:0;color:#9aa7b6;font-size:16px;cursor:pointer;line-height:1}
 @media (min-width:1000px){
   .work-grid{display:grid;grid-template-columns:minmax(0,1fr) 396px;gap:26px;align-items:start}
   .col-q{position:sticky;top:54px;max-height:calc(100vh - 76px);overflow-y:auto;overscroll-behavior:contain;padding-bottom:8px}
@@ -842,6 +847,33 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       flashHint('已恢复 ' + Object.keys(m).length + ' 条');
     });
   }
+
+  // 轮询版本文件：新一期上线就提示（不自动刷新，避免冲掉作答）
+  (function(){
+    var myDate = date;
+    function showToast(issue){
+      if (document.getElementById('newtoast')) return;
+      var t = document.createElement('div');
+      t.className = 'newtoast'; t.id = 'newtoast';
+      t.innerHTML = '<span>新一期已上线：' + issue.date + ' · ' + issue.topic + '</span>' +
+        '<a href="' + issue.file + '">打开 →</a>' +
+        '<button type="button" aria-label="关闭">×</button>';
+      t.querySelector('button').addEventListener('click', function(){ t.remove(); });
+      document.body.appendChild(t);
+    }
+    function check(){
+      fetch('../state.json?ts=' + Date.now(), { cache: 'no-store' })
+        .then(function(r){ return r.ok ? r.json() : null; })
+        .then(function(s){
+          if (!s || !s.issues || !s.issues.length) return;
+          var top = s.issues[s.issues.length - 1];
+          if (top && top.date > myDate) showToast(top);
+        }).catch(function(){});
+    }
+    check();
+    setInterval(check, 120000);
+    document.addEventListener('visibilitychange', function(){ if (!document.hidden) check(); });
+  })();
 
   // 侧边目录开合（窄屏）
   var tgl = document.getElementById('sidetoggle'), ovl = document.getElementById('overlay'), scl = document.getElementById('sideclose');
