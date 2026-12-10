@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-10",
+  "slot": 5,
+  "topic": "心理",
+  "title": "When a Diagnosis Travels",
+  "subtitle": "Anorexia looked different in Hong Kong before 1994. Are mental disorders universal, or does culture help build them?",
+  "difficulty": "IELTS Academic 6.5–7.5",
+  "minutes": 20,
+  "source": {
+    "outlet": "Aeon",
+    "headline": "Are mental illnesses universal, or are they culturally specific?",
+    "author": "Alexander Pereira",
+    "published": "2026-11-24",
+    "url": "https://aeon.co/essays/are-mental-illnesses-universal-or-are-they-culturally-specific",
+    "adapted": true,
+    "note": "教学改写：为阅读教学压缩、改写并分级至约 950 词，删去原文对「神经计算机制」（NCM）的定义细节、哲学文献辩护与结尾方法讨论，保留 A–H 八段结构；所有个案、数字、人名、年份与作者观点均来自上述原文，未虚构任何来源或数据。"
+  },
+  "passage": [
+    {
+      "id": "A",
+      "en": "In November 1994, a fourteen-year-old girl named Charlene Hsu Chi-Ying collapsed on a busy Hong Kong pavement in her school uniform. She had starved herself to death. No doctor had diagnosed anorexia nervosa, because the diagnosis, in its Western form, was then almost unknown in East Asia. Her death changed that overnight. Newspapers called her a walking skeleton, and reporters reached for a template already waiting. Anorexia, readers learned, meant a distorted picture of one's own body and an intense fear of putting on weight, fuelled by a culture that prizes thinness. Public campaigns followed, and the word soon entered ordinary conversation.",
+      "zh": "1994 年 11 月，一个名叫徐子盈的十四岁女孩穿着校服，倒在了香港一条繁忙的人行道上。她把自己饿死了。没有医生诊断过神经性厌食症，因为这个诊断的西方版本当时在东亚几乎无人知晓。她的死一夜之间改变了这一点。报纸称她为「行走的骷髅」，记者们伸手去拿一个早已备好的模板。读者由此得知：厌食症意味着对自身身体的扭曲认知，以及一种对增重的强烈恐惧，其背后是一种崇尚瘦的文化。公众宣传随之而来，很快这个词就进入了日常语汇。"
+    },
+    {
+      "id": "B",
+      "en": "For years before that death, the psychiatrist Sing Lee had been quietly studying a small group of Hong Kong women starving themselves to dangerous weights. Most of them did not obsess over their bodies and did not fear becoming fat. They complained instead of physical troubles: uncomfortable bloating, a complete loss of appetite. The cognitive signature of Western anorexia, a distorted body image, was largely missing. By 2007, more than three-quarters of the anorexic patients Lee treated named a fear of fatness as a central motive, and anorexia in Hong Kong had become common, affecting roughly one schoolgirl in two hundred — a rate comparable with that of the United States.",
+      "zh": "在那次死亡之前的几年里，精神科医生李诚一直在默默研究一小群把自己饿到危险体重的香港女性。她们中的大多数人并不执念于体型，也不害怕变胖。她们抱怨的其实是身体上的不适：难受的腹胀、完全没有食欲。西方厌食症的那块认知标志——扭曲的身体意象——在她们身上基本缺席。到 2007 年，李诚治疗的厌食症病人中超过四分之三把「怕胖」列为核心动机，而厌食症在香港已变得普遍，大约每两百名女学生中就有一人——这一比例与美国相当。"
+    },
+    {
+      "id": "C",
+      "en": "Anorexia is one entry in a long catalogue of cases in which culture appears to mould mental disorder. Anthropologists have described idioms of distress: socially learned, socially sanctioned ways of communicating unusual mental states. Hallucinations are read as spirit possession in many societies, as with Zār in northeast Africa. Even depression looks different from place to place. In China, patients who meet Western criteria for depression tend to report somatic complaints — fatigue, insomnia, headaches — rather than psychological ones such as low self-esteem. Such variation raises an awkward question. A disorder is normally assumed to be a fault inside a person, with culture shaping only how that fault is expressed. Can culture reach deeper, and reshape the fault itself?",
+      "zh": "厌食症只是「文化似乎在塑造精神障碍」这一长长清单上的一例。人类学家描述过「痛苦习语」：社会习得、社会认可的表达异常心理状态的方式。在许多社会里，幻觉被解读为神灵附体，比如非洲东北部的 Zār。就连抑郁症在不同地方的样子也不一样。在中国，符合西方抑郁症标准的病人往往主诉躯体不适——疲倦、失眠、头痛——而不是自卑这类心理症状。这种差异引出一个棘手的问题。我们通常假定障碍是某个人内部出了毛病，文化只影响这个毛病如何被表达。文化能伸得更深，把这个毛病本身也重塑吗？"
+    },
+    {
+      "id": "D",
+      "en": "Three ways in which culture shapes disorder are widely accepted. The first is through our concepts: psychiatric categories can be quietly bent by social forces, since what counts as normal or pathological is settled by prevailing norms. In 1851, American doctors diagnosed drapetomania in enslaved Black people who ran away, a category that existed only because slavery was assumed to be so beneficial that escape could mean nothing but illness. The second is by modulating outcomes. Poverty, discrimination, isolation and poor access to care raise the prevalence of disorder; migrants and their children, for instance, develop schizophrenia at about three times the rate of the native-born. The third is by shaping lived experience: HIV is the same disease everywhere, but the experience of AIDS varies enormously.",
+      "zh": "文化塑造障碍的方式中，有三种被广泛接受。第一种是通过我们的概念：精神科分类会被社会力量悄悄掰弯，因为什么算正常、什么算病态由当时的规范决定。1851 年，美国医生给逃跑的、被奴役的黑人诊断出「逃跑狂」——这个类别之所以存在，只是因为奴隶制被假定为如此有益，以至于逃跑只能意味着有病。第二种是通过调节结果：贫困、歧视、孤立与就医困难会提高患病率；例如移民及其子女患精神分裂症的比例约为本地出生者的三倍。第三种是通过塑造亲历经验：HIV 在哪儿都是同一种疾病，但艾滋病的体验差别巨大。"
+    },
+    {
+      "id": "E",
+      "en": "The Hong Kong case is usually explained as the first two interacting. A Western concept of anorexia arrived, was taken up by clinicians and the public, and encouraged new ways of describing distress, which produced new symptoms. The philosopher Ian Hacking called this a looping effect: concepts and experience continually remake each other. But a loop of that kind still leaves the underlying machinery untouched. The machinery matters, because mental disorders are extraordinarily heterogeneous: one study of 3,703 depressed patients found 1,030 distinct combinations of symptoms. Part of that variety may come from culture. Whether culture can reach the machinery depends on how plastic it is, and on whether cultural factors can get at it.",
+      "zh": "香港这个案例通常被解释为前两种方式相互作用的结果：一个西方的厌食症概念传入，被临床医生和公众接受，催生了描述痛苦的新方式，而这些方式又产生了新的症状。哲学家伊恩·哈金称之为「循环效应」：概念与经验不断互相重塑。但这样的循环仍然没有触动底层机制。而机制很重要，因为精神障碍极其异质：一项针对 3,703 名抑郁症患者的研究发现了 1,030 种不同的症状组合。这种多样性中有一部分可能来自文化。文化能否触到机制，取决于这套机制有多可塑，以及文化因素能否接近它。"
+    },
+    {
+      "id": "F",
+      "en": "In general medicine the answer is usually no. Antibiotics can push tuberculosis into a drug-resistant form needing a new diagnosis and treatment, but the beliefs of the doctor who over-prescribes them make no difference to the bacterium. A crisp line between illness and disease therefore works for cholera or cancer, but psychiatry is different on two counts. First, its defining features are thoughts, feelings and behaviour, precisely what culture shapes. A cardiologist does not consult a patient's beliefs to explain a leaking valve; a psychiatrist diagnoses from signs and from self-reports, such as low self-esteem or a fear of fatness. Second, no mental disorder has an established pathophysiology. There is no chemical imbalance to point to. Yet the American Psychiatric Association defines disorder as a dysfunction in the individual, and the National Institute of Mental Health describes disorders of brain circuits — a bet that deeper internal structures will one day explain why symptoms cluster.",
+      "zh": "在普通医学里，答案通常是否定的。抗生素可以把结核病推向一种需要新诊断、新疗法的耐药形态，但滥开抗生素的医生持什么信念，对细菌毫无影响。因此把「病痛」与「疾病」截然分开，对霍乱或癌症行得通。精神科有两点不同。第一，它的界定性特征是思维、情绪与行为，恰恰是文化所塑造的东西。心脏科医生不会询问病人的信念来解释一个漏了的心脏瓣膜；精神科医生却依据体征与自我报告来诊断，比如自卑或怕胖。第二，没有任何精神障碍有确立的病理生理机制。没有「化学失衡」可指。然而美国精神医学学会把障碍定义为「个体内部的功能失调」，美国国家精神卫生研究所则把它们描述为「大脑回路的障碍」——这是赌更深层的内部结构终能解释症状为何成群出现。"
+    },
+    {
+      "id": "G",
+      "en": "Call such structures neurocomputational mechanisms. Universalism holds that they are culturally invariant: a disorder is like a hydrangea, blue in acid soil and pink in chalky soil, yet the same plant underneath. The alternative, which I favour, is deep shaping. For it to work, mechanisms must be plastic — capable of being reconfigured. Close one eye of a kitten during a critical period and its visual cortex rewires, and stays rewired. And they must be coupled to culture. Literacy is the clearest example: reading is only about five thousand years old, too recent for evolution to have installed a specialised module, yet learning to read, even in adulthood, tunes a patch of visual cortex to written words, and English and Hebrew readers end up tuned to different letters. Emotion may work the same way: constructionists such as Lisa Feldman Barrett argue that the brain builds each emotion from bodily signals, past experience and concepts absorbed from culture.",
+      "zh": "可以把这类结构称为「神经计算机制」。普遍主义认为它们在文化上恒定不变：障碍就像绣球花，在酸性土壤里开蓝花、在白垩土里开粉花，但底下还是同一株植物。我倾向的另一种看法是「深度塑造」。要成立，机制必须可塑——能被重新配置。在关键期把小猫的一只眼遮住，它的视觉皮层会重新布线，而且不再改回来。机制还必须与文化耦合。读写是最清楚的例子：阅读只有大约五千年历史，对进化来说太短，来不及装上专门模块；可即便是成年后学会阅读，也会让一小片视觉皮层专门对书面词形敏感，英语读者与希伯来语读者最终各自调校到不同的字母上。情绪也许同理：基本情绪理论家把恐惧当作进化而来、跨文化通用的回路，而以丽莎·费尔德曼·巴雷特为代表的建构主义者认为，大脑是当场用身体信号、过往经验以及从本文化词汇中吸收的概念，把每一种情绪拼装出来的。"
+    },
+    {
+      "id": "H",
+      "en": "If deep shaping is right, the implications are uncomfortable. Disorders may be local: stable within one cultural setting, and not generalisable beyond it — what the philosopher Dominic Murphy calls particularism. The anorexia Lee documented before 1994 and the anorexia he documented afterwards may not be the same condition. This also explains an expensive disappointment. Thomas Insel, then director of the National Institute of Mental Health, spent thirteen years and some twenty billion dollars on the genetics and neuroscience of mental illness; in 2017 he conceded that the work had produced plenty of papers but had not moved the needle for patients. That is not an argument against biology. It is an argument against assuming, without evidence, that psychiatry's categories travel as freely as a diagnosis of diabetes.",
+      "zh": "如果「深度塑造」是对的，后果并不令人舒服。障碍可能是地方性的：在某一文化情境内部稳定，却无法推广到之外——哲学家多米尼克·墨菲称之为「特殊主义」。李诚在 1994 年前记录的那种厌食症，与他在 1994 年后记录的那种，可能根本不是同一种状况。这还解释了一次昂贵的失望。时任美国国家精神卫生研究所所长的托马斯·因塞尔，在精神疾病的遗传学与神经科学上花了十三年、大约两百亿美元；2017 年他承认，这些工作产生了大量论文，却没有为病人「推动指针」。这不是反对生物学的论证，而是反对在没有证据的情况下假定：精神科的分类能像糖尿病的诊断一样自由通行。"
+    }
+  ],
+  "questions": {
+    "tfng": [
+      {
+        "n": 1,
+        "stmt": "Most of the women studied by Sing Lee before 1994 were desperate to become thinner.",
+        "ans": "FALSE",
+        "para": "B",
+        "ev": "Most of them did not obsess over their bodies and did not fear becoming fat.",
+        "syn": "were desperate to become thinner ↔ did not fear becoming fat / did not obsess over their bodies",
+        "why": "B 段直接否定了这一点：多数病人不执念体型、不怕变胖，主诉是腹胀和没食欲。选 TRUE 是把「自我饥饿」等同于「想变瘦」；选 NOT GIVEN 是没看到原文其实有明确否定句——信息既然给了，就不是 NG。"
+      },
+      {
+        "n": 2,
+        "stmt": "Anorexia among Hong Kong schoolgirls is now at a level similar to that in the United States.",
+        "ans": "TRUE",
+        "para": "B",
+        "ev": "affecting roughly one schoolgirl in two hundred — a rate comparable with that of the United States",
+        "syn": "at a level similar to ↔ a rate comparable with",
+        "why": "原文用 comparable with 直接给出与美国可比。干扰点是「两百分之一」这个数字看起来很小，但作者比较的是比例本身，不是绝对人数。"
+      },
+      {
+        "n": 3,
+        "stmt": "The writer accepts that cultural beliefs can reshape a bodily disease such as tuberculosis just as they reshape a mental disorder.",
+        "ans": "FALSE",
+        "para": "F",
+        "ev": "the beliefs of the doctor who over-prescribes them make no difference to the bacterium",
+        "syn": "can reshape a bodily disease ↔ make no difference to the bacterium",
+        "why": "原文明确说：普通医学里文化对疾病的答案是「通常不」，医生持什么信念对细菌毫无影响。作者正是用这一点反衬精神科的不同，所以把两者说成同样可塑是反的。"
+      },
+      {
+        "n": 4,
+        "stmt": "Most psychiatrists today reject the definition of mental disorder used by the American Psychiatric Association.",
+        "ans": "NOT GIVEN",
+        "para": "F",
+        "ev": "the American Psychiatric Association defines disorder as a dysfunction in the individual",
+        "syn": "most psychiatrists reject ↔ （原文只给出该学会的定义，未提同行是否接受）",
+        "why": "原文只陈述了 APA 的定义与 NIMH 更激进的表述，没有关于「多数精神科医生是否接受/反对」的任何信息。被质疑的是「生物学解释能否兑现」，不是定义本身被否定，所以是 NG 而不是 FALSE。"
+      }
+    ],
+    "mcq": [
+      {
+        "n": 5,
+        "q": "What did Ian Hacking mean by the 'looping effect' described in paragraph E?",
+        "opts": [
+          "A disorder becomes more severe each time it is formally diagnosed.",
+          "Concepts and the experience of a disorder keep reshaping one another.",
+          "Western categories are imported into countries that lacked them.",
+          "Patients unconsciously copy the symptoms of others in the same clinic."
+        ],
+        "ans": 1,
+        "para": "E",
+        "ev": "concepts and experience continually remake each other",
+        "syn": "keep reshaping one another ↔ continually remake each other",
+        "why": "B 是原文定义的同义改写。C 只描述了「概念传入」这一层，是循环的起点而不是循环本身；A 原文没说「越诊断越重」；D 是原文没提的自造细节。"
+      },
+      {
+        "n": 6,
+        "q": "Why does the writer discuss research on reading in paragraph G?",
+        "opts": [
+          "To show that a cultural practice can reorganise neural mechanisms.",
+          "To argue that children should be taught to read at an earlier age.",
+          "To prove that the brain contains a specialised area for written language.",
+          "To suggest that alphabetic scripts are easier to learn than other scripts."
+        ],
+        "ans": 0,
+        "para": "G",
+        "ev": "learning to read, even in adulthood, tunes a patch of visual cortex to written words",
+        "syn": "reorganise neural mechanisms ↔ tunes a patch of visual cortex",
+        "why": "这个例子用来论证「耦合」这个条件：文化内容能改造神经机制。C 与原文相反——原文说五千年太短，进化来不及装专门模块；B、D 是原文没有的教育政策或难易比较。"
+      },
+      {
+        "n": 7,
+        "q": "What conclusion does the writer draw from the outcome of the research programme led by Thomas Insel?",
+        "opts": [
+          "Neuroscience has no contribution to make to the treatment of mental illness.",
+          "Biomedical assumptions cannot simply be transferred from general medicine to psychiatry.",
+          "Public funding for psychiatric research should be reduced.",
+          "Mental disorders are caused mainly by social and economic conditions."
+        ],
+        "ans": 1,
+        "para": "H",
+        "ev": "That is not an argument against biology. It is an argument against assuming, without evidence, that psychiatry's categories travel as freely as a diagnosis of diabetes.",
+        "syn": "cannot simply be transferred ↔ travel as freely as a diagnosis of diabetes",
+        "why": "作者特意声明「不是反对生物学」，反对的是照搬普通医学的假设，所以 B 准确，A、C 都被这句否认挡住（作者没主张削减经费）。D 把「文化参与构成障碍」夸大成「主要由社会因素造成」，属过度推断。"
+      }
+    ],
+    "gapfill": {
+      "intro": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "items": [
+        {
+          "n": 8,
+          "stem": "American doctors invented the category 'drapetomania' for enslaved people who had [[8]].",
+          "ans": "ran away",
+          "para": "D",
+          "ev": "American doctors diagnosed drapetomania in enslaved Black people who ran away",
+          "syn": "invented the category for people who had ___ ↔ diagnosed drapetomania in ... people who ran away",
+          "note": "答案必须是原文动词短语 ran away（两个词）；填 escape 意思对，但原文这个词不是这么写的，且题干用 had，后面要接过去式或过去分词短语。"
+        },
+        {
+          "n": 9,
+          "stem": "Migrants and their children are about three times as likely as the [[9]] to develop schizophrenia.",
+          "ans": "native-born",
+          "para": "D",
+          "ev": "develop schizophrenia at about three times the rate of the native-born",
+          "syn": "three times as likely as the ___ ↔ three times the rate of the native-born",
+          "note": "原文是 native-born（带连字符，算一个词）；不要展开成 people born in the country，那是若干个词，超字数。"
+        }
+      ]
+    },
+    "summary": {
+      "intro": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "parts": [
+        "Psychiatry's official manuals treat a mental disorder as a [[10]] in the individual, and the National Institute of Mental Health goes further, calling such conditions disorders of brain [[11]]. Universalism assumes that the mechanisms behind these conditions are the same everywhere. The writer's alternative, deep shaping, requires those mechanisms to be both plastic and [[12]] to cultural input. If he is right, a disorder may be stable only within one cultural setting, which supports a [[13]] about mental disorder."
+      ],
+      "items": [
+        {
+          "n": 10,
+          "ans": "dysfunction",
+          "para": "F",
+          "ev": "defines disorder as a dysfunction in the individual",
+          "syn": "a ___ in the individual ↔ a dysfunction in the individual",
+          "note": "原文就是 dysfunction，不要填 problem 或 disorder——空格后已接 in the individual，填 disorder 会变成「个体内部的障碍」，与 APA 的措辞不符。",
+          "ctx": "a ______ in the individual"
+        },
+        {
+          "n": 11,
+          "ans": "circuits",
+          "para": "F",
+          "ev": "describing disorders of brain circuits",
+          "syn": "disorders of brain ___ ↔ disorders of brain circuits",
+          "note": "必须是复数 circuits；原文固定搭配 disorders of brain circuits，填 wiring 或 neurons 都不是原文用词。",
+          "ctx": "disorders of brain ______"
+        },
+        {
+          "n": 12,
+          "ans": "coupled",
+          "para": "G",
+          "ev": "they must be coupled to culture",
+          "syn": "plastic and ___ to cultural input ↔ plastic ... coupled to culture",
+          "note": "原文是 coupled to culture，题干改成 coupled to cultural input，答案词形不变。别填 connected——意思近但原文用词不同，摘要填空要求从原文取词。",
+          "ctx": "plastic and ______ to cultural input"
+        },
+        {
+          "n": 13,
+          "ans": "particularism",
+          "para": "H",
+          "ev": "what the philosopher Dominic Murphy calls particularism",
+          "syn": "supports a ___ about mental disorder ↔ calls particularism",
+          "note": "空格前是 a，需要单数名词 particularism；填 local 会变成形容词，而且 local 在原文是修饰 disorders 的。",
+          "ctx": "supports a ______ about mental disorder"
+        }
+      ]
+    }
+  },
+  "vocab": [
+    {
+      "w": "anorexia nervosa",
+      "ipa": "/ˌænəˈreksiə nɜːˈvəʊsə/",
+      "pos": "n.",
+      "cn": "神经性厌食症（一种进食障碍）",
+      "ex": "Anorexia nervosa is often driven by an intense fear of gaining weight rather than by a loss of appetite.",
+      "ex_cn": "神经性厌食症往往源于对增重的强烈恐惧，而不是食欲丧失。"
+    },
+    {
+      "w": "dysmorphia",
+      "ipa": "/dɪsˈmɔːfiə/",
+      "pos": "n.",
+      "cn": "体象扭曲、（对自身外形的）认知障碍",
+      "ex": "Body dysmorphia makes patients perceive their own bodies as larger than they are.",
+      "ex_cn": "体象扭曲让病人把自己的身体看成比实际更大。"
+    },
+    {
+      "w": "somatic",
+      "ipa": "/səʊˈmætɪk/",
+      "pos": "adj.",
+      "cn": "躯体的、身体上的（相对于心理的）",
+      "ex": "In many cultures depression is reported through somatic complaints such as fatigue and headaches.",
+      "ex_cn": "在许多文化里，抑郁是通过疲倦、头痛等躯体不适来表达的。"
+    },
+    {
+      "w": "idiom of distress",
+      "ipa": "/ˈɪdiəm əv dɪˈstres/",
+      "pos": "n.",
+      "cn": "痛苦习语（某个社会认可的表达心理痛苦的方式）",
+      "ex": "Spirit possession can function as an idiom of distress where other forms of complaint are unavailable.",
+      "ex_cn": "在缺乏其他申诉方式的地方，神灵附体可以充当一种痛苦习语。"
+    },
+    {
+      "w": "sanctioned",
+      "ipa": "/ˈsæŋkʃənd/",
+      "pos": "adj.",
+      "cn": "被（社会）认可、准许的",
+      "ex": "Complaining of headaches is a socially sanctioned way of asking for help in some communities.",
+      "ex_cn": "在某些社群里，抱怨头痛是一种社会认可的求助方式。"
+    },
+    {
+      "w": "drapetomania",
+      "ipa": "/dræˌpiːtəˈmeɪniə/",
+      "pos": "n.",
+      "cn": "「逃跑狂」（1851 年给逃跑的奴隶贴标签的伪诊断）",
+      "ex": "Drapetomania was a pseudo-diagnosis invented to explain why enslaved people ran away.",
+      "ex_cn": "「逃跑狂」是一个伪诊断，用来解释被奴役者为何逃跑。"
+    },
+    {
+      "w": "heterogeneous",
+      "ipa": "/ˌhetərəˈdʒiːniəs/",
+      "pos": "adj.",
+      "cn": "异质的、成分混杂的",
+      "ex": "Mental disorders are heterogeneous: one study of depressed patients counted over a thousand symptom combinations.",
+      "ex_cn": "精神障碍是异质的：一项针对抑郁患者的研究统计出一千多种症状组合。"
+    },
+    {
+      "w": "pathophysiology",
+      "ipa": "/ˌpæθəʊfɪziˈɒlədʒi/",
+      "pos": "n.",
+      "cn": "病理生理机制",
+      "ex": "No mental disorder has an established pathophysiology comparable to that of diabetes.",
+      "ex_cn": "没有任何精神障碍拥有可与糖尿病相比的、已被确立的病理生理机制。"
+    },
+    {
+      "w": "dysfunction",
+      "ipa": "/dɪsˈfʌŋkʃn/",
+      "pos": "n.",
+      "cn": "功能失调、功能障碍",
+      "ex": "The manual defines a mental disorder as a dysfunction in the individual.",
+      "ex_cn": "该手册把精神障碍定义为个体内部的功能失调。"
+    },
+    {
+      "w": "plasticity",
+      "ipa": "/plæˈstɪsəti/",
+      "pos": "n.",
+      "cn": "可塑性",
+      "ex": "Plasticity is a matter of degree: some neural systems are far more stable than others.",
+      "ex_cn": "可塑性是个程度问题：有些神经系统的稳定性远高于其他系统。"
+    },
+    {
+      "w": "coupled",
+      "ipa": "/ˈkʌpld/",
+      "pos": "adj.",
+      "cn": "耦合的、与……相连而相互影响的",
+      "ex": "A mechanism must be coupled to cultural input if it is to be shaped by it.",
+      "ex_cn": "一个机制若要被文化输入塑造，就必须与文化输入相耦合。"
+    },
+    {
+      "w": "constructionism",
+      "ipa": "/kənˈstrʌkʃənɪzəm/",
+      "pos": "n.",
+      "cn": "（心理、社会）建构主义",
+      "ex": "Constructionists argue that the brain assembles each emotion from bodily signals and learned concepts.",
+      "ex_cn": "建构主义者认为，大脑是用身体信号与习得的概念把每一种情绪拼装出来的。"
+    },
+    {
+      "w": "particularism",
+      "ipa": "/pəˈtɪkjʊlərɪzəm/",
+      "pos": "n.",
+      "cn": "特殊主义（认为解释只适用于特定群体的立场）",
+      "ex": "Particularism predicts that a theory of disorder may hold within one population but not across all of them.",
+      "ex_cn": "特殊主义预测，关于障碍的理论可能只在某一人群内成立，而不能适用于所有人群。"
+    },
+    {
+      "w": "prevalence",
+      "ipa": "/ˈprevələns/",
+      "pos": "n.",
+      "cn": "患病率、流行程度",
+      "ex": "Discrimination and social exclusion raise the prevalence of disorder among migrants.",
+      "ex_cn": "歧视与社会排斥会提高移民群体的患病率。"
+    },
+    {
+      "w": "modulate",
+      "ipa": "/ˈmɒdjəleɪt/",
+      "pos": "v.",
+      "cn": "调节、影响（使程度发生变化）",
+      "ex": "Culture can modulate outcomes by shaping who is exposed to poverty or stigma.",
+      "ex_cn": "文化可以通过决定谁会被置于贫困或污名之中来调节结果。"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Anorexia, readers learned, meant a distorted picture of one's own body and an intense fear of putting on weight, fuelled by a culture that prizes thinness.",
+      "struct": "主句 Anorexia meant A and B（两个并列的名词短语作宾语）；readers learned 是插入语；句尾 fuelled by ... 是过去分词短语作后置修饰",
+      "main": "主干只有三个词：Anorexia meant。先跳过逗号里的 readers learned，再看 meant 后面并列的两个宾语；fuelled by 引出原因，that prizes thinness 是定语从句修饰 culture",
+      "zh": "读者由此得知，厌食症意味着对自身身体的扭曲认知，以及一种对增重的强烈恐惧，其背后是一种崇尚瘦的文化。"
+    },
+    {
+      "en": "A cardiologist does not consult a patient's beliefs to explain a leaking valve; a psychiatrist diagnoses from signs and from self-reports, such as low self-esteem or a fear of fatness.",
+      "struct": "分号连接的对比并列句：否定分句 + 肯定分句；后一分句中 from signs and from self-reports 是两个并列的 from 短语，such as 举例",
+      "main": "两半主干分别是 A cardiologist does not consult ... 与 a psychiatrist diagnoses。分号在这里等于「但是」；such as 后面的例子只解释 self-reports，不修饰 signs",
+      "zh": "心脏科医生不会为了解释一个漏了的心脏瓣膜而去询问病人的信念；精神科医生却依据体征与自我报告来诊断，比如自卑或怕胖。"
+    },
+    {
+      "en": "Universalism holds that they are culturally invariant: a disorder is like a hydrangea, blue in acid soil and pink in chalky soil, yet the same plant underneath.",
+      "struct": "主句 + that 宾语从句；冒号后是类比说明，blue ... and pink ... 是省略式形容词短语（= which is blue / pink），yet 引导转折",
+      "main": "主干看 holds that they are culturally invariant。冒号后整段不是在讲花，而是打比方：花色随土壤变，但「底下的植物」不变——对应「表现会变、机制不变」",
+      "zh": "普遍主义认为这些机制在文化上恒定不变：障碍就像绣球花，在酸性土壤里开蓝花、在白垩土里开粉花，但底下仍是同一株植物。"
+    },
+    {
+      "en": "It is an argument against assuming, without evidence, that psychiatry's categories travel as freely as a diagnosis of diabetes.",
+      "struct": "It is an argument against + 动名词 assuming；without evidence 是插入状语；that 从句作 assuming 的宾语，as freely as 构成同级比较",
+      "main": "主干 It is an argument against assuming that ...。without evidence 卡在 assuming 与 that 之间，最容易读丢；as freely as 说明「通行得多自由」",
+      "zh": "这是一个反对「在没有证据的情况下假定精神科的分类能像糖尿病的诊断一样自由通行」的论证。"
+    }
+  ],
+  "synonyms": [
+    {"src": "She had starved herself to death.", "q": "the girl died because she refused to eat", "cn": "她把自己饿死了"},
+    {"src": "the diagnosis was then almost unknown in East Asia", "q": "doctors in the region rarely used the label", "cn": "当时东亚几乎无人使用这个诊断"},
+    {"src": "did not fear becoming fat", "q": "were not afraid of putting on weight", "cn": "不怕变胖"},
+    {"src": "a complete loss of appetite", "q": "no desire to eat at all", "cn": "完全没有食欲"},
+    {"src": "affecting roughly one schoolgirl in two hundred", "q": "a rate of about 0.5% among schoolgirls", "cn": "大约每两百名女学生中有一人"},
+    {"src": "a rate comparable with that of the United States", "q": "similar to the level found in America", "cn": "与美国水平相当"},
+    {"src": "socially sanctioned ways of communicating unusual mental states", "q": "approved local forms for expressing distress", "cn": "社会认可的表达异常心理状态的方式"},
+    {"src": "tend to report somatic complaints", "q": "usually describe physical symptoms", "cn": "往往主诉躯体不适"},
+    {"src": "can be quietly bent by social forces", "q": "may be subtly influenced by society", "cn": "会被社会力量悄悄扭曲"},
+    {"src": "raise the prevalence of disorder", "q": "make the condition more common", "cn": "提高患病率"},
+    {"src": "concepts and experience continually remake each other", "q": "ideas and lived symptoms keep reshaping one another", "cn": "概念与经验不断互相重塑"},
+    {"src": "no mental disorder has an established pathophysiology", "q": "the underlying biology of these conditions is still unproven", "cn": "精神障碍尚无确立的病理生理机制"},
+    {"src": "a bet that deeper internal structures will one day explain why symptoms cluster", "q": "an assumption that hidden mechanisms will eventually account for symptoms occurring together", "cn": "赌更深层结构终将解释症状为何成群出现"},
+    {"src": "its visual cortex rewires, and stays rewired", "q": "the brain's visual system is permanently altered", "cn": "视觉皮层重新布线且不再复原"},
+    {"src": "not generalisable beyond it", "q": "cannot be applied to other populations", "cn": "无法推广到其他人群"},
+    {"src": "had not moved the needle for patients", "q": "had produced no real improvement in treatment", "cn": "没有为病人带来实质进展"}
+  ],
+  "checklist": [
+    "先用 20 分钟做完 13 题，不查词、不看译文；时间到就停笔，把没把握的题号圈出来。",
+    "判断题四道：回原文找「有没有明确否定」。Q1、Q3 是原文有否定句的 FALSE；Q4 原文只谈定义、没谈同行态度，属于 NOT GIVEN。",
+    "两道填空题（Q8–Q9）先找定位词（drapetomania / three times），再看空前词性：had 后面接动词短语，the 后面接名词。",
+    "摘要填空（Q10–Q13）先通读摘要划逻辑骨架：定义 → 普遍主义 → 深度塑造的两个条件 → 结论；再逐空回原文取词，只写一个词。",
+    "做完后打开每题解析，重点看「同义替换」那一行，把题干 ↔ 原文的改写抄进笔记本（本期至少抄 10 组）。",
+    "最后读第二、三部分的 15 个词和 4 个长难句，用 somatic / heterogeneous / coupled 各造一个句子，可用于写作 Task 2 的健康类话题。"
+  ]
+}

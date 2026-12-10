@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#ffffff">
+<title>What the Lab Never Heard · 雅思阅读 · 2026-12-10</title>
+<meta name="description" content="心理类雅思阅读练习：13 题 + 逐题解析 + 逐段翻译 + 词汇与长难句。">
+<style>
+:root{
+  color-scheme: only light;
+  --bg:#ffffff; --card:#ffffff; --ink:#17202b; --muted:#5d6b7c; --line:#e3e8ee;
+  --accent:#2f6f8f; --accent-soft:#eaf3f8; --warn:#b4562f; --ok:#2e7d5b; --bad:#b3453b;
+  --radius:14px; --maxw:1240px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:#ffffff}
+body{margin:0;background:#ffffff;color:#17202b;
+ font:16px/1.72 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Songti SC","Noto Serif CJK SC",serif;}
+a{color:var(--accent);text-underline-offset:3px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px 80px}
+header.top{padding:38px 0 10px}
+.kicker{font:600 12px/1.4 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:31px;line-height:1.25;margin:.28em 0 .3em;letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:16px;margin:0 0 16px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;font-size:13px}
+.tag{background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:3px 11px;font-weight:600;white-space:nowrap}
+.tag.plain{background:#eef1f5;color:var(--muted);font-weight:500}
+.tag.adapted{background:#fdf1e7;color:var(--warn);font-weight:600}
+.srcbox{border:1px solid var(--line);background:var(--card);border-radius:var(--radius);padding:14px 16px;margin:0 0 26px;
+ font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;font-size:13.5px;line-height:1.6}
+.srcbox b{color:var(--ink)}
+.srcbox .note{color:var(--muted);margin-top:6px}
+nav.toc{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);
+ border-bottom:1px solid var(--line);margin:0 0 24px;
+ font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;font-size:13px}
+nav.toc .inner{max-width:var(--maxw);margin:0 auto;padding:9px 20px;display:flex;gap:6px;overflow-x:auto}
+nav.toc a{white-space:nowrap;color:var(--muted);text-decoration:none;padding:4px 10px;border-radius:999px}
+nav.toc a:hover{background:#e9eef4;color:var(--ink)}
+section{margin:0 0 34px;scroll-margin-top:56px}
+h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;
+ font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif}
+h3{font-size:17px;margin:24px 0 8px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;
+ box-shadow:0 1px 2px rgba(16,24,40,.04),0 1px 3px rgba(16,24,40,.05)}
+.qhead{font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif}
+.instruction{font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;font-size:14px;
+ color:var(--muted);background:#eef2f6;border-radius:10px;padding:11px 14px;margin:0 0 16px}
+.q{border-top:1px solid var(--line);padding:15px 0 6px}
+.q:first-of-type{border-top:0;padding-top:6px}
+.qn{font:700 13px/1 -apple-system,"Segoe UI",Roboto,sans-serif;color:var(--accent);margin-right:8px}
+.qtext{display:inline;font-size:16px}
+.ctx{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace;font-size:14px;color:var(--muted)}
+.opts{margin:10px 0 4px;padding:0;list-style:none}
+.opts li{margin:5px 0;padding-left:26px;position:relative;font-size:15.5px}
+.opts li[data-k]{cursor:pointer;border-radius:8px;padding:6px 8px 6px 30px;border:1px solid transparent}
+.opts li[data-k]:hover{background:#f4f8fb;border-color:var(--line)}
+.opts li.sel{background:var(--accent-soft);border-color:var(--accent)}
+.opts li.sel .k{color:var(--accent)}
+.quizbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:12px 0 4px;margin:0 0 6px}
+.quizbar button{font:600 13.5px/1 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ padding:10px 15px;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--muted);cursor:pointer}
+.quizbar button:hover{border-color:var(--accent);color:var(--accent)}
+.quizbar button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.quizbar button.primary:hover{background:#275a75}
+.quizbar button:disabled{opacity:.55;cursor:default}
+.score{display:none;font:600 14px/1.6 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ background:#eef7f1;color:#20583f;border:1px solid #cfe6da;border-radius:10px;padding:10px 14px;margin:0 0 14px}
+.score.show{display:block}
+.badge{font:700 12.5px/1 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ display:block;width:fit-content;padding:4px 9px;border-radius:6px;margin:0 0 8px}
+.badge.ok{background:#e6f3ec;color:var(--ok)}
+.badge.bad{background:#fbeae8;color:var(--bad)}
+details.ans.locked>summary{color:#9aa7b6;cursor:not-allowed}
+details.ans.locked>summary::before{content:"🔒 "}
+input.blank.ok{border-bottom-color:var(--ok);background:#f1f9f4}
+input.blank.bad{border-bottom-color:var(--bad);background:#fdf4f3}
+body.graded-mode .tfng button{pointer-events:none}
+body.graded-mode .tfng button:not(.sel){opacity:.45}
+.opts li.locked{cursor:default;pointer-events:none}
+body.graded-mode .opts li[data-k]:not(.sel){opacity:.55}
+input.blank.locked{pointer-events:none;cursor:default}
+.opts .k{position:absolute;left:0;top:0;font:700 13px/1.9 -apple-system,"Segoe UI",sans-serif;color:var(--muted)}
+.tfng{display:flex;gap:8px;margin:10px 0 2px}
+.tfng button{font:600 13px/1 -apple-system,"Segoe UI",Roboto,sans-serif;padding:7px 13px;border-radius:8px;
+ border:1px solid var(--line);background:#fbfcfd;color:var(--muted);cursor:pointer}
+.tfng button:hover{border-color:var(--accent);color:var(--accent)}
+.tfng button.sel{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+details.ans{margin:10px 0 2px;border:1px dashed var(--line);border-radius:10px;background:#fbfcfd}
+details.ans>summary{list-style:none;cursor:pointer;padding:9px 13px;
+ font:600 13px/1.4 -apple-system,"Segoe UI",Roboto,sans-serif;color:var(--muted)}
+details.ans>summary::-webkit-details-marker{display:none}
+details.ans>summary::before{content:"▸ ";color:var(--accent)}
+details.ans[open]>summary::before{content:"▾ "}
+details.ans .body{padding:2px 15px 14px;font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ font-size:14px;line-height:1.72;color:#243040}
+details.ans .body p{margin:7px 0}
+.ansline{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin:8px 0 4px}
+.pill{font:700 12px/1 -apple-system,sans-serif;padding:5px 10px;border-radius:6px;background:#e7f0f6;color:var(--accent)}
+.pill.ok{background:#e6f3ec;color:var(--ok)}
+.pill.bad{background:#fbeae8;color:var(--bad)}
+.lbl{font-weight:700;color:var(--ink)}
+.passage p{margin:0 0 17px}
+.passage p[data-id]::before{content:attr(data-id);float:left;width:24px;margin-left:-32px;
+ font:700 14px/1.6 -apple-system,sans-serif;color:var(--accent)}
+.passage{padding-left:32px}
+details.zh{margin:-8px 0 18px}
+details.zh>summary{list-style:none;cursor:pointer;display:inline-block;
+ font:500 12.5px/1 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;color:var(--muted);
+ border:1px solid var(--line);border-radius:999px;padding:5px 11px;background:#fbfcfd}
+details.zh>summary::-webkit-details-marker{display:none}
+details.zh[open]>summary{color:var(--accent);border-color:var(--accent)}
+details.zh .body{margin:11px 0 0;padding:12px 15px;border-left:2px solid var(--accent-soft);background:#fbfcfd;
+ font-size:15px;line-height:1.8;color:#33404f;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.summarytext p{margin:0 0 14px}
+input.blank{width:130px;border:0;border-bottom:1.5px solid var(--accent);background:#fbfcfd;
+ font:600 14px/1.6 -apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);padding:2px 6px;margin:0 3px;border-radius:4px 4px 0 0}
+input.blank:focus{outline:none;background:var(--accent-soft);border-bottom-color:var(--ink)}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.v{border:1px solid var(--line);border-radius:12px;padding:13px 15px;background:#fff}
+.v .w{font:700 16px/1.3 Georgia,serif}
+.v .ipa{font:400 13px/1.4 -apple-system,"Segoe UI",sans-serif;color:var(--muted);margin-left:6px}
+.v .cn{font-size:13.5px;color:#33404f;margin:5px 0 8px;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.v .ex{font-size:13.5px;color:#3c4a5a;line-height:1.6}
+.v .excn{font-size:13px;color:var(--muted);line-height:1.6;margin-top:3px;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.sent{border-top:1px solid var(--line);padding:14px 0}
+.sent:first-of-type{border-top:0}
+.sent .en{font-size:15.5px}
+.sent .row{font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:13.5px;color:#3c4a5a;margin-top:7px}
+.sent .row b{color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:14px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+td.en{width:38%}
+ol.check{padding-left:22px;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:14.5px;line-height:1.85}
+footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:16px;
+ font-family:-apple-system,"Segoe UI",sans-serif}
+@media (max-width:600px){
+  h1{font-size:25px} .wrap{padding:0 16px 60px} .passage{padding-left:26px}
+  .passage p[data-id]::before{width:20px;margin-left:-26px;font-size:13px}
+  .card{padding:16px 15px}
+}
+/* ---------- 原文 + 题目 双栏 ---------- */
+.work-grid{display:block}
+.collabel{font:700 12px/1.4 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+ letter-spacing:.1em;text-transform:uppercase;color:#8b98a8;margin:0 0 8px}
+.qpanel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px 16px;
+ box-shadow:0 1px 2px rgba(16,24,40,.04),0 1px 3px rgba(16,24,40,.05)}
+.qtabbar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding-bottom:10px;margin:0 0 12px;
+ border-bottom:1px solid var(--line)}
+.qtab-btn{font:600 12.5px/1 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;padding:7px 11px;
+ border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);cursor:pointer}
+.qtab-btn:hover{border-color:var(--accent);color:var(--accent)}
+.qtab-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.qprog{margin-left:auto;font:600 12px/1 -apple-system,sans-serif;color:var(--muted)}
+.savedhint{font:600 11.5px/1 -apple-system,"Microsoft YaHei",sans-serif;color:var(--ok);opacity:0;transition:opacity .2s}
+.savedhint.on{opacity:1}
+.qtab-panel{display:none}
+.qtab-panel.active{display:block}
+.legacybar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:#fff8e8;border:1px solid #f0dfb8;
+ color:#8a6a1f;border-radius:9px;padding:9px 11px;margin:0 0 12px;font:500 12.5px/1.5 -apple-system,"Microsoft YaHei",sans-serif}
+.legacybar button{font:600 12px/1 -apple-system,"Microsoft YaHei",sans-serif;border:1px solid #e3cf9c;background:#fff;
+ color:#8a6a1f;border-radius:7px;padding:6px 10px;cursor:pointer}
+.legacybar button:hover{background:#fffdf6;border-color:#d9c07f}
+@media (min-width:1000px){
+  .work-grid{display:grid;grid-template-columns:minmax(0,1fr) 396px;gap:26px;align-items:start}
+  .col-q{position:sticky;top:54px;max-height:calc(100vh - 76px);overflow-y:auto;overscroll-behavior:contain;padding-bottom:8px}
+}
+@media print{ .col-q{position:static;max-height:none;overflow:visible} .qtab-panel{display:block!important} }
+
+/* ---------- 侧边目录 ---------- */
+.shell{display:block}
+.side{background:#fff;border-right:1px solid var(--line);padding:18px 14px 20px;
+ font-family:-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;overflow-y:auto}
+.side-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}
+.side .brand{font:700 16px/1.2 Georgia,"Songti SC",serif;color:var(--ink);text-decoration:none}
+.side-close{display:none;border:0;background:none;font-size:22px;line-height:1;color:var(--muted);cursor:pointer;padding:0 4px}
+.side-label{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:#93a0b0;margin:0 0 8px}
+.side-list{display:flex;flex-direction:column;gap:4px}
+.sitem{display:block;text-decoration:none;color:inherit;padding:9px 10px;border-radius:9px;border:1px solid transparent}
+.sitem:hover{background:#f2f6f9}
+.sitem.current{background:var(--accent-soft);border-color:#cfe2ec}
+.sitem .sd{display:block;font-size:11.5px;color:var(--muted);letter-spacing:.04em}
+.sitem .st{display:block;font-size:13.5px;line-height:1.4;margin-top:2px;color:#2a3645}
+.sitem.current .st{font-weight:700;color:var(--accent)}
+.side-foot{display:block;margin-top:16px;padding-top:12px;border-top:1px solid var(--line);
+ font-size:12.5px;color:var(--muted);text-decoration:none}
+.side-foot:hover{color:var(--accent)}
+.overlay{display:none}
+.sidetoggle{display:none;white-space:nowrap;flex:0 0 auto;border:1px solid var(--line);background:#fff;color:var(--muted);
+ font:600 12.5px/1 -apple-system,"Segoe UI",sans-serif;border-radius:999px;padding:5px 11px;cursor:pointer;margin-right:4px}
+@media (min-width:1440px){
+  .shell{display:grid;grid-template-columns:240px minmax(0,1fr);align-items:start}
+  .side{position:sticky;top:0;height:100vh}
+  .wrap{margin:0 auto}
+}
+@media (max-width:1439px){
+  .sidetoggle{display:inline-block}
+  .side{position:fixed;left:0;top:0;bottom:0;width:80vw;max-width:310px;z-index:60;
+   transform:translateX(-102%);transition:transform .22s ease;box-shadow:0 0 30px rgba(18,28,40,.12)}
+  body.side-open .side{transform:none}
+  .overlay{display:block;position:fixed;inset:0;background:rgba(18,28,40,.34);z-index:55;
+   opacity:0;pointer-events:none;transition:opacity .2s}
+  body.side-open .overlay{opacity:1;pointer-events:auto}
+  .side-close{display:block}
+}
+@media print{
+  .side,.overlay,.sidetoggle{display:none!important}
+  nav.toc{display:none} body{background:#fff} details.ans,details.zh{display:block}
+  details.ans .body,details.zh .body{display:block!important}
+}
+</style>
+</head>
+<body data-date="2026-12-10" data-qv="b16c7519">
+<div class="shell">
+  <aside class="side" id="side">
+    <div class="side-head">
+      <a class="brand" href="../index.html">雅思阅读</a>
+      <button class="side-close" id="sideclose" type="button" aria-label="收起目录">×</button>
+    </div>
+    <div class="side-label">目录 · 共 5 期</div>
+    <nav class="side-list">
+        <a class="sitem current" href="2026-12-10-psychology.html">
+          <span class="sd">2026-12-10 · 心理</span>
+          <span class="st">What the Lab Never Heard</span>
+        </a>
+        <a class="sitem" href="2026-12-07-education.html">
+          <span class="sd">2026-12-07 · 教育</span>
+          <span class="st">The Myth That Refuses to Die</span>
+        </a>
+        <a class="sitem" href="2026-12-04-society.html">
+          <span class="sd">2026-12-04 · 社会</span>
+          <span class="st">The Throne Built for Men</span>
+        </a>
+        <a class="sitem" href="2026-12-01-technology.html">
+          <span class="sd">2026-12-01 · 科技</span>
+          <span class="st">The Four Shapes That Break a Network</span>
+        </a>
+        <a class="sitem" href="2026-11-27-environment.html">
+          <span class="sd">2026-11-27 · 环境</span>
+          <span class="st">When Rooftop Solar Outpaces the Grid</span>
+        </a>
+    </nav>
+    <a class="side-foot" href="../index.html">← 回到目录页</a>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+<div class="wrap">
+<header class="top">
+  <div class="kicker">IELTS Reading · 第 5 期 · 2026-12-10</div>
+  <h1>What the Lab Never Heard</h1>
+  <p class="sub">Two smartphone studies recorded older people talking about their lives — and found none of the memory gap the interview room keeps reporting.</p>
+  <div class="meta">
+    <span class="tag">心理</span>
+    <span class="tag plain">IELTS Academic 6.5–7.5</span>
+    <span class="tag plain">840 词</span>
+    <span class="tag plain">13 题 · 建议 20 分钟</span>
+    <span class="tag plain">判断题 · 单选 · 完成句子 · 摘要填空</span>
+  </div>
+  <div class="srcbox">
+    <b>来源：</b><a href="https://www.sciencenews.org/article/older-adults-memory-loss-outside-lab" target="_blank" rel="noopener">Science News — “Neuroscientists left the lab to study memory loss. The results were surprising”</a>
+    <span class="tag adapted">教学改写</span>
+    <div class="note">作者 Diana Kwon，2026-06-11。教学改写：原文为约 700 词的科普报道，本页在保留全部事实（两项研究的样本与年龄跨度、录音与推送方式、研究者姓名与所属机构、直接引语、结论与保留意见）的前提下扩写并分级至约 900 词，只补充背景解释、术语说明与段落过渡，未添加任何新的数据、人物或研究结论。A–H 分段、中文译文与题目均为本页所加。</div>
+  </div>
+</header>
+
+<nav class="toc"><div class="inner">
+  <button class="sidetoggle" id="sidetoggle" type="button" aria-label="打开目录">☰ 目录</button>
+  <a href="#work">原文 · 题目</a><a href="#vocab">重点词汇</a>
+  <a href="#sentences">长难句</a><a href="#synonyms">同义替换表</a><a href="#plan">今日流程</a>
+</div></nav>
+
+<section id="work">
+  <h2>一 · 原文与题目（左边读、右边做）</h2>
+  <div class="work-grid">
+  <div class="col-passage">
+    <div class="collabel">原文 · 段落 A–H</div>
+    <div class="card passage"><p data-id="A">For decades, one of the standard findings in the psychology of ageing has been that older people struggle to recount the details of their own past. The evidence came from the laboratory. In a typical experiment a researcher sat with a volunteer, asked about events the volunteer had lived through, and later counted how much of each event had been recalled. Older adults consistently produced fewer details than younger ones, and the gap was even wider among people with dementia. Because the same pattern appeared in a clinical group, it was read as an early sign of cognitive decline — a shrinking of the record itself.</p><details class="zh"><summary>译文 · 段落 A</summary><div class="body">几十年来，老年心理学里一条标准结论是：上了年纪的人越来越难讲清自己过去的细节。证据来自实验室。在典型的实验里，研究者与志愿者坐下，询问志愿者亲历过的事件，随后清点每个事件被回忆起多少内容。老年人给出的细节一贯少于年轻人，而在痴呆症患者中差距更大。由于同样的模式也出现在临床群体身上，这一变化被解读为认知衰退的早期信号——仿佛记忆的记录本身在收缩。</div></details><p data-id="B">Matthew Grilli, a psychologist at the University of Arizona in Tucson, was not convinced that such experiments measured memory rather than the measuring. Interview studies, he points out, have shaped the textbook account of ageing for decades. What he and his colleagues wanted to know was narrow and practical: would the laboratory result survive outside the laboratory? If part of the deficit is manufactured by the setting, then a good deal of what is said about normal ageing rests on an artefact. Two recent studies, both built around smartphones rather than interview rooms, suggest exactly that.</p><details class="zh"><summary>译文 · 段落 B</summary><div class="body">亚利桑那大学图森分校的心理学家马修·格里利并不认为这些实验测到的是记忆，而不是测量方式本身。他指出，几十年来正是访谈式研究塑造了教科书里关于老化的说法。他与同事想弄清的问题既具体又实际：实验室里的结果出了实验室还成立吗？如果这种「缺陷」有一部分是情境造出来的，那么关于正常老化的大量说法就建立在一个假象之上。两项新研究都把手机而不是访谈室当作工具，结论恰恰指向这一点。</div></details><p data-id="C">The first, accepted for publication in the Journal of Experimental Psychology: General, recruited 24 young adults aged 18 to 28 and 50 older adults aged 61 to 81. Each downloaded an app that recorded thirty seconds of audio at random, five times an hour, for fourteen hours a day, over ten continuous days. The sample was small by the standards of survey research but unusual in its intimacy: the app captured what people said when nobody had asked them to remember anything. The team then sifted through the recordings for moments when someone shared a memory from their own life and analysed the content of those recollections. Every participant also came into the laboratory for the traditional interview-based assessment, so that the two settings could be compared directly.</p><details class="zh"><summary>译文 · 段落 C</summary><div class="body">第一项研究已被《实验心理学杂志：综合》接受发表，招募了 24 名 18 至 28 岁的年轻人和 50 名 61 至 81 岁的年长者。每人下载一款应用，在连续十天里，随机录下三十秒音频，每小时五次，每天十四小时。按调查研究的尺码衡量，这个样本很小，但它的私密程度少见：应用录下的，是没人要求他们回忆任何事情时他们自己说的话。随后团队在这些录音里筛出有人讲述自己亲身经历的时刻，并分析这些回忆的内容。每位参与者还到实验室接受传统的访谈式评估，以便两种情境可以直接对照。</div></details><p data-id="D">The recordings were unscripted, catching memory as it is normally used — in ordinary talk rather than in reply to a researcher's question. And in that everyday conversation the older group recounted their past in as much detail as the younger group: the difference was not statistically significant. The same volunteers, moved into the interview room, showed the familiar gap. For Grilli, the implication is that researchers 'may need to take a step back' from assumptions about how memory changes with age, since laboratory work 'might not be capturing the whole picture'.</p><details class="zh"><summary>译文 · 段落 D</summary><div class="body">这些录音没有脚本，捕捉的是记忆被正常使用时的样子——出现在日常闲聊里，而不是在回答研究者的提问时。而在这种日常对话中，年长组讲述往事的细致程度与年轻组相当：差别在统计上并不显著。同一批志愿者一旦坐进访谈室，熟悉的差距又出现了。在格里利看来，这意味着研究者或许「需要退后一步」，重新审视关于记忆随年龄变化的种种假设，因为实验室里的工作「可能并没有捕捉到全貌」。</div></details><p data-id="E">A second study, published in January in the Proceedings of the National Academy of Sciences, pushed the method further. Instead of recording sound, the team pinged more than 3,800 adults aged 18 to 89 at intervals through the day and asked what they were thinking about, including thoughts that drifted back to earlier periods of their lives. Here older adults reported their past thoughts with greater specificity and vividness than their younger counterparts — the reverse of the laboratory pattern, and in a sample more than fifty times larger than the first.</p><details class="zh"><summary>译文 · 段落 E</summary><div class="body">第二项研究于一月发表在《美国国家科学院院刊》，把方法又推了一步。团队不改录音，而是在一天中分时段向 3800 多名 18 至 89 岁的成年人推送提醒，询问他们此刻在想什么，其中包括飘回早年生活的念头。在这一项里，年长成人讲述过往念头时，比年轻组更具体、更鲜明——与实验室里的模式正好相反，而样本量是前者的五十多倍。</div></details><p data-id="F">Why the difference between the two settings appears only in older participants is not yet explained. Jessica Andrews-Hanna, a cognitive neuroscientist at Arizona and a co-author of both papers, offers two possibilities. The laboratory is less familiar to older volunteers than to younger ones, who are often students on the campus where the work is done; and the experimenters are usually young adults themselves, which may lead older people to supply more background context before they describe what they remember. Neither factor would show up in a recording of an ordinary conversation.</p><details class="zh"><summary>译文 · 段落 F</summary><div class="body">为什么两种情境的差异只出现在年长参与者身上，目前还没有解释。亚利桑那大学的认知神经科学家、两篇论文的共同作者杰西卡·安德鲁斯-汉纳提出两种可能。实验室对年长志愿者来说不如对年轻志愿者熟悉，后者常常就是开展研究那座校园里的学生；而实验者本身通常也是年轻人，这可能让年长者觉得，在讲述自己记得的内容之前，得先把背景交代清楚。这两个因素在寻常对话的录音里都不会出现。</div></details><p data-id="G">None of this establishes that the recorded memories were accurate. It is still unclear whether participants recalled events as they happened, and the studies did not set out to check. Andrews-Hanna suggests that the question may matter less than it seems: the way people privately experience and share their memories from day to day could be a more sensitive marker of disease-related cognitive decline than the accuracy of their descriptions. Daniel Schacter, a psychologist at Harvard who was not involved in the work, agrees that research on ageing needs to leave the laboratory and examine memory in a more naturalistic context. He adds that a person's narrative style can itself explain some of the differences reported in interview studies.</p><details class="zh"><summary>译文 · 段落 G</summary><div class="body">这些都不足以证明被录下的记忆是准确的。参与者是否按事情发生的原样回忆，目前仍不清楚，两项研究也并未打算核查这一点。安德鲁斯-汉纳认为，这个问题或许没有看上去那么要紧：人们在日常生活中私下体验并讲述记忆的方式，可能比描述本身准不准确，更是疾病相关认知衰退的敏感标志。未参与该研究的哈佛大学心理学家丹尼尔·沙克特也认为，老化研究需要走出实验室，在更自然的情境中考察记忆。他补充说，一个人的叙述风格本身，就能解释访谈研究中报告的部分差异。</div></details><p data-id="H">Brian Levine, of the Baycrest Academy for Research and Education in Toronto, is careful to keep the finding in proportion. Ageing does affect memory, he says: difficulty in recalling the details of past episodes is one of the most common complaints of growing older. What may differ is the use older adults make of their memories. 'When we bring them into the lab and test them on things that are not optimized to their needs,' he argues, 'then they're going to look more impaired than they really are.' The lesson is less that ageing leaves memory untouched than that a measurement taken in the wrong room can be mistaken for a change in the mind.</p><details class="zh"><summary>译文 · 段落 H</summary><div class="body">多伦多贝克莱斯特研究教育学院的布莱恩·莱文则谨慎地把这一发现放回恰当的分量上。他说，老化确实会影响记忆：难以回忆起过往片段的细节，是年长者最常见的抱怨之一。可能不同的是年长者使用记忆的方式。「当我们把他们带进实验室，用并不针对他们需求优化的任务去测他们，」他论证道，「他们看上去就会比实际受损得更严重。」这里要学到的，与其说是老化根本没动记忆，不如说是：在错误的房间里量出来的东西，会被误当成心智的变化。</div></details></div>
+  </div>
+  <aside class="col-q" id="questions">
+    <div class="collabel">题目 · 13 道</div>
+    <div class="qpanel">
+      <div class="qtabbar" role="tablist">
+        <button type="button" class="qtab-btn active" data-tab="tfng" role="tab">判断题 · 4</button><button type="button" class="qtab-btn" data-tab="mcq" role="tab">单选 · 3</button><button type="button" class="qtab-btn" data-tab="gapfill" role="tab">完成句子 · 2</button><button type="button" class="qtab-btn" data-tab="blank" role="tab">摘要填空 · 4</button>
+        <span class="savedhint" id="savedhint"></span>
+        <span class="qprog" id="qprog">0 / 13</span>
+      </div>
+      
+    <div class="quizbar">
+      <button type="button" class="primary" data-action="grade">交卷批改</button>
+      <button type="button" class="ghost" data-action="reset">重做</button>
+      <button type="button" class="ghost" data-action="unlock">直接看全部解析</button>
+      <button type="button" class="ghost" data-action="copy">复制答案记录</button>
+    </div>
+    <div class="score"></div>
+
+      <div class="legacybar" id="legacybar" hidden></div>
+      <div class="qtab-panel active" data-panel="tfng"><div class="instruction">Do the following statements agree with the information given in the passage? Write TRUE / FALSE / NOT GIVEN.</div>
+    <div class="q" id="q1" data-q="1" data-kind="tfng" data-ans="TRUE">
+      <div class="qtext"><span class="qn">Q1</span>In laboratory research on memory for past events, volunteers are normally questioned by a researcher.</div>
+      <div class="tfng" data-q="1">
+        <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
+      </div>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">TRUE</span><span class="lbl">定位</span> 段落 A</div>
+        <p><span class="lbl">原文依据：</span>“In a typical experiment a researcher sat with a volunteer, asked about events the volunteer had lived through”</p>
+        <p><span class="lbl">同义替换：</span>are normally questioned by a researcher ↔ in a typical experiment a researcher … asked about events</p>
+        <p><span class="lbl">干扰项分析：</span>原文把「研究者提问、事后清点细节」写成典型做法，并说明这一结论建立在数十年的实验室研究之上，因此命题成立。误选 NOT GIVEN 是把 in a typical experiment 当成「只是举了一例」，忽略了前一句 decades of lab research 已说明这是常规程序。</p>
+      </div></details>
+    </div>
+    <div class="q" id="q2" data-q="2" data-kind="tfng" data-ans="FALSE">
+      <div class="qtext"><span class="qn">Q2</span>In the first study, the older participants gave noticeably less detail than the younger ones during ordinary conversation.</div>
+      <div class="tfng" data-q="2">
+        <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
+      </div>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">FALSE</span><span class="lbl">定位</span> 段落 D</div>
+        <p><span class="lbl">原文依据：</span>“the older group recounted their past in as much detail as the younger group: the difference was not statistically significant”</p>
+        <p><span class="lbl">同义替换：</span>gave noticeably less detail ↔ in as much detail … not statistically significant</p>
+        <p><span class="lbl">干扰项分析：</span>原文说日常对话中两组细致程度相当、差异不显著，命题正好相反。误选 TRUE 是把 A 段的实验室结果搬到 D 段的日常对话上——本期真正要考的就是这两个场景的落差。</p>
+      </div></details>
+    </div>
+    <div class="q" id="q3" data-q="3" data-kind="tfng" data-ans="NOT GIVEN">
+      <div class="qtext"><span class="qn">Q3</span>Volunteers in the first study were paid for the days they spent recording.</div>
+      <div class="tfng" data-q="3">
+        <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
+      </div>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">NOT GIVEN</span><span class="lbl">定位</span> 段落 C</div>
+        <p><span class="lbl">原文依据：</span>“C 段只交代了招募人数、年龄段、录音频率与时长、录音内容的筛选方式，以及随后的实验室评估，未提及任何报酬或补偿”</p>
+        <p><span class="lbl">同义替换：</span>were paid ↔ 原文对报酬只字未提</p>
+        <p><span class="lbl">干扰项分析：</span>原文没有任何关于报酬的信息，既不能证实也不能否定。误选 TRUE 多半是按「心理学实验一般会给被试付费」的常识推的——常识不能代替原文；误选 FALSE 则是把「未提及」当成「明确没有」。</p>
+      </div></details>
+    </div>
+    <div class="q" id="q4" data-q="4" data-kind="tfng" data-ans="TRUE">
+      <div class="qtext"><span class="qn">Q4</span>Levine accepts that getting older does make some memory tasks harder.</div>
+      <div class="tfng" data-q="4">
+        <button type="button">TRUE</button><button type="button">FALSE</button><button type="button">NOT GIVEN</button>
+      </div>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">TRUE</span><span class="lbl">定位</span> 段落 H</div>
+        <p><span class="lbl">原文依据：</span>“Ageing does affect memory, he says: difficulty in recalling the details of past episodes is one of the most common complaints of growing older.”</p>
+        <p><span class="lbl">同义替换：</span>make some memory tasks harder ↔ difficulty in recalling the details of past episodes</p>
+        <p><span class="lbl">干扰项分析：</span>他先承认老化确实影响记忆，再指出实验室任务会夸大受损程度，两句并不矛盾。误选 FALSE 是把「反对夸大」读成「否认老化影响记忆」——他的立场是分寸问题，不是有无问题。</p>
+      </div></details>
+    </div></div><div class="qtab-panel" data-panel="mcq"><div class="instruction">Choose the best answer, A, B, C or D.</div>
+    <div class="q" id="q5" data-q="5" data-kind="mcq" data-ans="B">
+      <div class="qtext"><span class="qn">Q5</span>According to paragraph F, why might older volunteers do worse in a laboratory than in daily life?</div>
+      <ul class="opts"><li data-k="A"><span class="k">A</span>They are usually tested by researchers of their own age.</li><li data-k="B"><span class="k">B</span>The setting is unfamiliar to them and the interviewer is typically young.</li><li data-k="C"><span class="k">C</span>They are less willing than students to talk about their past.</li><li data-k="D"><span class="k">D</span>Their memory fades faster once a recording device is present.</li></ul>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">B</span><span class="lbl">定位</span> 段落 F</div>
+        <p><span class="lbl">原文依据：</span>“The laboratory is less familiar to older volunteers … and the experimenters are usually young adults themselves, which may lead older people to supply more background context”</p>
+        <p><span class="lbl">同义替换：</span>unfamiliar setting + young interviewer ↔ less familiar … experimenters are usually young adults</p>
+        <p><span class="lbl">干扰项分析：</span>B 把原文给出的两个可能原因合在一处。A 与原文相反（实验者通常年轻）；C 原文只说年长者可能要多交代背景，并未说不愿意谈；D 的「录音设备导致记忆衰退加快」原文没有，属自造因果。</p>
+      </div></details>
+    </div>
+    <div class="q" id="q6" data-q="6" data-kind="mcq" data-ans="C">
+      <div class="qtext"><span class="qn">Q6</span>What does Andrews-Hanna say about whether the recorded memories were accurate?</div>
+      <ul class="opts"><li data-k="A"><span class="k">A</span>The team confirmed them by asking the participants' relatives.</li><li data-k="B"><span class="k">B</span>They turned out to be more accurate in older adults than in younger ones.</li><li data-k="C"><span class="k">C</span>This has not been established, and how memories are shared may matter more.</li><li data-k="D"><span class="k">D</span>Accuracy was the main measure the two studies set out to test.</li></ul>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">C</span><span class="lbl">定位</span> 段落 G</div>
+        <p><span class="lbl">原文依据：</span>“It is still unclear whether participants recalled events as they happened … could be a more sensitive marker of disease-related cognitive decline than the accuracy of their descriptions”</p>
+        <p><span class="lbl">同义替换：</span>has not been established + may matter more ↔ still unclear … a more sensitive marker … than the accuracy</p>
+        <p><span class="lbl">干扰项分析：</span>C 保留了原文两层意思：准确性未定，但「怎么讲」可能比「讲得准不准」更有指示意义。A 原文从未提到向亲属核实；B 把「更具体更鲜明」偷换成「更准确」，是本期最典型的偷换；D 与原文相反，研究并未打算核查准确性。</p>
+      </div></details>
+    </div>
+    <div class="q" id="q7" data-q="7" data-kind="mcq" data-ans="A">
+      <div class="qtext"><span class="qn">Q7</span>What is Levine's point when he refers to tests that are 'not optimized to their needs'?</div>
+      <ul class="opts"><li data-k="A"><span class="k">A</span>Laboratory tasks can make older adults appear worse than they are.</li><li data-k="B"><span class="k">B</span>Older adults should only ever be assessed inside their own homes.</li><li data-k="C"><span class="k">C</span>The memory complaints that older people report are exaggerated.</li><li data-k="D"><span class="k">D</span>Younger adults are an unsuitable group to compare older adults with.</li></ul>
+      <details class="ans locked"><summary>答案与解析</summary><div class="body">
+        <div class="ansline"><span class="pill ok">A</span><span class="lbl">定位</span> 段落 H</div>
+        <p><span class="lbl">原文依据：</span>“test them on things that are not optimized to their needs … then they're going to look more impaired than they really are”</p>
+        <p><span class="lbl">同义替换：</span>appear worse than they are ↔ look more impaired than they really are</p>
+        <p><span class="lbl">干扰项分析：</span>A 就是该引语的直接改写。B 说过头了：他强调测量要合适，并未主张只能在家测；C 与原文相反，他把这类抱怨称为最常见的抱怨之一，等于承认其真实；D 原文的对照是「任务 vs 需求」，不是「年轻人 vs 老年人」。</p>
+      </div></details>
+    </div></div><div class="qtab-panel" data-panel="gapfill"><div class="instruction">Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.</div>
+      <div class="q" id="q8" data-q="8" data-kind="blank" data-ans="audio">
+        <div class="qtext"><span class="qn">Q8</span>In the first study, volunteers carried an app that captured short pieces of <input class="blank" id="b8" data-q="8" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q8" data-ans="audio"> five times every hour.</div>
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">audio</span><span class="lbl">定位</span> 段落 C</div>
+          <p><span class="lbl">原文依据：</span>“recorded thirty seconds of audio at random, five times an hour”</p>
+          <p><span class="lbl">同义替换：</span>captured short pieces of ___ five times every hour ↔ recorded thirty seconds of audio … five times an hour</p>
+          <p><span class="lbl">失分提醒：</span>只填名词 audio。写 sound 意思通但原文用的词是 audio；写 thirty seconds 会被判错，因为题干已用 five times every hour 对应原文频率，空格要的是被录下的东西。</p>
+        </div></details>
+      </div>
+      <div class="q" id="q9" data-q="9" data-kind="blank" data-ans="complaints">
+        <div class="qtext"><span class="qn">Q9</span>Levine points out that struggling to recall the details of past episodes is one of the most frequent <input class="blank" id="b9" data-q="9" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q9" data-ans="complaints"> of growing older.</div>
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">complaints</span><span class="lbl">定位</span> 段落 H</div>
+          <p><span class="lbl">原文依据：</span>“difficulty in recalling the details of past episodes is one of the most common complaints of growing older”</p>
+          <p><span class="lbl">同义替换：</span>most frequent ___ ↔ most common complaints</p>
+          <p><span class="lbl">失分提醒：</span>填复数 complaints（one of the most… 后面必须是复数）。difficulty 已被题干用来改写前半句，不能再填。</p>
+        </div></details>
+      </div></div><div class="qtab-panel" data-panel="blank"><div class="instruction">Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.</div><div class="summarytext"><p>Two smartphone studies challenge the laboratory picture of ageing. In the first, older and younger volunteers described their past in comparable detail during ordinary talk, so the gap between them was not statistically <input class="blank" id="b10" data-q="10" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q10" data-ans="difference">. The much larger second study went further: there, older adults reported earlier thoughts with greater <input class="blank" id="b11" data-q="11" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q11" data-ans="specificity"> and vividness than younger ones. What the recordings cannot show is whether events were remembered correctly — that remains <input class="blank" id="b12" data-q="12" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q12" data-ans="unclear"> — and Andrews-Hanna argues that how memories are shared may be the more telling signal. Levine's warning is that tasks which are not <input class="blank" id="b13" data-q="13" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Q13" data-ans="optimized"> to older people's needs will make them appear worse than they are.</p></div>
+      <div class="q" id="q10" data-q="10" data-kind="blank" data-ans="difference">
+        <div class="qtext"><span class="qn">Q10</span><span class="ctx">not statistically ______</span></div>
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">difference</span><span class="lbl">定位</span> 段落 D</div>
+          <p><span class="lbl">原文依据：</span>“the difference was not statistically significant”</p>
+          <p><span class="lbl">同义替换：</span>the gap … was not statistically ___ ↔ the difference was not statistically significant</p>
+          <p><span class="lbl">失分提醒：</span>只填名词 difference，不能填 significant（形容词，且空格前已有 statistically）；也不能填 gap——题干已用掉 gap，原文这一处的主语是 the difference。</p>
+        </div></details>
+      </div>
+      <div class="q" id="q11" data-q="11" data-kind="blank" data-ans="specificity">
+        <div class="qtext"><span class="qn">Q11</span><span class="ctx">greater ______ and vividness</span></div>
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">specificity</span><span class="lbl">定位</span> 段落 E</div>
+          <p><span class="lbl">原文依据：</span>“older adults reported their past thoughts with greater specificity and vividness”</p>
+          <p><span class="lbl">同义替换：</span>greater ___ and vividness ↔ with greater specificity and vividness</p>
+          <p><span class="lbl">失分提醒：</span>与 vividness 并列，只能填 specificity；拼写易错在 -ci- 与 -ty，别写成 specifity。填 detail 不对：原文并列位置没有这个词。</p>
+        </div></details>
+      </div>
+      <div class="q" id="q12" data-q="12" data-kind="blank" data-ans="unclear">
+        <div class="qtext"><span class="qn">Q12</span><span class="ctx">that remains ______</span></div>
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">unclear</span><span class="lbl">定位</span> 段落 G</div>
+          <p><span class="lbl">原文依据：</span>“It is still unclear whether participants recalled events as they happened”</p>
+          <p><span class="lbl">同义替换：</span>remains ___ ↔ is still unclear</p>
+          <p><span class="lbl">失分提醒：</span>空格在 remains 之后，需要形容词，原文对应词是 unclear。填 unknown 意思通，但原文用的是 unclear，本题要求从原文取词。</p>
+        </div></details>
+      </div>
+      <div class="q" id="q13" data-q="13" data-kind="blank" data-ans="optimized">
+        <div class="qtext"><span class="qn">Q13</span><span class="ctx">not ______ to older people's needs</span></div>
+        <details class="ans locked"><summary>答案与解析</summary><div class="body">
+          <div class="ansline"><span class="pill ok">optimized</span><span class="lbl">定位</span> 段落 H</div>
+          <p><span class="lbl">原文依据：</span>“test them on things that are not optimized to their needs”</p>
+          <p><span class="lbl">同义替换：</span>not ___ to older people's needs ↔ not optimized to their needs</p>
+          <p><span class="lbl">失分提醒：</span>照抄原文拼写 optimized；后面接介词 to，不能换成 suitable（suitable 不与 to their needs 搭配），且本题要求原文用词。</p>
+        </div></details>
+      </div></div>
+    </div>
+  </aside>
+  </div>
+</section>
+
+<section id="vocab">
+  <h2>二 · 重点词汇 14 个</h2>
+  <div class="vgrid">
+      <div class="v">
+        <div><span class="w">autobiographical</span><span class="ipa">/ˌɔːtəbaɪəˈɡræfɪkl/</span></div>
+        <div class="cn">adj. 自传性的；（记忆）关于本人经历的</div>
+        <div class="ex">Autobiographical memory is the record of what happened to you, not of what happened in general.</div>
+        <div class="excn">自传体记忆记录的是发生在你身上的事，而不是一般发生的事。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">recount</span><span class="ipa">/rɪˈkaʊnt/</span></div>
+        <div class="cn">v. 叙述；讲述（把事情一件件说出来）</div>
+        <div class="ex">She could recount the whole journey, road by road, forty years later.</div>
+        <div class="excn">四十年后，她仍能把整段旅程一条路一条路地讲出来。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">deficit</span><span class="ipa">/ˈdefɪsɪt/</span></div>
+        <div class="cn">n. 不足；缺陷（比应有水平少掉的部分）</div>
+        <div class="ex">The deficit may belong to the test rather than to the person taking it.</div>
+        <div class="excn">这种不足也许属于测试本身，而不属于接受测试的人。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">artefact</span><span class="ipa">/ˈɑːtɪfækt/</span></div>
+        <div class="cn">n. 假象；人为产物（由方法或环境造成、并非真实存在的现象）</div>
+        <div class="ex">If the effect disappears at home, it was probably an artefact of the clinic.</div>
+        <div class="excn">如果这个效应在家里就消失了，那它很可能只是诊室造成的假象。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">sift through</span><span class="ipa">/sɪft θruː/</span></div>
+        <div class="cn">phr. v. 细查；从大量材料中筛选</div>
+        <div class="ex">The team sifted through ten days of recordings looking for ordinary talk about the past.</div>
+        <div class="excn">团队细查十天的录音，寻找其中关于往事的日常谈话。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">recollection</span><span class="ipa">/ˌrekəˈlekʃn/</span></div>
+        <div class="cn">n. 回忆；回忆起来的内容</div>
+        <div class="ex">Her recollections of the house were detailed but not always accurate.</div>
+        <div class="excn">她对那栋房子的回忆很细致，但并不总是准确。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">dementia</span><span class="ipa">/dɪˈmenʃə/</span></div>
+        <div class="cn">n. 痴呆症；失智症</div>
+        <div class="ex">The same pattern was more marked in people with dementia.</div>
+        <div class="excn">同样的模式在痴呆症患者身上更为明显。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">clinical</span><span class="ipa">/ˈklɪnɪkl/</span></div>
+        <div class="cn">adj. 临床的（与病人诊疗有关的）</div>
+        <div class="ex">A pattern that shows up in a clinical group tends to be read as a symptom.</div>
+        <div class="excn">出现在临床群体身上的模式，往往会被读成症状。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">specificity</span><span class="ipa">/ˌspesɪˈfɪsəti/</span></div>
+        <div class="cn">n. 具体程度；细节的明确性</div>
+        <div class="ex">Older participants described their past thoughts with surprising specificity.</div>
+        <div class="excn">年长参与者讲述过往念头时具体得令人意外。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">vividness</span><span class="ipa">/ˈvɪvɪdnəs/</span></div>
+        <div class="cn">n. 鲜明；生动（细节清晰如在眼前）</div>
+        <div class="ex">What the memories lacked in accuracy they made up for in vividness.</div>
+        <div class="excn">这些记忆在准确性上不足，却在鲜明程度上补了回来。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">naturalistic</span><span class="ipa">/ˌnætʃrəˈlɪstɪk/</span></div>
+        <div class="cn">adj. 自然情境的（在真实环境中而非实验室里进行）</div>
+        <div class="ex">Naturalistic studies watch people where they actually live.</div>
+        <div class="excn">自然情境研究在人们真正生活的环境中观察他们。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">narrative</span><span class="ipa">/ˈnærətɪv/</span></div>
+        <div class="cn">n./adj. 叙述；讲述方式（的）</div>
+        <div class="ex">A talkative narrative style can look like a better memory.</div>
+        <div class="excn">健谈的叙述风格可能看起来像是记性更好。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">impaired</span><span class="ipa">/ɪmˈpeəd/</span></div>
+        <div class="cn">adj. 受损的；功能减弱的</div>
+        <div class="ex">Tested on the wrong task, a healthy adult can look badly impaired.</div>
+        <div class="excn">用不适合的任务去测，健康的成年人也可能显得受损严重。</div>
+      </div>
+      <div class="v">
+        <div><span class="w">cognitive decline</span><span class="ipa">/ˈkɒɡnətɪv dɪˈklaɪn/</span></div>
+        <div class="cn">n. 认知衰退</div>
+        <div class="ex">Not every change in how memory is used counts as cognitive decline.</div>
+        <div class="excn">记忆使用方式的每一种变化，未必都算认知衰退。</div>
+      </div></div>
+</section>
+
+<section id="sentences">
+  <h2>三 · 长难句解析</h2>
+  <div class="card">
+      <div class="sent">
+        <div class="en">In a typical experiment a researcher sat with a volunteer, asked about events the volunteer had lived through, and later counted how much of each event had been recalled.</div>
+        <div class="row"><b>结构：</b>介词短语开头 + 三个并列谓语（sat / asked / counted）；第三个谓语后接 how much 引导的宾语从句，从句里是过去完成时的被动 had been recalled</div>
+        <div class="row"><b>怎么抓主干：</b>主干是 a researcher sat …, asked …, and counted …。两个逗号之间没有连词，是并列谓语而不是从句；events 后面省略了关系代词 that/which，读的时候要在 events 后停一下。</div>
+        <div class="row"><b>参考译文：</b>在典型的实验里，研究者与志愿者坐下，询问志愿者亲历过的事件，随后清点每个事件被回忆起多少内容。</div>
+      </div>
+      <div class="sent">
+        <div class="en">Each downloaded an app that recorded thirty seconds of audio at random, five times an hour, for fourteen hours a day, over ten continuous days.</div>
+        <div class="row"><b>结构：</b>主句 Each downloaded an app + that 引导的定语从句；从句谓语 recorded 带四层状语（方式 at random / 频率 five times an hour / 每日跨度 for fourteen hours a day / 总时长 over ten continuous days）</div>
+        <div class="row"><b>怎么抓主干：</b>主干只有四个词：Each downloaded an app，后面全是修饰。读时按「随机、每小时五次、每天十四小时、连续十天」把数字归位，别把 thirty seconds 和 fourteen hours 混在一起。</div>
+        <div class="row"><b>参考译文：</b>每人下载一款应用，在连续十天里，随机录下三十秒音频，每小时五次，每天十四小时。</div>
+      </div>
+      <div class="sent">
+        <div class="en">The team then sifted through the recordings for moments when someone shared a memory from their own life and analysed the content of those recollections.</div>
+        <div class="row"><b>结构：</b>并列谓语 sifted through … and analysed …；第一个谓语后接 when 引导的定语从句修饰 moments，第二个谓语带 of 短语作后置定语</div>
+        <div class="row"><b>怎么抓主干：</b>主干 The team sifted through the recordings … and analysed the content。sift through A for B 是固定搭配（在 A 里筛出 B）；句末 their 指代参与者，不是团队。</div>
+        <div class="row"><b>参考译文：</b>随后团队在这些录音里筛出有人讲述自己亲身经历的时刻，并分析这些回忆的内容。</div>
+      </div>
+      <div class="sent">
+        <div class="en">Andrews-Hanna suggests that the question may matter less than it seems: the way people privately experience and share their memories from day to day could be a more sensitive marker of disease-related cognitive decline than the accuracy of their descriptions.</div>
+        <div class="row"><b>结构：</b>主句 + that 宾语从句；冒号后是解释性分句，主语 the way … 带省略 in which 的定语从句，谓语 could be，后面是 more … than … 比较结构</div>
+        <div class="row"><b>怎么抓主干：</b>两个主干：the question may matter less than it seems；the way … could be a more sensitive marker … than the accuracy。比较的两端是「记忆被体验与讲述的方式」和「描述的准确性」，不是「老年人和年轻人」。</div>
+        <div class="row"><b>参考译文：</b>安德鲁斯-汉纳认为，这个问题或许没有看上去那么要紧：人们在日常生活中私下体验并讲述记忆的方式，可能比描述本身准不准确，更是疾病相关认知衰退的敏感标志。</div>
+      </div>
+      <div class="sent">
+        <div class="en">The lesson is less that ageing leaves memory untouched than that a measurement taken in the wrong room can be mistaken for a change in the mind.</div>
+        <div class="row"><b>结构：</b>less … than … 比较结构，两端各是一个 that 引导的表语从句；第二个从句的主语 measurement 带过去分词短语 taken in the wrong room 作后置定语</div>
+        <div class="row"><b>怎么抓主干：</b>主干 The lesson is less that A than that B，重点是 B：在错误的房间里测得的结果会被误当成心智的变化。主语中心词是 measurement，taken 只是定语，不是谓语。</div>
+        <div class="row"><b>参考译文：</b>这里要学到的，与其说是老化根本没动记忆，不如说是：在错误的房间里量出来的东西，会被误当成心智的变化。</div>
+      </div></div>
+</section>
+
+<section id="synonyms">
+  <h2>四 · 同义替换表</h2>
+  <div class="card" style="overflow-x:auto">
+    <table><thead><tr><th>原文表达</th><th>题目常见替换</th><th>中文释义</th></tr></thead>
+    <tbody><tr><td>a researcher … asked about events the volunteer had lived through</td><td>volunteers are normally questioned by a researcher</td><td>由研究者提问</td></tr><tr><td>the notion … was built on decades of lab research</td><td>the textbook account has been shaped by interview studies for decades</td><td>数十年的实验室研究塑造了这一说法</td></tr><tr><td>would the laboratory result survive outside the laboratory</td><td>whether the finding holds beyond the clinic</td><td>走出实验室是否还成立</td></tr><tr><td>part of the deficit is manufactured by the setting</td><td>the shortfall may be produced by the testing conditions</td><td>「不足」可能是情境造出来的</td></tr><tr><td>recorded thirty seconds of audio at random, five times an hour</td><td>captured short pieces of audio randomly, five times every hour</td><td>随机录下短音频，每小时五次</td></tr><tr><td>sifted through the recordings for moments when someone shared a memory</td><td>searched the files for occasions when people talked about their own past</td><td>在录音中筛出讲述往事的时刻</td></tr><tr><td>recounted their past in as much detail as the younger group</td><td>gave just as much detail as younger participants</td><td>给出的细节与年轻人一样多</td></tr><tr><td>the difference was not statistically significant</td><td>the gap carried no statistical weight</td><td>差异在统计上不显著</td></tr><tr><td>may need to take a step back from assumptions</td><td>should question what has been taken for granted</td><td>需要退后一步重新审视假设</td></tr><tr><td>pinged more than 3,800 adults at intervals through the day</td><td>sent prompts to a far larger group several times a day</td><td>一天中多次向更大样本推送提醒</td></tr><tr><td>with greater specificity and vividness</td><td>in more concrete and more striking terms</td><td>更具体、更鲜明</td></tr><tr><td>the laboratory is less familiar to older volunteers</td><td>the setting is one older people know less well</td><td>实验室对年长志愿者较陌生</td></tr><tr><td>It is still unclear whether participants recalled events as they happened</td><td>nobody has shown that the accounts were factually correct</td><td>无法确定回忆是否符合事实</td></tr><tr><td>a more sensitive marker of disease-related cognitive decline</td><td>a stronger signal of decline linked to illness</td><td>疾病相关衰退的更敏感标志</td></tr><tr><td>one of the most common complaints of growing older</td><td>among the most frequent grievances reported by older people</td><td>年长者最常抱怨的问题之一</td></tr><tr><td>not optimized to their needs … look more impaired than they really are</td><td>unsuited to them, so they seem worse than they are</td><td>任务不合需求，显得比实际更差</td></tr></tbody></table>
+  </div>
+</section>
+
+<section id="plan">
+  <h2>五 · 今日学习流程</h2>
+  <div class="card"><ol class="check"><li>先 20 分钟做完 13 题，不查词不看译文；判断题四道锁在 A、C、D、H 四段，先做。</li><li>对答案只记对错。本期最容易错的是「场景替换」：同一批人，实验室里差、日常对话里不差，错题多半是把一处的结果套到了另一处。</li><li>逐题看解析里的同义替换那一行，重点盯三组：in as much detail as / not statistically significant；specificity and vividness；not optimized to their needs。</li><li>打开译文重读 C、D、E 三段：C 是「怎么录」，D 是「日常对话里没差距」，E 是「更大样本反而更好」——这三段是全场的逻辑链。</li><li>14 个词汇里挑 5 个（deficit、artefact、sift through、specificity、impaired）各造一句关于「测量」的句子；artefact 在雅思里几乎只考「假象」这个义项。</li><li>最后 5 分钟遮住同义替换表右栏，只看原文表达口述题目怎么换的；说不出的抄进错题本，下一期开头先过一遍。</li></ol></div>
+</section>
+
+<footer>教学材料，仅供个人练习使用。原文版权归 Science News 所有；本页为依据原文所做的教学改写，事实与观点均来自原文。</footer>
+</div>
+</div>
+<script>
+(function(){
+  var date = document.body.getAttribute('data-date') || 'x';
+  var KEY = 'ielts-answers-' + date + '-' + (document.body.getAttribute('data-qv') || 'x');
+  var GKEY = KEY + '-graded';
+  var SNAPKEY = KEY + '-snap';
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e){ state = {}; }
+  var qBlocks = Array.prototype.slice.call(document.querySelectorAll('.q[data-q]'));
+
+  function save(){
+    try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e){}
+    flashHint('已保存 ✓');
+  }
+  function flashHint(text){
+    var el = document.getElementById('savedhint');
+    if (!el) return;
+    el.textContent = text; el.classList.add('on');
+    clearTimeout(el._t);
+    el._t = setTimeout(function(){ el.classList.remove('on'); }, 1800);
+  }
+  function norm(s){ return String(s || '').toLowerCase().replace(/\s+/g,' ').replace(/[.,;:!?"'\u2019()]/g,'').trim(); }
+
+  function isGraded(){ try { return localStorage.getItem(GKEY) === '1'; } catch(e){ return false; } }
+
+  // 交卷后一律以「交卷那一刻的快照」为准，之后不能再改
+  function answersNow(){
+    if (isGraded()){
+      try { return JSON.parse(localStorage.getItem(SNAPKEY) || '{}') || {}; } catch(e){}
+    }
+    return state;
+  }
+
+  function lockUI(on){
+    Array.prototype.forEach.call(document.querySelectorAll('.tfng button'), function(b){ b.disabled = on; });
+    Array.prototype.forEach.call(document.querySelectorAll('.opts li[data-k]'), function(li){ li.classList.toggle('locked', on); });
+    Array.prototype.forEach.call(document.querySelectorAll('input.blank'), function(i){
+      i.readOnly = on; i.classList.toggle('locked', on);
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.quizbar [data-action="grade"]'), function(b){
+      b.disabled = on; b.textContent = on ? '已交卷' : '交卷批改';
+    });
+    document.body.classList.toggle('graded-mode', on);
+  }
+
+  function apply(){
+    var cur = answersNow();
+    qBlocks.forEach(function(q){
+      var v = cur[q.dataset.q];
+      var tf = q.querySelector('.tfng');
+      if (tf) { Array.prototype.forEach.call(tf.querySelectorAll('button'), function(b){
+        b.classList.toggle('sel', v != null && b.textContent.trim() === v); }); }
+      var opts = q.querySelector('.opts');
+      if (opts) { Array.prototype.forEach.call(opts.querySelectorAll('li'), function(li){
+        li.classList.toggle('sel', v != null && li.dataset.k === v); }); }
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('input.blank'), function(inp){
+      var v = cur['b' + inp.dataset.q];
+      if (v != null && inp.value !== v) inp.value = v;
+    });
+    updateProg();
+  }
+
+  function updateProg(){
+    var cur = answersNow(), n = 0;
+    qBlocks.forEach(function(q){
+      var v = q.dataset.kind === 'blank' ? cur['b' + q.dataset.q] : cur[q.dataset.q];
+      if (v != null && String(v).trim() !== '') n++;
+    });
+    var el = document.getElementById('qprog');
+    if (el) el.textContent = n + ' / ' + qBlocks.length;
+  }
+
+  function mark(q, ok, got, ans){
+    var badge = q.querySelector('.badge');
+    if (!badge){ badge = document.createElement('div'); badge.className = 'badge'; q.insertBefore(badge, q.firstChild); }
+    badge.className = 'badge ' + (ok ? 'ok' : 'bad');
+    badge.textContent = ok ? '✓ 正确' : (got ? '✗ 你的答案：' + got + '　正确：' + ans : '✗ 未作答　正确：' + ans);
+    q.classList.toggle('ok', ok);
+    q.classList.toggle('bad', !ok);
+  }
+
+  function grade(silent){
+    if (!isGraded()){ try { localStorage.setItem(SNAPKEY, JSON.stringify(state)); } catch(e){} }
+    var cur = answersNow();
+    var right = 0;
+    qBlocks.forEach(function(q){
+      var ans = q.dataset.ans || '';
+      var got = q.dataset.kind === 'blank' ? (cur['b' + q.dataset.q] || '') : (cur[q.dataset.q] || '');
+      var ok = norm(got) !== '' && norm(got) === norm(ans);
+      if (ok) right++;
+      mark(q, ok, got, ans);
+      var d = q.querySelector('details.ans');
+      if (d){ d.classList.remove('locked'); if (!ok) d.open = true; }
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('input.blank'), function(inp){
+      var v = inp.value, ok = norm(v) !== '' && norm(v) === norm(inp.dataset.ans);
+      inp.classList.toggle('ok', ok);
+      inp.classList.toggle('bad', !ok);
+    });
+    var el = document.querySelector('.score');
+    var pct = Math.round(right / qBlocks.length * 100);
+    var hint = right === qBlocks.length ? '全对，下一期可以试试更难的题材'
+      : (pct >= 85 ? '很稳，重点看错题是哪个替换没认出来'
+      : (pct >= 60 ? '过线边缘，先把错题的同义替换点抄下来' : '先不追速度，把原文重读一遍再重做'));
+    var msg = '答对 ' + right + ' / ' + qBlocks.length + '（' + pct + '%）· ' + hint
+      + '　｜　已交卷，答案已锁定，显示的就是你交卷时的选择；要重做请点「重做」。'
+      + '　｜　想让我逐题讲错因：点「复制答案记录」，把那行贴到聊天里。';
+    Array.prototype.forEach.call(document.querySelectorAll('.score'), function(s){
+      s.textContent = msg; s.classList.add('show');
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.quizbar'), function(bar){
+      bar.classList.add('graded');
+    });
+    try { localStorage.setItem(GKEY, '1'); } catch(e){}
+    lockUI(true);
+    if (!silent && window.innerWidth < 1000) window.scrollTo({ top: document.getElementById('questions').offsetTop - 40, behavior: 'smooth' });
+  }
+
+  function reset(){
+    state = {};
+    try { localStorage.removeItem(KEY); } catch(e){}
+    try { localStorage.removeItem(GKEY); } catch(e){}
+    try { localStorage.removeItem(SNAPKEY); } catch(e){}
+    lockUI(false);
+    qBlocks.forEach(function(q){
+      q.classList.remove('ok','bad');
+      var b = q.querySelector('.badge'); if (b) b.remove();
+      var d = q.querySelector('details.ans'); if (d){ d.classList.add('locked'); d.open = false; }
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('input.blank'), function(inp){
+      inp.value = ''; inp.classList.remove('ok','bad');
+    });
+    var el = document.querySelector('.score');
+    Array.prototype.forEach.call(document.querySelectorAll('.score'), function(s){
+      s.textContent = ''; s.classList.remove('show');
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.quizbar'), function(bar){ bar.classList.remove('graded'); });
+    apply();
+    window.scrollTo({ top: document.getElementById('questions').offsetTop - 40, behavior: 'smooth' });
+  }
+
+  function unlockAll(){
+    Array.prototype.forEach.call(document.querySelectorAll('details.ans'), function(d){ d.classList.remove('locked'); });
+    Array.prototype.forEach.call(document.querySelectorAll('.quizbar'), function(bar){ bar.classList.add('graded'); });
+  }
+
+  function copyRecord(btn){
+    var cur = answersNow();
+    var lines = [];
+    qBlocks.forEach(function(q){
+      var got = q.dataset.kind === 'blank' ? (cur['b' + q.dataset.q] || '') : (cur[q.dataset.q] || '');
+      lines.push('Q' + q.dataset.q + ' ' + (got || '—'));
+    });
+    var txt = 'IELTS Reading ' + date + ' 我的答案：' + lines.join(' / ') + '　（做完批改后想让你讲讲错题）';
+    var done = function(){ if (btn){ var old = btn.textContent; btn.textContent = '已复制'; setTimeout(function(){ btn.textContent = old; }, 1600); } };
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(done, function(){ window.prompt('复制下面这段发给小橘子：', txt); });
+    } else { window.prompt('复制下面这段发给小橘子：', txt); }
+  }
+
+  document.addEventListener('click', function(e){
+    if (isGraded() && (e.target.closest('.tfng') || e.target.closest('.opts'))) return;
+    var b = e.target.closest('.tfng button');
+    if (b){ var q1 = b.closest('.q'); state[q1.dataset.q] = b.textContent.trim(); apply(); save(); return; }
+    var li = e.target.closest('.opts li');
+    if (li){ var q2 = li.closest('.q'); state[q2.dataset.q] = li.dataset.k; apply(); save(); return; }
+    var act = e.target.closest('[data-action]');
+    if (act){
+      var a = act.getAttribute('data-action');
+      if (a === 'grade') grade();
+      else if (a === 'reset') reset();
+      else if (a === 'unlock') unlockAll();
+      else if (a === 'copy') copyRecord(act);
+    }
+  });
+
+  document.addEventListener('input', function(e){
+    if (isGraded()) return;
+    if (e.target.matches && e.target.matches('input.blank')){
+      state['b' + e.target.dataset.q] = e.target.value;
+      e.target.classList.remove('ok','bad');
+      save(); updateProg();
+    }
+  });
+
+  // 未批改时，解析默认锁住
+  Array.prototype.forEach.call(document.querySelectorAll('details.ans.locked > summary'), function(s){
+    s.setAttribute('title', '先做完这题，再点「交卷批改」解锁解析');
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('details.ans.locked'), function(d){
+    d.addEventListener('toggle', function(){
+      if (d.open && d.classList.contains('locked')) { d.open = false; }
+    });
+  });
+
+  // 旧版存储键的作答（我用过两版键名），能捞就捞
+  function legacyCandidates(){
+    var found = [];
+    try {
+      for (var i = 0; i < localStorage.length; i++){
+        var k = localStorage.key(i);
+        var base = 'ielts-answers-' + date;
+        if (!k || (k !== base && k.indexOf(base + '-') !== 0)) continue;
+        if (k === KEY || /-(graded|snap|tab)$/.test(k)) continue;
+        var raw = localStorage.getItem(k);
+        if (!raw || raw === '{}') continue;
+        var obj = null;
+        try { obj = JSON.parse(raw); } catch(e){ continue; }
+        if (!obj) continue;
+        var valid = {};
+        qBlocks.forEach(function(q){
+          var v = obj[q.dataset.q];
+          var vb = obj['b' + q.dataset.q];
+          if (v != null && String(v).trim() !== '') valid[q.dataset.q] = v;
+          if (vb != null && String(vb).trim() !== '') valid['b' + q.dataset.q] = vb;
+        });
+        if (Object.keys(valid).length) found.push({ key: k, vals: valid });
+      }
+    } catch(e){}
+    return found;
+  }
+
+  function offerLegacy(){
+    var bar = document.getElementById('legacybar');
+    if (!bar) return;
+    var found = legacyCandidates();
+    if (!found.length) return;
+    var merged = {}, n = 0;
+    found.sort(function(a, b){ return a.key.length - b.key.length; });
+    found.forEach(function(f){
+      Object.keys(f.vals).forEach(function(k){ if (!(k in merged)){ merged[k] = f.vals[k]; } });
+    });
+    n = Object.keys(merged).length;
+    if (!n) return;
+    bar.hidden = false;
+    bar.innerHTML = '<span>找到一份旧版作答记录（' + n + ' 条），要恢复吗？恢复后仍需重新点「交卷批改」。</span>' +
+      '<button type="button" data-legacy="restore">恢复</button>' +
+      '<button type="button" data-legacy="dismiss">忽略</button>';
+    bar._merged = merged;
+    bar.addEventListener('click', function(ev){
+      var b = ev.target.closest('[data-legacy]');
+      if (!b) return;
+      if (b.dataset.legacy === 'dismiss'){ bar.hidden = true; return; }
+      var m = bar._merged || {};
+      Object.keys(m).forEach(function(k){ state[k] = m[k]; });
+      save(); apply(); bar.hidden = true;
+      flashHint('已恢复 ' + Object.keys(m).length + ' 条');
+    });
+  }
+
+  // 侧边目录开合（窄屏）
+  var tgl = document.getElementById('sidetoggle'), ovl = document.getElementById('overlay'), scl = document.getElementById('sideclose');
+  if (tgl) tgl.addEventListener('click', function(){ document.body.classList.toggle('side-open'); });
+  if (ovl) ovl.addEventListener('click', function(){ document.body.classList.remove('side-open'); });
+  if (scl) scl.addEventListener('click', function(){ document.body.classList.remove('side-open'); });
+
+  // 题型标签页
+  var tabBtns = Array.prototype.slice.call(document.querySelectorAll('.qtab-btn'));
+  function showTab(name){
+    tabBtns.forEach(function(b){ b.classList.toggle('active', b.dataset.tab === name); });
+    Array.prototype.forEach.call(document.querySelectorAll('.qtab-panel'), function(pn){
+      pn.classList.toggle('active', pn.dataset.panel === name);
+    });
+    try { localStorage.setItem(KEY + '-tab', name); } catch(e){}
+  }
+  tabBtns.forEach(function(b){ b.addEventListener('click', function(){ showTab(b.dataset.tab); }); });
+  try { var savedTab = localStorage.getItem(KEY + '-tab'); if (savedTab) showTab(savedTab); } catch(e){}
+
+  apply();
+  (function(){
+    var cur = answersNow(), n = 0;
+    qBlocks.forEach(function(q){
+      var v = q.dataset.kind === 'blank' ? cur['b' + q.dataset.q] : cur[q.dataset.q];
+      if (v != null && String(v).trim() !== '') n++;
+    });
+    if (n > 0) flashHint('已恢复 ' + n + ' 条作答');
+    else offerLegacy();
+  })();
+  // 刷新后恢复「已批改」状态
+  try { if (localStorage.getItem(GKEY) === '1') grade(true); } catch(e){}
+})();
+</script>
+</body>
+</html>
